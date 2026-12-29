@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "velvet-signal",
   "name": "Velvet Signal",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "author": "Muqun",
   "license": "CC0-1.0",
   "preview": "preview",
@@ -55,7 +55,7 @@
         "backgroundOpacity": 1
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       }
     },
     "dark": {
@@ -105,7 +105,7 @@
         "backgroundOpacity": 1
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       }
     }
   },
@@ -180,7 +180,15 @@
       "path": "assets/composer-continuity.png"
     }
   },
-  "decoration": {},
+  "decoration": {
+    "navigation.background": null,
+    "actions.background": null,
+    "cards.decoration": null,
+    "tabs.background": null,
+    "buttons.primary.background": null,
+    "home.composer.background": null,
+    "home.composer.decoration": null
+  },
   "icons": {
     "chrome.back": {
       "asset": "icon-back",
@@ -222,16 +230,16 @@
         "fit": "contain",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.7,
-          "y": 0
+          "x": 0.5,
+          "y": 1
         },
         "compact": {
           "asset": "home-light",
           "fit": "contain",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.7,
-            "y": 0
+            "x": 0.5,
+            "y": 1
           }
         },
         "regular": {
@@ -239,8 +247,8 @@
           "fit": "contain",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.7,
-            "y": 0
+            "x": 0.5,
+            "y": 1
           }
         }
       },
@@ -271,37 +279,11 @@
           }
         }
       },
-      "shell.wallpaper": {
-        "asset": "wallpaper-light",
-        "fit": "cover",
-        "opacity": 0.18,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "wallpaper-light",
-          "fit": "cover",
-          "opacity": 0.18,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "wallpaper-light",
-          "fit": "cover",
-          "opacity": 0.18,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
+      "shell.wallpaper": null,
       "home.wallpaper": {
         "asset": "wallpaper-light",
         "fit": "cover",
-        "opacity": 0.18,
+        "opacity": 0.08,
         "focalPoint": {
           "x": 0.5,
           "y": 0.5
@@ -309,7 +291,7 @@
         "compact": {
           "asset": "wallpaper-light",
           "fit": "cover",
-          "opacity": 0.18,
+          "opacity": 0.08,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5
@@ -318,40 +300,14 @@
         "regular": {
           "asset": "wallpaper-light",
           "fit": "cover",
-          "opacity": 0.18,
+          "opacity": 0.08,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5
           }
         }
       },
-      "home.composer.background": {
-        "asset": "composer-continuity",
-        "fit": "contain",
-        "opacity": 0.3,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0
-        },
-        "compact": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.3,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        },
-        "regular": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.3,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        }
-      },
+      "home.composer.background": null,
       "composer.background": {
         "asset": "composer-continuity",
         "fit": "contain",
@@ -379,7 +335,12 @@
           }
         }
       },
-      "home.composer.decoration": null
+      "home.composer.decoration": null,
+      "navigation.background": null,
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     },
     "dark": {
       "home.artwork": {
@@ -387,16 +348,16 @@
         "fit": "contain",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.7,
-          "y": 0
+          "x": 0.5,
+          "y": 1
         },
         "compact": {
           "asset": "home-dark",
           "fit": "contain",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.7,
-            "y": 0
+            "x": 0.5,
+            "y": 1
           }
         },
         "regular": {
@@ -404,8 +365,8 @@
           "fit": "contain",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.7,
-            "y": 0
+            "x": 0.5,
+            "y": 1
           }
         }
       },
@@ -436,37 +397,11 @@
           }
         }
       },
-      "shell.wallpaper": {
-        "asset": "wallpaper-dark",
-        "fit": "cover",
-        "opacity": 0.18,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "wallpaper-dark",
-          "fit": "cover",
-          "opacity": 0.18,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "wallpaper-dark",
-          "fit": "cover",
-          "opacity": 0.18,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
+      "shell.wallpaper": null,
       "home.wallpaper": {
         "asset": "wallpaper-dark",
         "fit": "cover",
-        "opacity": 0.18,
+        "opacity": 0.14,
         "focalPoint": {
           "x": 0.5,
           "y": 0.5
@@ -474,7 +409,7 @@
         "compact": {
           "asset": "wallpaper-dark",
           "fit": "cover",
-          "opacity": 0.18,
+          "opacity": 0.14,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5
@@ -483,40 +418,14 @@
         "regular": {
           "asset": "wallpaper-dark",
           "fit": "cover",
-          "opacity": 0.18,
+          "opacity": 0.14,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5
           }
         }
       },
-      "home.composer.background": {
-        "asset": "composer-continuity",
-        "fit": "contain",
-        "opacity": 0.26,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0
-        },
-        "compact": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.26,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        },
-        "regular": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.26,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        }
-      },
+      "home.composer.background": null,
       "composer.background": {
         "asset": "composer-continuity",
         "fit": "contain",
@@ -544,7 +453,12 @@
           }
         }
       },
-      "home.composer.decoration": null
+      "home.composer.decoration": null,
+      "navigation.background": null,
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     }
   },
   "homeIdentity": {
@@ -559,17 +473,18 @@
       "mode": "default"
     }
   },
-  "description": "A sharp-eyed noir detective in a monumental Art Deco rain city. Bold Western comic ink, plum tailoring and copper signals meet rose-ivory daylight and amber night. Independent transparent launch art and seven original Deco icons.",
+  "description": "Noir dispatch: plum detective tailoring and copper night accents; architectural ink becomes atmosphere, not a second content layer. Borderless Home composition shared by phone and desktop.",
   "tags": [
     "comic",
     "noir",
     "art-deco",
     "detective",
-    "plum"
+    "plum",
+    "borderless"
   ],
   "homePresentation": {
     "header": "cover",
-    "toolbarBackground": true
+    "toolbarBackground": false
   },
   "minAppVersion": "3.0.0",
   "iconDirections": {
