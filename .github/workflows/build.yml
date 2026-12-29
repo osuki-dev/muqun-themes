@@ -26,6 +26,8 @@ jobs:
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: oven-sh/setup-bun@v2
 
       - name: Restore the previous build
@@ -48,6 +50,9 @@ jobs:
 
       - name: Verify the result the way a full check would
         run: bunx @osuki-dev/muqun-theme@2.4.1 check
+
+      - name: Order the shared gallery by first publication
+        run: python3 scripts/order-catalogue.py
 
       - name: Mirror what changed to R2
         # Keys match the release branch exactly, so the `package` and
