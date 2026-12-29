@@ -23,7 +23,8 @@ def timestamp(value):
 
 
 def order_catalogue(root, catalogue, previous):
-    dates = {row['id']: row.get('publishedAt') for row in previous.get('themes', [])}
+    prior = {row['id']: row for row in previous.get('themes', [])}
+    dates = {key: row.get('publishedAt') for key, row in prior.items()}
     rows = []
     for entry in catalogue['themes']:
         identity = entry['id']
@@ -39,8 +40,15 @@ def order_catalogue(root, catalogue, previous):
             if not history or timestamp(history[0]) is None:
                 raise ValueError(f'Missing publication history for {identity}; fetch full history')
             published = history[0]
-        rows.append({**entry, 'publishedAt': published})
-    rows.sort(key=lambda row: (-timestamp(row['publishedAt']), row['id']))
+        old = prior.get(identity, {})
+        updated = old.get('updatedAt') if old.get('version') == entry.get('version') and old.get('sha256') == entry.get('sha256') else None
+        if timestamp(updated) is None:
+            history = subprocess.check_output([
+                'git', 'log', '-1', '--format=%cI', 'HEAD', '--', f'src/{identity}',
+            ], cwd=root, text=True).splitlines()
+            updated = history[0] if history and timestamp(history[0]) is not None else published
+        rows.append({**entry, 'publishedAt': published, 'updatedAt': updated})
+    rows.sort(key=lambda row: (-timestamp(row['updatedAt']), row['id']))
     return {**catalogue, 'themes': rows}
 
 
@@ -54,4 +62,4 @@ if __name__ == '__main__':
         json.loads(args.previous.read_text()) if args.previous.exists() else {},
     )
     args.index.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
-    print(f'Ordered {len(result["themes"])} themes by first publication, newest first')
+    print(f'Ordered {len(result["themes"])} themes by latest source update, newest first')
