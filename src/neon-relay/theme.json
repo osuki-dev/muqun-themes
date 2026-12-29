@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "neon-relay",
   "name": "Neon Relay",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Muqun",
   "license": "CC0-1.0",
   "preview": "preview",
@@ -109,49 +109,223 @@
   },
   "materials": {},
   "assets": {
-    "courier": {
-      "path": "assets/courier.png"
-    },
     "brush": {
-      "path": "assets/brush.png"
+      "path": "assets/brush.png",
+      "sha256": "2aae897df2f490cd309744df1ba6e19c50371ecce24cbb531329adb793685022"
     },
     "preview": {
-      "path": "assets/preview.png"
+      "path": "assets/preview.png",
+      "sha256": "f6c88ea8f9ddcd3d625199e1c45862b99737e96ad32b96a8ff7501a3345bc841"
+    },
+    "courier-complete-v1": {
+      "path": "assets/courier-complete-v1.webp",
+      "sha256": "b0c305eeb35d051ef9f0dcd5dddd5e75211a2ac02b4cd1c87fbe7ab42e2dcad3"
+    },
+    "kit-icon-back": {
+      "path": "assets/kit-icon-back.png",
+      "sha256": "e287bb5924a16d7f74d5ae469f95ad8fdf41fe817ef168b2cbe8e21d039a8ecd"
+    },
+    "kit-icon-send": {
+      "path": "assets/kit-icon-send.png",
+      "sha256": "7ae3a2e62ea41f69145f7923740d98ca77ff50834f46ee0709001c3200032f42"
+    },
+    "kit-icon-attach": {
+      "path": "assets/kit-icon-attach.png",
+      "sha256": "abe397301d1012888fefaaae904ae1831f12c10ea633b018aedcfb9036d69f0b"
+    },
+    "kit-icon-create": {
+      "path": "assets/kit-icon-create.png",
+      "sha256": "7219dca24e1a27f16e8748c11c173b426fe3fbd842e382b182a9e16068814332"
+    },
+    "kit-icon-scan": {
+      "path": "assets/kit-icon-scan.png",
+      "sha256": "2f13f195c4f649bc4762cf96fa256d63ec6214ec415f2722b270a5f5875707ca"
+    },
+    "kit-icon-settings": {
+      "path": "assets/kit-icon-settings.png",
+      "sha256": "9afb4c1d2b8ac3581a4b3d9ce2aa510b5a3a052fc06a5fd96710e2a4bdb95340"
+    },
+    "kit-icon-parameters": {
+      "path": "assets/kit-icon-parameters.png",
+      "sha256": "4a7db44160ceca0788b27d805f01f4adab03b51d79c7bbf75cc522df27d80f0f"
+    },
+    "kit-icon-conversation": {
+      "path": "assets/kit-icon-conversation.png",
+      "sha256": "b9a80e56a47d8bd18c7639bcc5936c535cf0d865149b9719a23ca7db57379e84"
+    },
+    "kit-icon-arrow": {
+      "path": "assets/kit-icon-arrow.png",
+      "sha256": "7e16c8b8cb9bf611bef3556439adda90258ecf1c381cf5920c5c37d0a2192c9a"
+    },
+    "kit-icon-search": {
+      "path": "assets/kit-icon-search.png",
+      "sha256": "b31f94a2b061cc1443c1f548a9f21e1ca4d47742c9de465440da6595bec10745"
+    },
+    "kit-icon-close": {
+      "path": "assets/kit-icon-close.png",
+      "sha256": "62e526989b0ee61c622492ff03ce23e05a7f27b5f2dfcbc60b847f2c6f2f7658"
+    },
+    "kit-icon-terminal": {
+      "path": "assets/kit-icon-terminal.png",
+      "sha256": "a0a6660a6863aef884e28e6fad0a0cd27418b4f17d22788d248436ef836dda24"
+    },
+    "kit-icon-computer": {
+      "path": "assets/kit-icon-computer.png",
+      "sha256": "ef785d08d8a578be43b4d44d8b9937312d958dfd8b5cf2a5f4ab6c8d1054bc6e"
+    },
+    "kit-icon-project": {
+      "path": "assets/kit-icon-project.png",
+      "sha256": "e28c3a797e6f4c11c3485379bd94fa328ccd115354e18af0854dfbb476a2e6fb"
+    },
+    "kit-icon-attention": {
+      "path": "assets/kit-icon-attention.png",
+      "sha256": "ca765f13f91ce1d516c116f9416e44a6e1343324e244adda2446787389ba67e2"
+    },
+    "kit-action-session-create": {
+      "path": "assets/kit-action-session-create.png",
+      "sha256": "02d97c8e405a6d9ce773975f9be265717c8f84fa4009aff860d23de06cea1a71"
+    },
+    "kit-action-bot-manage": {
+      "path": "assets/kit-action-bot-manage.png",
+      "sha256": "b2b242edaf3f9c12fba6fd000ba14614a7522a15eeff3748b8b145f453f4edaf"
+    },
+    "kit-icon-bots": {
+      "path": "assets/kit-icon-bots.png",
+      "sha256": "3f7e71afff7b812614555a87208c8a090019851698df31e5e338bdac0eaa5fb2"
+    },
+    "kit-action-reply-wide": {
+      "path": "assets/kit-action-reply-wide.png",
+      "sha256": "b24704f945f6c6c3c20e5458994ae07ccbdda3a5e8db11b26ded689809e72dba"
     }
   },
   "decoration": {
     "home.artwork": {
-      "asset": "courier",
+      "asset": "courier-complete-v1",
       "fit": "contain",
+      "opacity": 1,
       "focalPoint": {
         "x": 0.5,
         "y": 0.5
-      },
-      "compact": {
-        "asset": "courier",
-        "fit": "contain"
-      },
-      "regular": {
-        "asset": "courier",
-        "fit": "contain"
       }
     },
     "shell.wallpaper": {
       "asset": "brush",
       "fit": "cover",
-      "opacity": 0.15
+      "opacity": 0.08
     },
     "home.wallpaper": {
       "asset": "brush",
       "fit": "cover",
-      "opacity": 0.28
+      "opacity": 0.1
     },
     "launch.artwork": {
-      "asset": "courier",
-      "fit": "contain"
+      "asset": "courier-complete-v1",
+      "fit": "contain",
+      "opacity": 1,
+      "focalPoint": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "home.bots.artwork": {
+      "asset": "kit-action-bot-manage",
+      "fit": "contain",
+      "opacity": 1
+    },
+    "home.bot-manage.artwork": {
+      "asset": "kit-action-bot-manage",
+      "fit": "contain",
+      "opacity": 1
+    },
+    "home.session-create.artwork": {
+      "asset": "kit-action-session-create",
+      "fit": "contain",
+      "opacity": 1
+    },
+    "home.reply.artwork": {
+      "asset": "kit-action-reply-wide",
+      "fit": "contain",
+      "opacity": 1
     }
   },
-  "icons": {},
+  "icons": {
+    "chrome.back": {
+      "asset": "kit-icon-back",
+      "render": "template"
+    },
+    "chrome.send": {
+      "asset": "kit-icon-send",
+      "render": "template"
+    },
+    "chrome.attach": {
+      "asset": "kit-icon-attach",
+      "render": "template"
+    },
+    "chrome.create": {
+      "asset": "kit-icon-create",
+      "render": "template"
+    },
+    "chrome.scan": {
+      "asset": "kit-icon-scan",
+      "render": "template"
+    },
+    "chrome.settings": {
+      "asset": "kit-icon-settings",
+      "render": "template"
+    },
+    "chrome.parameters": {
+      "asset": "kit-icon-parameters",
+      "render": "template"
+    },
+    "chrome.conversation": {
+      "asset": "kit-icon-conversation",
+      "render": "template"
+    },
+    "home.arrow": {
+      "asset": "kit-icon-arrow",
+      "render": "template"
+    },
+    "chrome.search": {
+      "asset": "kit-icon-search",
+      "render": "template"
+    },
+    "chrome.close": {
+      "asset": "kit-icon-close",
+      "render": "template"
+    },
+    "home.bots": {
+      "asset": "kit-icon-bots",
+      "render": "template"
+    },
+    "home.bot-manage": {
+      "asset": "kit-icon-bots",
+      "render": "template"
+    },
+    "home.sessions": {
+      "asset": "kit-icon-conversation",
+      "render": "template"
+    },
+    "home.terminal": {
+      "asset": "kit-icon-terminal",
+      "render": "template"
+    },
+    "home.computer": {
+      "asset": "kit-icon-computer",
+      "render": "template"
+    },
+    "home.project": {
+      "asset": "kit-icon-project",
+      "render": "template"
+    },
+    "home.disclosure": {
+      "asset": "kit-icon-arrow",
+      "render": "template"
+    },
+    "home.attention": {
+      "asset": "kit-icon-attention",
+      "render": "template"
+    }
+  },
   "homeIdentity": {
     "name": {
       "mode": "custom",
@@ -164,7 +338,7 @@
       "mode": "default"
     }
   },
-  "description": "Original punk courier illustration with borderless editorial ink, paired light and dark palettes, and shared mobile/desktop artwork.",
+  "description": "The original red-haired courier, now complete from goggles to blue-soled boots. Cobalt and acid-lime details animate open mist-white and charcoal surfaces with confident eye contact.",
   "tags": [
     "anime",
     "punk",
@@ -175,5 +349,124 @@
   ],
   "effects": {
     "ambient": "none"
+  },
+  "variantDecorations": {
+    "light": {
+      "home.artwork": {
+        "asset": "courier-complete-v1",
+        "fit": "contain",
+        "opacity": 0.7,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "launch.artwork": {
+        "asset": "courier-complete-v1",
+        "fit": "contain",
+        "opacity": 1,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "dark": {
+      "home.artwork": {
+        "asset": "courier-complete-v1",
+        "fit": "contain",
+        "opacity": 0.8,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "launch.artwork": {
+        "asset": "courier-complete-v1",
+        "fit": "contain",
+        "opacity": 1,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    }
+  },
+  "homeComposition": {
+    "default": {
+      "anchor": "bottom-right",
+      "width": 0.88,
+      "height": 0.84,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fade": "left",
+      "fadeStrength": 0.28
+    },
+    "classic": {
+      "width": 0.86,
+      "height": 0.8,
+      "regular": {
+        "width": 0.62,
+        "height": 0.9
+      }
+    },
+    "editorial": {
+      "anchor": "right",
+      "width": 0.76,
+      "height": 0.88,
+      "regular": {
+        "width": 0.54,
+        "height": 0.94
+      }
+    },
+    "desktop": {
+      "anchor": "bottom-right",
+      "width": 0.46,
+      "height": 0.94,
+      "compact": {
+        "width": 0.78,
+        "height": 0.8
+      }
+    }
+  },
+  "iconDirections": {
+    "home.arrow": "up-right",
+    "home.disclosure": "up-right",
+    "chrome.back": "left",
+    "chrome.send": "up-right"
+  },
+  "homePresentation": {
+    "header": "cover",
+    "toolbarBackground": false
+  },
+  "homeActionSizes": {
+    "home.reply.artwork": {
+      "width": 120,
+      "height": 48,
+      "regular": {
+        "width": 160,
+        "height": 64
+      }
+    },
+    "home.bots.artwork": {
+      "width": 56,
+      "height": 52,
+      "regular": {
+        "width": 64,
+        "height": 60
+      }
+    },
+    "home.bot-manage.artwork": {
+      "width": 48,
+      "height": 48
+    },
+    "home.session-create.artwork": {
+      "width": 52,
+      "height": 48,
+      "regular": {
+        "width": 60,
+        "height": 56
+      }
+    }
   }
 }
