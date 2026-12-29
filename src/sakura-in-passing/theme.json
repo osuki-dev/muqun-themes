@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "sakura-in-passing",
   "name": "Sakura, in Passing",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
   "preview": "preview",
@@ -29,7 +29,7 @@
         "info": "#3E5479"
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#FAF3F2",
@@ -79,7 +79,7 @@
         "info": "#BCD1F2"
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#201B28",
@@ -238,11 +238,7 @@
       "fit": "contain",
       "opacity": 0.85
     },
-    "navigation.background": {
-      "asset": "edge",
-      "fit": "contain",
-      "opacity": 0.14
-    },
+    "navigation.background": null,
     "composer.background": {
       "asset": "composer-accent",
       "fit": "contain",
@@ -270,53 +266,12 @@
         }
       }
     },
-    "actions.background": {
-      "asset": "rail",
-      "fit": "contain",
-      "opacity": 0.1
-    },
-    "cards.decoration": {
-      "asset": "tile",
-      "fit": "contain",
-      "opacity": 0.13
-    },
-    "buttons.primary.background": {
-      "asset": "edge",
-      "fit": "contain",
-      "opacity": 0.08
-    },
-    "tabs.background": {
-      "asset": "rail",
-      "fit": "contain",
-      "opacity": 0.1
-    },
-    "home.composer.background": {
-      "asset": "composer-accent",
-      "fit": "contain",
-      "opacity": 0.18,
-      "focalPoint": {
-        "x": 0.5,
-        "y": 0
-      },
-      "compact": {
-        "asset": "composer-accent",
-        "fit": "contain",
-        "opacity": 0.18,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0
-        }
-      },
-      "regular": {
-        "asset": "composer-accent",
-        "fit": "contain",
-        "opacity": 0.18,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0
-        }
-      }
-    }
+    "actions.background": null,
+    "cards.decoration": null,
+    "buttons.primary.background": null,
+    "tabs.background": null,
+    "home.composer.background": null,
+    "home.composer.decoration": null
   },
   "icons": {
     "chrome.back": {
@@ -354,33 +309,11 @@
   },
   "variantDecorations": {
     "light": {
-      "shell.wallpaper": {
-        "asset": "wallpaper-light",
-        "fit": "cover",
-        "opacity": 0.5,
-        "compact": {
-          "asset": "wallpaper-light",
-          "fit": "cover",
-          "opacity": 0.5,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "wallpaper-light",
-          "fit": "cover",
-          "opacity": 0.5,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
+      "shell.wallpaper": null,
       "home.wallpaper": {
         "asset": "home-environment-compact-light",
         "fit": "cover",
-        "opacity": 0.42,
+        "opacity": 0.1,
         "focalPoint": {
           "x": 0.5,
           "y": 0
@@ -388,7 +321,7 @@
         "compact": {
           "asset": "home-environment-compact-light",
           "fit": "cover",
-          "opacity": 0.42,
+          "opacity": 0.1,
           "focalPoint": {
             "x": 0.5,
             "y": 0
@@ -397,7 +330,7 @@
         "regular": {
           "asset": "home-environment-regular-light",
           "fit": "cover",
-          "opacity": 0.52,
+          "opacity": 0.1,
           "focalPoint": {
             "x": 0.5,
             "y": 0
@@ -405,130 +338,46 @@
         }
       },
       "home.artwork": {
-        "asset": "home-cover-light",
-        "fit": "cover",
+        "asset": "launch",
+        "fit": "contain",
         "opacity": 1,
         "focalPoint": {
           "x": 0.5,
-          "y": 0
+          "y": 1
         },
         "compact": {
-          "asset": "home-cover-light",
-          "fit": "cover",
+          "asset": "launch",
+          "fit": "contain",
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0
+            "y": 1
           }
         },
         "regular": {
-          "asset": "home-cover-light",
-          "fit": "cover",
+          "asset": "launch",
+          "fit": "contain",
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0
+            "y": 1
           }
         }
       },
-      "home.composer.background": {
-        "asset": "composer-compact",
-        "fit": "contain",
-        "opacity": 0.34,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0
-        },
-        "outset": {
-          "left": 0,
-          "right": 0,
-          "bottom": 0
-        },
-        "compact": {
-          "asset": "composer-compact",
-          "fit": "contain",
-          "opacity": 0.34,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          },
-          "outset": {
-            "left": 0,
-            "right": 0,
-            "bottom": 0
-          }
-        },
-        "regular": {
-          "asset": "composer-regular",
-          "fit": "contain",
-          "opacity": 0.34,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          },
-          "outset": {
-            "left": 0,
-            "right": 0,
-            "bottom": 0
-          }
-        }
-      },
-      "home.composer.decoration": {
-        "asset": "composer-overhang",
-        "fit": "contain",
-        "opacity": 0.85,
-        "focalPoint": {
-          "x": 1,
-          "y": 0
-        },
-        "compact": {
-          "asset": "composer-overhang",
-          "fit": "contain",
-          "opacity": 0.85,
-          "focalPoint": {
-            "x": 1,
-            "y": 0
-          }
-        },
-        "regular": {
-          "asset": "composer-overhang",
-          "fit": "contain",
-          "opacity": 0.85,
-          "focalPoint": {
-            "x": 1,
-            "y": 0
-          }
-        }
-      }
+      "home.composer.background": null,
+      "home.composer.decoration": null,
+      "navigation.background": null,
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     },
     "dark": {
-      "shell.wallpaper": {
-        "asset": "wallpaper-dark",
-        "fit": "cover",
-        "opacity": 0.5,
-        "compact": {
-          "asset": "wallpaper-dark",
-          "fit": "cover",
-          "opacity": 0.5,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "wallpaper-dark",
-          "fit": "cover",
-          "opacity": 0.5,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
+      "shell.wallpaper": null,
       "home.wallpaper": {
         "asset": "home-environment-compact-dark",
         "fit": "cover",
-        "opacity": 0.68,
+        "opacity": 0.15,
         "focalPoint": {
           "x": 0.5,
           "y": 0
@@ -536,7 +385,7 @@
         "compact": {
           "asset": "home-environment-compact-dark",
           "fit": "cover",
-          "opacity": 0.68,
+          "opacity": 0.15,
           "focalPoint": {
             "x": 0.5,
             "y": 0
@@ -545,7 +394,7 @@
         "regular": {
           "asset": "home-environment-regular-dark",
           "fit": "cover",
-          "opacity": 0.68,
+          "opacity": 0.15,
           "focalPoint": {
             "x": 0.5,
             "y": 0
@@ -553,101 +402,39 @@
         }
       },
       "home.artwork": {
-        "asset": "home-cover-dark",
-        "fit": "cover",
+        "asset": "launch",
+        "fit": "contain",
         "opacity": 1,
         "focalPoint": {
           "x": 0.5,
-          "y": 0
+          "y": 1
         },
         "compact": {
-          "asset": "home-cover-dark",
-          "fit": "cover",
+          "asset": "launch",
+          "fit": "contain",
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0
+            "y": 1
           }
         },
         "regular": {
-          "asset": "home-cover-dark",
-          "fit": "cover",
+          "asset": "launch",
+          "fit": "contain",
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0
+            "y": 1
           }
         }
       },
-      "home.composer.background": {
-        "asset": "composer-compact",
-        "fit": "contain",
-        "opacity": 0.42,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0
-        },
-        "outset": {
-          "left": 0,
-          "right": 0,
-          "bottom": 0
-        },
-        "compact": {
-          "asset": "composer-compact",
-          "fit": "contain",
-          "opacity": 0.42,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          },
-          "outset": {
-            "left": 0,
-            "right": 0,
-            "bottom": 0
-          }
-        },
-        "regular": {
-          "asset": "composer-regular",
-          "fit": "contain",
-          "opacity": 0.42,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          },
-          "outset": {
-            "left": 0,
-            "right": 0,
-            "bottom": 0
-          }
-        }
-      },
-      "home.composer.decoration": {
-        "asset": "composer-overhang",
-        "fit": "contain",
-        "opacity": 0.85,
-        "focalPoint": {
-          "x": 1,
-          "y": 0
-        },
-        "compact": {
-          "asset": "composer-overhang",
-          "fit": "contain",
-          "opacity": 0.85,
-          "focalPoint": {
-            "x": 1,
-            "y": 0
-          }
-        },
-        "regular": {
-          "asset": "composer-overhang",
-          "fit": "contain",
-          "opacity": 0.85,
-          "focalPoint": {
-            "x": 1,
-            "y": 0
-          }
-        }
-      }
+      "home.composer.background": null,
+      "home.composer.decoration": null,
+      "navigation.background": null,
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     }
   },
   "homeIdentity": {
@@ -661,17 +448,18 @@
       "mode": "default"
     }
   },
-  "description": "An illustrated spring riverside cycling walk in cream, blush and slate.",
+  "description": "Spring ink: preserve the cycling character, blush paper and falling petals; separate the figure from the riverside scenery. Borderless Home composition shared by phone and desktop.",
   "tags": [
     "anime",
     "editorial",
     "travel",
     "light",
-    "dark"
+    "dark",
+    "borderless"
   ],
   "homePresentation": {
     "header": "cover",
-    "toolbarBackground": true
+    "toolbarBackground": false
   },
   "iconDirections": {
     "home.arrow": "up-right",
