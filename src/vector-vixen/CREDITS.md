@@ -21,3 +21,7 @@ The standalone Home illustration in assets/home-hero.png is newly generated with
 - `assets/composer-continuity.png`: original OpenAI built-in image generation for Muqun Theme Collection, 2026-10-13, under this theme's declared license.
 
 No third-party reference images or marks were used. See CONTINUITY-PROMPTS.md for constraints and source-review limits.
+
+## Composition illustration update
+
+`assets/composition-figure.png` and `assets/preview.png` are original AI-assisted artwork created for this theme with the built-in image generation tool. The source character identity, costume and pose were preserved while adding transparent safety margins. No third-party character or photograph was used. The preview shows this character against the theme's light and dark palettes.
