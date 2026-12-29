@@ -14,5 +14,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
-      - run: bunx @osuki-dev/muqun-theme@2.4.1 check --sources --require-preview
-      - run: python3 -m unittest discover -s scripts -p test_order_catalogue.py
+      - run: bunx @osuki-dev/muqun-theme@2.5.0 check --sources --require-preview
+      - name: Verify catalogue chronology and archive publication
+        run: |
+          python3 -m unittest discover -s scripts -p test_order_catalogue.py
+          python3 -m unittest discover -s scripts -p test_archive_versions.py
