@@ -577,5 +577,39 @@
         "height": 0.94
       }
     }
+  },
+  "homeActionSizes": {
+    "home.reply.artwork": {
+      "width": 76,
+      "height": 80,
+      "regular": {
+        "width": 84,
+        "height": 88
+      }
+    },
+    "home.bots.artwork": {
+      "width": 56,
+      "height": 48,
+      "regular": {
+        "width": 64,
+        "height": 56
+      }
+    },
+    "home.bot-manage.artwork": {
+      "width": 56,
+      "height": 48,
+      "compact": {
+        "width": 48,
+        "height": 48
+      }
+    },
+    "home.session-create.artwork": {
+      "width": 56,
+      "height": 52,
+      "regular": {
+        "width": 64,
+        "height": 60
+      }
+    }
   }
 }
