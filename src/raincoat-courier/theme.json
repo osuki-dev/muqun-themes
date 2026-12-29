@@ -2,22 +2,23 @@
   "format": "muqun-theme",
   "schemaVersion": 1,
   "id": "raincoat-courier",
-  "name": "\u30ec\u30a4\u30f3\u30b3\u30fc\u30c8\u30fb\u30af\u30fc\u30ea\u30a8",
-  "version": "1.1.14",
+  "name": "レインコート・クーリエ",
+  "version": "1.1.15",
   "author": "Theme contributors",
   "license": "CC-BY-4.0",
-  "description": "A silver-haired courier strides through a rainy street in a cropped yellow shell and graphite cargo skirt. Sweet-cool anime fashion meets wet cyan reflections and warm evening windows.",
+  "description": "Rain delivery: yellow shell and silver hair stay dominant, with rain-blue negative space instead of a competing full scene. Borderless Home composition shared by phone and desktop.",
   "tags": [
     "anime",
     "fashion",
     "rain",
     "yellow",
-    "courier"
+    "courier",
+    "borderless"
   ],
   "preview": "preview",
   "homePresentation": {
     "header": "cover",
-    "toolbarBackground": true
+    "toolbarBackground": false
   },
   "variants": {
     "light": {
@@ -41,7 +42,7 @@
         "info": "#2E5EAA"
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#E9F1F1",
@@ -91,7 +92,7 @@
         "info": "#8DB9FF"
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#081D26",
@@ -206,7 +207,7 @@
       "home.wallpaper": {
         "asset": "scene-light-phone",
         "fit": "cover",
-        "opacity": 1,
+        "opacity": 0.1,
         "focalPoint": {
           "x": 0.5,
           "y": 0.5
@@ -214,7 +215,7 @@
         "compact": {
           "asset": "scene-light-phone",
           "fit": "cover",
-          "opacity": 1,
+          "opacity": 0.1,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5
@@ -223,7 +224,7 @@
         "regular": {
           "asset": "scene-light-pad",
           "fit": "cover",
-          "opacity": 1,
+          "opacity": 0.1,
           "focalPoint": {
             "x": 0,
             "y": 0.5
@@ -236,7 +237,7 @@
         "opacity": 1,
         "focalPoint": {
           "x": 0.5,
-          "y": 0
+          "y": 1
         },
         "compact": {
           "asset": "foreground-light",
@@ -244,10 +245,18 @@
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0
+            "y": 1
           }
         },
-        "regular": null
+        "regular": {
+          "asset": "foreground-light",
+          "fit": "contain",
+          "opacity": 1,
+          "focalPoint": {
+            "x": 0.5,
+            "y": 1
+          }
+        }
       },
       "launch.artwork": {
         "asset": "foreground-light",
@@ -276,70 +285,25 @@
           }
         }
       },
-      "home.composer.background": {
-        "asset": "composer-continuity",
-        "fit": "contain",
-        "opacity": 0.3,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 1
-        },
-        "outset": {
-          "left": 12,
-          "right": 12,
-          "bottom": 8
-        },
-        "compact": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.3,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          },
-          "outset": {
-            "left": 12,
-            "right": 12,
-            "bottom": 8
-          }
-        },
-        "regular": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.3,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          },
-          "outset": {
-            "left": 12,
-            "right": 12,
-            "bottom": 8
-          }
-        }
-      },
+      "home.composer.background": null,
       "home.composer.decoration": null,
-      "navigation.background": {
-        "asset": "chrome-light",
-        "fit": "cover",
-        "opacity": 0.55
-      },
+      "navigation.background": null,
       "composer.background": {
         "asset": "chrome-light",
         "fit": "cover",
         "opacity": 0.55
       },
-      "actions.background": {
-        "asset": "chrome-light",
-        "fit": "cover",
-        "opacity": 0.55
-      }
+      "actions.background": null,
+      "shell.wallpaper": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     },
     "dark": {
       "home.wallpaper": {
         "asset": "scene-dark-phone",
         "fit": "cover",
-        "opacity": 1,
+        "opacity": 0.16,
         "focalPoint": {
           "x": 0.5,
           "y": 0.5
@@ -347,7 +311,7 @@
         "compact": {
           "asset": "scene-dark-phone",
           "fit": "cover",
-          "opacity": 1,
+          "opacity": 0.16,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5
@@ -356,7 +320,7 @@
         "regular": {
           "asset": "scene-dark-pad",
           "fit": "cover",
-          "opacity": 1,
+          "opacity": 0.16,
           "focalPoint": {
             "x": 0,
             "y": 0.5
@@ -369,7 +333,7 @@
         "opacity": 1,
         "focalPoint": {
           "x": 0.5,
-          "y": 0
+          "y": 1
         },
         "compact": {
           "asset": "foreground-dark",
@@ -377,10 +341,18 @@
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0
+            "y": 1
           }
         },
-        "regular": null
+        "regular": {
+          "asset": "foreground-dark",
+          "fit": "contain",
+          "opacity": 1,
+          "focalPoint": {
+            "x": 0.5,
+            "y": 1
+          }
+        }
       },
       "launch.artwork": {
         "asset": "foreground-dark",
@@ -409,64 +381,19 @@
           }
         }
       },
-      "home.composer.background": {
-        "asset": "composer-continuity",
-        "fit": "contain",
-        "opacity": 0.3,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 1
-        },
-        "outset": {
-          "left": 12,
-          "right": 12,
-          "bottom": 8
-        },
-        "compact": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.3,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          },
-          "outset": {
-            "left": 12,
-            "right": 12,
-            "bottom": 8
-          }
-        },
-        "regular": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.3,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          },
-          "outset": {
-            "left": 12,
-            "right": 12,
-            "bottom": 8
-          }
-        }
-      },
+      "home.composer.background": null,
       "home.composer.decoration": null,
-      "navigation.background": {
-        "asset": "chrome-dark",
-        "fit": "cover",
-        "opacity": 0.55
-      },
+      "navigation.background": null,
       "composer.background": {
         "asset": "chrome-dark",
         "fit": "cover",
         "opacity": 0.55
       },
-      "actions.background": {
-        "asset": "chrome-dark",
-        "fit": "cover",
-        "opacity": 0.55
-      }
+      "actions.background": null,
+      "shell.wallpaper": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     }
   },
   "icons": {
@@ -544,7 +471,14 @@
           "y": 0.5
         }
       }
-    }
+    },
+    "navigation.background": null,
+    "actions.background": null,
+    "cards.decoration": null,
+    "tabs.background": null,
+    "buttons.primary.background": null,
+    "home.composer.background": null,
+    "home.composer.decoration": null
   },
   "iconDirections": {
     "home.arrow": "up-right"
