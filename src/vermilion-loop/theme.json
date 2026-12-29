@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "vermilion-loop",
   "name": "Vermilion Loop",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "author": "Muqun",
   "license": "CC0-1.0",
   "preview": "preview",
@@ -109,49 +109,223 @@
   },
   "materials": {},
   "assets": {
-    "courier": {
-      "path": "assets/courier.png"
-    },
     "brush": {
-      "path": "assets/brush.png"
+      "path": "assets/brush.png",
+      "sha256": "5cddc2bd7e50c1295cab5c50aa9ea7018e290d3ab09e5aa0ac1532fdaf7b9464"
     },
     "preview": {
-      "path": "assets/preview.png"
+      "path": "assets/preview.png",
+      "sha256": "136470a0ea2bb18091f918bd12f92c76f04c6189d258fedfa02024753433e2b6"
+    },
+    "reply-communicator-v1": {
+      "path": "assets/reply-communicator-v1.png",
+      "sha256": "10a104f28ce6d58452e24b9346fb129a98d7dc53e60ebf7f1873c13d058e818a"
+    },
+    "kit-icon-bots": {
+      "path": "assets/kit-icon-bots.png",
+      "sha256": "f2d9762656d0fe9cede409f2adb9477ed1aa1bb0325b8523f7b8c587d16a84a5"
+    },
+    "kit-action-bot-manage": {
+      "path": "assets/kit-action-bot-manage.png",
+      "sha256": "1c21ba17dd4f33e128e6c939c769a8e6f4b6bf026b5d71c7fc73624823e5f1c2"
+    },
+    "courier-complete-v1": {
+      "path": "assets/courier-complete-v1.webp",
+      "sha256": "e98e5b35c937e94d631693848427c1a923a0efe642ff62b31cfc79ef746158cd"
+    },
+    "kit-icon-back": {
+      "path": "assets/kit-icon-back.png",
+      "sha256": "4b8520ad137246b62a3bcd948ac52a38f4f99760c421665811c7f1929efbd9e3"
+    },
+    "kit-icon-send": {
+      "path": "assets/kit-icon-send.png",
+      "sha256": "149b270ad053c21eac76e8d33d12c386fb859757dedc3afe546710f9d8f61c92"
+    },
+    "kit-icon-attach": {
+      "path": "assets/kit-icon-attach.png",
+      "sha256": "522ee515c98d8215dca0ce34c0515c5d04b3e9767b42f448f1f5e6e0c5f6ef6e"
+    },
+    "kit-icon-create": {
+      "path": "assets/kit-icon-create.png",
+      "sha256": "cd313082ca44b109572301c3064b75635927eb9df170c592534455df0fbdd893"
+    },
+    "kit-icon-scan": {
+      "path": "assets/kit-icon-scan.png",
+      "sha256": "0b3425bbf36e3f2b5b35a8c5018c0f8e0f485f7bacf1f43e9a049fe0d24af76f"
+    },
+    "kit-icon-settings": {
+      "path": "assets/kit-icon-settings.png",
+      "sha256": "8aacdae1ec27e5314e0f52be8273f7b2cdb61cb4470c8339a5c28af9cf3fe8fa"
+    },
+    "kit-icon-parameters": {
+      "path": "assets/kit-icon-parameters.png",
+      "sha256": "b16f7c08ab652bb653403bcdedd413b0762851a2d4e847d279b5130937c5453d"
+    },
+    "kit-icon-conversation": {
+      "path": "assets/kit-icon-conversation.png",
+      "sha256": "d659dcc9168a4f6a9235de23a02118d24f62b198ebc94b376a77a1eb597368bd"
+    },
+    "kit-icon-arrow": {
+      "path": "assets/kit-icon-arrow.png",
+      "sha256": "dfa2ae1e577613d430ba0570ed481656afdc72a73add845460162214202a34c9"
+    },
+    "kit-icon-search": {
+      "path": "assets/kit-icon-search.png",
+      "sha256": "afa19e4468c71f217168674e8596fdc492e4dba194956e652fbc8c8d614a5c07"
+    },
+    "kit-icon-close": {
+      "path": "assets/kit-icon-close.png",
+      "sha256": "fc63a1ea8bd39dc2007d386cc63a891c0a7dfe8e43f86256a1e372aee52b3890"
+    },
+    "kit-icon-terminal": {
+      "path": "assets/kit-icon-terminal.png",
+      "sha256": "18208cafa1236de6dc8c67d8337f26a2027f6d3fe18bb405607b1e1fc85508ab"
+    },
+    "kit-icon-computer": {
+      "path": "assets/kit-icon-computer.png",
+      "sha256": "9e784dba20bcab1f1a4bfb644f5dbc8f131b4b518a3a5430c8062784470071a6"
+    },
+    "kit-icon-project": {
+      "path": "assets/kit-icon-project.png",
+      "sha256": "edfa2de2a90813e5c2a2b94f4e2f974b0d580e5b0b143458ae7e77f2b7205126"
+    },
+    "kit-icon-attention": {
+      "path": "assets/kit-icon-attention.png",
+      "sha256": "f7a60bd77be5f621dc7584f733c959172612a6b068f42eb2a593ff6c6a87e175"
+    },
+    "kit-action-session-create": {
+      "path": "assets/kit-action-session-create.png",
+      "sha256": "982807197ceb925d7a69163ce628eaf0a3b3e6c776ff5960c4f2dfa4510f786f"
     }
   },
   "decoration": {
     "home.artwork": {
-      "asset": "courier",
+      "asset": "courier-complete-v1",
       "fit": "contain",
+      "opacity": 1,
       "focalPoint": {
         "x": 0.5,
         "y": 0.5
-      },
-      "compact": {
-        "asset": "courier",
-        "fit": "contain"
-      },
-      "regular": {
-        "asset": "courier",
-        "fit": "contain"
       }
     },
     "shell.wallpaper": {
       "asset": "brush",
       "fit": "cover",
-      "opacity": 0.15
+      "opacity": 0.08
     },
     "home.wallpaper": {
       "asset": "brush",
       "fit": "cover",
-      "opacity": 0.28
+      "opacity": 0.1
     },
     "launch.artwork": {
-      "asset": "courier",
-      "fit": "contain"
+      "asset": "courier-complete-v1",
+      "fit": "contain",
+      "opacity": 1,
+      "focalPoint": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "home.reply.artwork": {
+      "asset": "reply-communicator-v1",
+      "fit": "contain",
+      "opacity": 1
+    },
+    "home.bots.artwork": {
+      "asset": "kit-action-bot-manage",
+      "fit": "contain",
+      "opacity": 1
+    },
+    "home.bot-manage.artwork": {
+      "asset": "kit-action-bot-manage",
+      "fit": "contain",
+      "opacity": 1
+    },
+    "home.session-create.artwork": {
+      "asset": "kit-action-session-create",
+      "fit": "contain",
+      "opacity": 1
     }
   },
-  "icons": {},
+  "icons": {
+    "chrome.back": {
+      "asset": "kit-icon-back",
+      "render": "template"
+    },
+    "chrome.send": {
+      "asset": "kit-icon-send",
+      "render": "template"
+    },
+    "chrome.attach": {
+      "asset": "kit-icon-attach",
+      "render": "template"
+    },
+    "chrome.create": {
+      "asset": "kit-icon-create",
+      "render": "template"
+    },
+    "chrome.scan": {
+      "asset": "kit-icon-scan",
+      "render": "template"
+    },
+    "chrome.settings": {
+      "asset": "kit-icon-settings",
+      "render": "template"
+    },
+    "chrome.parameters": {
+      "asset": "kit-icon-parameters",
+      "render": "template"
+    },
+    "chrome.conversation": {
+      "asset": "kit-icon-conversation",
+      "render": "template"
+    },
+    "home.arrow": {
+      "asset": "kit-icon-arrow",
+      "render": "template"
+    },
+    "chrome.search": {
+      "asset": "kit-icon-search",
+      "render": "template"
+    },
+    "chrome.close": {
+      "asset": "kit-icon-close",
+      "render": "template"
+    },
+    "home.bots": {
+      "asset": "kit-icon-bots",
+      "render": "template"
+    },
+    "home.bot-manage": {
+      "asset": "kit-icon-bots",
+      "render": "template"
+    },
+    "home.sessions": {
+      "asset": "kit-icon-conversation",
+      "render": "template"
+    },
+    "home.terminal": {
+      "asset": "kit-icon-terminal",
+      "render": "template"
+    },
+    "home.computer": {
+      "asset": "kit-icon-computer",
+      "render": "template"
+    },
+    "home.project": {
+      "asset": "kit-icon-project",
+      "render": "template"
+    },
+    "home.disclosure": {
+      "asset": "kit-icon-arrow",
+      "render": "template"
+    },
+    "home.attention": {
+      "asset": "kit-icon-attention",
+      "render": "template"
+    }
+  },
   "homeIdentity": {
     "name": {
       "mode": "custom",
@@ -164,7 +338,7 @@
       "mode": "default"
     }
   },
-  "description": "Original punk courier illustration with borderless editorial ink, paired light and dark palettes, and shared mobile/desktop artwork.",
+  "description": "The original red-haired courier, now complete from goggles to red-trimmed boots. Vermilion racing stripes, cream paper and ink-black nights form a confident borderless editorial composition.",
   "tags": [
     "anime",
     "punk",
@@ -175,5 +349,126 @@
   ],
   "effects": {
     "ambient": "none"
+  },
+  "variantDecorations": {
+    "light": {
+      "home.artwork": {
+        "asset": "courier-complete-v1",
+        "fit": "contain",
+        "opacity": 0.7,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "launch.artwork": {
+        "asset": "courier-complete-v1",
+        "fit": "contain",
+        "opacity": 1,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "dark": {
+      "home.artwork": {
+        "asset": "courier-complete-v1",
+        "fit": "contain",
+        "opacity": 0.8,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "launch.artwork": {
+        "asset": "courier-complete-v1",
+        "fit": "contain",
+        "opacity": 1,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    }
+  },
+  "homeComposition": {
+    "default": {
+      "anchor": "bottom-right",
+      "width": 0.9,
+      "height": 0.82,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fade": "left",
+      "fadeStrength": 0.28
+    },
+    "classic": {
+      "width": 0.9,
+      "height": 0.82,
+      "regular": {
+        "width": 0.64,
+        "height": 0.9
+      }
+    },
+    "editorial": {
+      "anchor": "left",
+      "width": 0.72,
+      "height": 0.86,
+      "fade": "right",
+      "regular": {
+        "width": 0.5,
+        "height": 0.94
+      }
+    },
+    "desktop": {
+      "anchor": "bottom-left",
+      "width": 0.48,
+      "height": 0.94,
+      "fade": "right",
+      "compact": {
+        "width": 0.78,
+        "height": 0.82
+      }
+    }
+  },
+  "iconDirections": {
+    "home.arrow": "up-right",
+    "home.disclosure": "up-right",
+    "chrome.back": "left",
+    "chrome.send": "up-right"
+  },
+  "homePresentation": {
+    "header": "cover",
+    "toolbarBackground": false
+  },
+  "homeActionSizes": {
+    "home.reply.artwork": {
+      "width": 80,
+      "height": 80,
+      "regular": {
+        "width": 96,
+        "height": 96
+      }
+    },
+    "home.bots.artwork": {
+      "width": 56,
+      "height": 52,
+      "regular": {
+        "width": 64,
+        "height": 60
+      }
+    },
+    "home.bot-manage.artwork": {
+      "width": 48,
+      "height": 48
+    },
+    "home.session-create.artwork": {
+      "width": 52,
+      "height": 48,
+      "regular": {
+        "width": 60,
+        "height": 56
+      }
+    }
   }
 }
