@@ -216,6 +216,49 @@ Download the `.muqun-theme` file from the
 and import it in the Muqun app. The app performs the same checks `validate`
 does, so a package that passed here installs there.
 
+## Released versions and catalogue order
+
+Themes are ordered by their latest source update (`updatedAt`), newest first.
+`publishedAt` keeps the first publication date. An unchanged package retains
+its dates when CI rebuilds the collection.
+
+The current catalogue keeps `dist/<id>.muqun-theme` and hashed preview aliases
+for existing clients. Each row additionally links to
+`dist/versions/<id>/index.json`. This history is another `muqun-themes-index`
+document containing one entry per retained release, including the latest.
+Historical entries use immutable paths:
+
+- `dist/versions/<id>/<major.minor.patch>/theme.muqun-theme`
+- `dist/versions/<id>/<major.minor.patch>/preview.<png|webp|jpg|jpeg>`
+
+Users can choose a previous version through clients that support the history
+field. Existing clients continue downloading the current flat alias. The
+archive's `entry.json` metadata is kept on the `release` branch for future
+builds; only the public history indexes and artifacts are mirrored to the API.
+Never replace an archived package or preview: bump the theme version instead.
+CI refuses changed bytes under an already retained version and rejects
+symlinks or mismatched release identities before archiving.
+
+Before the first version-aware build, deploy the website Worker that accepts
+these archive routes. CI then preserves the currently published package and
+cover **before** the CLI rebuilds mutable aliases. It uploads versioned
+artifacts before history indexes, and publishes the latest catalogue last.
+Archives remain in the `release` tree and R2; ordinary source cleanup never
+prunes them. The first migration preserves the release currently available,
+not older overwritten releases that no longer exist.
+
+Publisher changes can be checked without writing release artifacts:
+
+```sh
+python3 -m unittest discover -s scripts -p 'test_*.py'
+bunx @osuki-dev/muqun-theme@2.4.1 check --sources --require-preview
+```
+
+If publishing to R2 succeeds but updating the `release` branch fails, rerun
+that same reviewed source commit before publishing another source change.
+This restores the archive checkpoint without changing a released version.
+Do not discard the release branch or treat a failed fetch as an empty archive.
+
 ## Format reference
 
 The format itself, every field and every limit, is documented in the toolchain's
