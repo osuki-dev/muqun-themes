@@ -53,10 +53,10 @@ jobs:
         run: python3 scripts/archive-versions.py --index previous-index.json
 
       - name: Pack changed sources and regenerate the catalogue
-        run: bunx @osuki-dev/muqun-theme@2.4.1 build
+        run: bunx @osuki-dev/muqun-theme@2.5.0 build
 
       - name: Verify the result the way a full check would
-        run: bunx @osuki-dev/muqun-theme@2.4.1 check
+        run: bunx @osuki-dev/muqun-theme@2.5.0 check
 
       - name: Order the shared gallery by latest update
         run: python3 scripts/order-catalogue.py
