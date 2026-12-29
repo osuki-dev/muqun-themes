@@ -1,7 +1,9 @@
 # Sugar Circuit
 
-A round cat-eared service robot offers a drink to a little courier dog. Cheerful futuristic mascot illustration in coral, cream and turquoise.
+A mint-haired adult mechanic and her rabbit robot form a full-body workshop illustration. Rose and mint details carry through the rounded semantic glyphs and three wordless action objects. The gallery cover shows the cream and plum variants without simulated UI.
 
-One complete transparent foreground and responsive day/night environments serve Classic, Editorial and Stage. Eight authored semantic glyphs retain native fallbacks. Coordinated chrome and composer accents are retained where present in the original pack; obsolete human ornaments are replaced with the new subject. Startup reuses the complete foreground.
+Version 1.1.11 adds independent Classic, Editorial and desktop placement through homeComposition. The complete transparent figure uses contain fitting; Classic anchors it at the lower right, Editorial at the lower left, and desktop along the right content edge. Artwork receives no input. Theme artwork does not change native actions or labels.
 
-Source validation does not establish native phone or Pad acceptance.
+All 19 semantic icon roles are declared with native fallbacks. Reply, Bot management and session creation supply separate image slots. Missing optional slots preserve native controls.
+
+Home composer background and overhang remain explicitly disabled in both modes and device classes. Shared composer decoration retains its previous low-opacity texture. Native phone and tablet acceptance must be checked separately from source validation.
