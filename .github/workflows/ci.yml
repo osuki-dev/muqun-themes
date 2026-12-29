@@ -19,3 +19,7 @@ jobs:
         run: |
           python3 -m unittest discover -s scripts -p test_order_catalogue.py
           python3 -m unittest discover -s scripts -p test_archive_versions.py
+      - name: Verify shared Bot avatar catalogue
+        run: |
+          bun test scripts/avatars
+          bun scripts/avatars/build.ts

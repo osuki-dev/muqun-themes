@@ -1,0 +1,126 @@
+{
+  "format": "muqun-bot-avatar-sources",
+  "schemaVersion": 1,
+  "avatars": [
+    {
+      "id": "home",
+      "name": "Night Cat",
+      "version": "1.0.0",
+      "file": "home/1.0.0.webp"
+    },
+    {
+      "id": "work",
+      "name": "Courier",
+      "version": "1.0.0",
+      "file": "work/1.0.0.webp"
+    },
+    {
+      "id": "docs",
+      "name": "Paper Crane",
+      "version": "1.0.0",
+      "file": "docs/1.0.0.webp"
+    },
+    {
+      "id": "reviewer",
+      "name": "Mirror",
+      "version": "1.0.0",
+      "file": "reviewer/1.0.0.webp"
+    },
+    {
+      "id": "tester",
+      "name": "Capsule",
+      "version": "1.0.0",
+      "file": "tester/1.0.0.webp"
+    },
+    {
+      "id": "tape-fox",
+      "name": "Tape Fox",
+      "version": "1.0.0",
+      "file": "tape-fox/1.0.0.webp"
+    },
+    {
+      "id": "jelly",
+      "name": "Jelly",
+      "version": "1.0.0",
+      "file": "jelly/1.0.0.webp"
+    },
+    {
+      "id": "raven",
+      "name": "Raven",
+      "version": "1.0.0",
+      "file": "raven/1.0.0.webp"
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "version": "1.0.0",
+      "file": "ghost/1.0.0.webp"
+    },
+    {
+      "id": "satellite-rabbit",
+      "name": "Satellite Rabbit",
+      "version": "1.0.0",
+      "file": "satellite-rabbit/1.0.0.webp"
+    },
+    {
+      "id": "ceramic-dragon",
+      "name": "Ceramic Dragon",
+      "version": "1.0.0",
+      "file": "ceramic-dragon/1.0.0.webp"
+    },
+    {
+      "id": "brass-octopus",
+      "name": "Brass Octopus",
+      "version": "1.0.0",
+      "file": "brass-octopus/1.0.0.webp"
+    },
+    {
+      "id": "quartz-beetle",
+      "name": "Quartz Beetle",
+      "version": "1.0.0",
+      "file": "quartz-beetle/1.0.0.webp"
+    },
+    {
+      "id": "cyan-pilot",
+      "name": "Cyan Pilot",
+      "version": "1.0.0",
+      "file": "cyan-pilot/1.0.0.webp"
+    },
+    {
+      "id": "ember-engineer",
+      "name": "Ember Engineer",
+      "version": "1.0.0",
+      "file": "ember-engineer/1.0.0.webp"
+    },
+    {
+      "id": "red-panda-dj",
+      "name": "Red Panda DJ",
+      "version": "1.0.0",
+      "file": "red-panda-dj/1.0.0.webp"
+    },
+    {
+      "id": "clockwork-moth",
+      "name": "Clockwork Moth",
+      "version": "1.0.0",
+      "file": "clockwork-moth/1.0.0.webp"
+    },
+    {
+      "id": "koi-courier",
+      "name": "Koi Courier",
+      "version": "1.0.0",
+      "file": "koi-courier/1.0.0.webp"
+    },
+    {
+      "id": "cassette-knight",
+      "name": "Cassette Knight",
+      "version": "1.0.0",
+      "file": "cassette-knight/1.0.0.webp"
+    },
+    {
+      "id": "orchid-oracle",
+      "name": "Orchid Oracle",
+      "version": "1.0.0",
+      "file": "orchid-oracle/1.0.0.webp"
+    }
+  ]
+}

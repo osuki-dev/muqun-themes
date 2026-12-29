@@ -64,6 +64,11 @@ jobs:
       - name: Retain immutable versions and attach history links
         run: python3 scripts/archive-versions.py --publish
 
+      - name: Build and verify shared Bot avatars
+        run: |
+          bun test scripts/avatars
+          bun scripts/avatars/build.ts
+
       - name: Mirror what changed to R2
         # Keys match the release branch exactly, so the `package` and
         # `preview` fields in index.json are the object keys. The old and new
@@ -128,6 +133,20 @@ jobs:
           aws s3 sync dist/versions "$BUCKET/dist/versions" --endpoint-url "$ENDPOINT" \
             --exclude "*" --include "*/index.json" --content-type "application/json; charset=utf-8" \
             --cache-control "public, max-age=60"
+
+          # Bot defaults share the bucket but have their own catalogue and versions.
+          # Upload portraits before publishing any catalogue that references them.
+          for ext in png webp; do
+            case "$ext" in
+              png) type=image/png ;;
+              webp) type=image/webp ;;
+            esac
+            aws s3 sync dist/bot-avatars "$BUCKET/dist/bot-avatars" --endpoint-url "$ENDPOINT" \
+              --exclude "*" --include "*.$ext" --content-type "$type" \
+              --cache-control "public, max-age=31536000, immutable"
+          done
+          aws s3 cp dist/bot-avatars/index.json "$BUCKET/dist/bot-avatars/index.json" --endpoint-url "$ENDPOINT" \
+            --content-type "application/json; charset=utf-8" --cache-control "public, max-age=60"
 
           aws s3 cp index.json "$BUCKET/index.json" --endpoint-url "$ENDPOINT" \
             --content-type "application/json; charset=utf-8" --cache-control "public, max-age=60"
