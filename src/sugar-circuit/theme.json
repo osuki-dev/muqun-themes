@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "sugar-circuit",
   "name": "Sugar Circuit",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "author": "Community",
   "license": "All rights reserved",
   "preview": "preview",
@@ -29,7 +29,7 @@
         "dangerSubtle": "#9A314A0A"
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#FCF4F1",
@@ -79,7 +79,7 @@
         "dangerSubtle": "#FFB5B80A"
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#201C25",
@@ -271,33 +271,7 @@
     },
     "home.composer.background": null,
     "home.composer.decoration": null,
-    "navigation.background": {
-      "asset": "navigation",
-      "fit": "contain",
-      "opacity": 0.12,
-      "focalPoint": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "compact": {
-        "asset": "navigation",
-        "fit": "contain",
-        "opacity": 0.12,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      },
-      "regular": {
-        "asset": "navigation",
-        "fit": "contain",
-        "opacity": 0.12,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      }
-    },
+    "navigation.background": null,
     "composer.background": {
       "asset": "composer",
       "fit": "contain",
@@ -325,114 +299,10 @@
         }
       }
     },
-    "actions.background": {
-      "asset": "actions",
-      "fit": "contain",
-      "opacity": 0.12,
-      "focalPoint": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "compact": {
-        "asset": "actions",
-        "fit": "contain",
-        "opacity": 0.12,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      },
-      "regular": {
-        "asset": "actions",
-        "fit": "contain",
-        "opacity": 0.12,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      }
-    },
-    "cards.decoration": {
-      "asset": "cards",
-      "fit": "contain",
-      "opacity": 0.1,
-      "focalPoint": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "compact": {
-        "asset": "cards",
-        "fit": "contain",
-        "opacity": 0.1,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      },
-      "regular": {
-        "asset": "cards",
-        "fit": "contain",
-        "opacity": 0.1,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      }
-    },
-    "buttons.primary.background": {
-      "asset": "buttons",
-      "fit": "contain",
-      "opacity": 0.08,
-      "focalPoint": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "compact": {
-        "asset": "buttons",
-        "fit": "contain",
-        "opacity": 0.08,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      },
-      "regular": {
-        "asset": "buttons",
-        "fit": "contain",
-        "opacity": 0.08,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      }
-    },
-    "tabs.background": {
-      "asset": "tabs",
-      "fit": "contain",
-      "opacity": 0.12,
-      "focalPoint": {
-        "x": 0.5,
-        "y": 0.5
-      },
-      "compact": {
-        "asset": "tabs",
-        "fit": "contain",
-        "opacity": 0.12,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      },
-      "regular": {
-        "asset": "tabs",
-        "fit": "contain",
-        "opacity": 0.12,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      }
-    }
+    "actions.background": null,
+    "cards.decoration": null,
+    "buttons.primary.background": null,
+    "tabs.background": null
   },
   "icons": {
     "chrome.back": {
@@ -476,98 +346,36 @@
         "opacity": 1,
         "focalPoint": {
           "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "youth-foreground",
-          "fit": "contain",
-          "opacity": 1,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "youth-foreground",
-          "fit": "contain",
-          "opacity": 1,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
-      "home.wallpaper": {
-        "asset": "youth-light-regular",
-        "fit": "cover",
-        "opacity": 0.32,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "youth-light-compact",
-          "fit": "cover",
-          "opacity": 0.32,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "youth-light-regular",
-          "fit": "cover",
-          "opacity": 0.32,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
-      "shell.wallpaper": null,
-      "home.composer.background": {
-        "asset": "composer-drink-compact",
-        "fit": "contain",
-        "opacity": 0.34,
-        "focalPoint": {
-          "x": 1,
           "y": 1
         },
-        "outset": {
-          "left": 0,
-          "right": 6,
-          "bottom": 4
-        },
         "compact": {
-          "asset": "composer-drink-compact",
+          "asset": "youth-foreground",
           "fit": "contain",
-          "opacity": 0.34,
+          "opacity": 1,
           "focalPoint": {
-            "x": 1,
+            "x": 0.5,
             "y": 1
-          },
-          "outset": {
-            "left": 0,
-            "right": 6,
-            "bottom": 4
           }
         },
         "regular": {
-          "asset": "composer-drink-wide",
+          "asset": "youth-foreground",
           "fit": "contain",
-          "opacity": 0.34,
+          "opacity": 1,
           "focalPoint": {
-            "x": 1,
+            "x": 0.5,
             "y": 1
-          },
-          "outset": {
-            "left": 0,
-            "right": 6,
-            "bottom": 4
           }
         }
       },
-      "home.composer.decoration": null
+      "home.wallpaper": null,
+      "shell.wallpaper": null,
+      "home.composer.background": null,
+      "home.composer.decoration": null,
+      "navigation.background": null,
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     },
     "dark": {
       "home.artwork": {
@@ -576,98 +384,36 @@
         "opacity": 1,
         "focalPoint": {
           "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "youth-foreground",
-          "fit": "contain",
-          "opacity": 1,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "youth-foreground",
-          "fit": "contain",
-          "opacity": 1,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
-      "home.wallpaper": {
-        "asset": "youth-dark-regular",
-        "fit": "cover",
-        "opacity": 0.38,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "youth-dark-compact",
-          "fit": "cover",
-          "opacity": 0.38,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "youth-dark-regular",
-          "fit": "cover",
-          "opacity": 0.38,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
-      "shell.wallpaper": null,
-      "home.composer.background": {
-        "asset": "composer-drink-compact",
-        "fit": "contain",
-        "opacity": 0.48,
-        "focalPoint": {
-          "x": 1,
           "y": 1
         },
-        "outset": {
-          "left": 0,
-          "right": 6,
-          "bottom": 4
-        },
         "compact": {
-          "asset": "composer-drink-compact",
+          "asset": "youth-foreground",
           "fit": "contain",
-          "opacity": 0.48,
+          "opacity": 1,
           "focalPoint": {
-            "x": 1,
+            "x": 0.5,
             "y": 1
-          },
-          "outset": {
-            "left": 0,
-            "right": 6,
-            "bottom": 4
           }
         },
         "regular": {
-          "asset": "composer-drink-wide",
+          "asset": "youth-foreground",
           "fit": "contain",
-          "opacity": 0.48,
+          "opacity": 1,
           "focalPoint": {
-            "x": 1,
+            "x": 0.5,
             "y": 1
-          },
-          "outset": {
-            "left": 0,
-            "right": 6,
-            "bottom": 4
           }
         }
       },
-      "home.composer.decoration": null
+      "home.wallpaper": null,
+      "shell.wallpaper": null,
+      "home.composer.background": null,
+      "home.composer.decoration": null,
+      "navigation.background": null,
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     }
   },
   "homeIdentity": {
@@ -681,16 +427,17 @@
       "mode": "default"
     }
   },
-  "description": "A round cat-eared service robot offers a drink to a little courier dog. Cheerful futuristic mascot illustration in coral, cream and turquoise.",
+  "description": "Soda circuit: retain the coral service robot and courier dog on an open cream canvas; remove the duplicate scene characters. Borderless Home composition shared by phone and desktop.",
   "tags": [
     "mascot",
     "robot",
     "dog",
-    "future"
+    "future",
+    "borderless"
   ],
   "homePresentation": {
     "header": "cover",
-    "toolbarBackground": true
+    "toolbarBackground": false
   },
   "iconDirections": {
     "home.arrow": "up-right",
