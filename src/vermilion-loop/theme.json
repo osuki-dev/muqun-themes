@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "vermilion-loop",
   "name": "Vermilion Loop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Muqun",
   "license": "CC0-1.0",
   "preview": "preview",
@@ -117,6 +117,18 @@
     },
     "preview": {
       "path": "assets/preview.png"
+    },
+    "reply-communicator-v1": {
+      "path": "assets/reply-communicator-v1.png",
+      "sha256": "10a104f28ce6d58452e24b9346fb129a98d7dc53e60ebf7f1873c13d058e818a"
+    },
+    "kit-icon-bots": {
+      "path": "assets/kit-icon-bots.png",
+      "sha256": "f2d9762656d0fe9cede409f2adb9477ed1aa1bb0325b8523f7b8c587d16a84a5"
+    },
+    "kit-action-bot-manage": {
+      "path": "assets/kit-action-bot-manage.png",
+      "sha256": "1c21ba17dd4f33e128e6c939c769a8e6f4b6bf026b5d71c7fc73624823e5f1c2"
     }
   },
   "decoration": {
@@ -149,9 +161,33 @@
     "launch.artwork": {
       "asset": "courier",
       "fit": "contain"
+    },
+    "home.reply.artwork": {
+      "asset": "reply-communicator-v1",
+      "fit": "contain",
+      "opacity": 1
+    },
+    "home.bots.artwork": {
+      "asset": "kit-action-bot-manage",
+      "fit": "contain",
+      "opacity": 1
+    },
+    "home.bot-manage.artwork": {
+      "asset": "kit-action-bot-manage",
+      "fit": "contain",
+      "opacity": 1
     }
   },
-  "icons": {},
+  "icons": {
+    "home.bots": {
+      "asset": "kit-icon-bots",
+      "render": "template"
+    },
+    "home.bot-manage": {
+      "asset": "kit-icon-bots",
+      "render": "template"
+    }
+  },
   "homeIdentity": {
     "name": {
       "mode": "custom",
