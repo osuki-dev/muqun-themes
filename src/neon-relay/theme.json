@@ -1,0 +1,179 @@
+{
+  "format": "muqun-theme",
+  "schemaVersion": 1,
+  "id": "neon-relay",
+  "name": "Neon Relay",
+  "version": "1.0.0",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "preview": "preview",
+  "variants": {
+    "light": {
+      "colors": {
+        "background": "#F0F3E9",
+        "surface": "#F8FAF0",
+        "surfaceRaised": "#E0E7D8",
+        "border": "#E0DAD1",
+        "borderStrong": "#C2B9AE",
+        "text": "#151A1C",
+        "textMuted": "#434E50",
+        "textSubtle": "#536062",
+        "textDisabled": "#A7ADB8",
+        "primary": "#2444C7",
+        "onPrimary": "#FFFFFF",
+        "primarySubtle": "#2444C70C",
+        "danger": "#9E1F14",
+        "dangerSubtle": "#9E1F140C",
+        "success": "#177A53",
+        "warning": "#8A5710",
+        "info": "#354D0F"
+      },
+      "terminal": {
+        "background": "#F0F3E9",
+        "foreground": "#151A1C",
+        "cursor": "#2444C7",
+        "link": "#354D0F",
+        "selection": "#2444C740",
+        "ansi": [
+          "#050B12",
+          "#D93025",
+          "#027A48",
+          "#B54708",
+          "#3538CD",
+          "#6941C6",
+          "#0E7090",
+          "#475467",
+          "#6A7281",
+          "#B42318",
+          "#027A48",
+          "#B54708",
+          "#3E63FF",
+          "#7F56D9",
+          "#0E7090",
+          "#050B12"
+        ]
+      },
+      "surfaces": {
+        "backgroundOpacity": 0.98
+      }
+    },
+    "dark": {
+      "colors": {
+        "background": "#101516",
+        "surface": "#182022",
+        "surfaceRaised": "#243034",
+        "border": "#1C2532",
+        "borderStrong": "#2E3A4A",
+        "text": "#F2F8E8",
+        "textMuted": "#BBC8BC",
+        "textSubtle": "#9BAFA2",
+        "textDisabled": "#6B7585",
+        "primary": "#D8F959",
+        "onPrimary": "#111810",
+        "primarySubtle": "#D8F9590C",
+        "danger": "#FF9C90",
+        "dangerSubtle": "#FF9C900C",
+        "success": "#34C08B",
+        "warning": "#F0A93C",
+        "info": "#94B8FF"
+      },
+      "terminal": {
+        "background": "#101516",
+        "foreground": "#F2F8E8",
+        "cursor": "#D8F959",
+        "link": "#94B8FF",
+        "selection": "#D8F95940",
+        "ansi": [
+          "#0C121A",
+          "#F2554A",
+          "#34C08B",
+          "#F0A93C",
+          "#7DA2FF",
+          "#C7A0FF",
+          "#67E3F9",
+          "#B6BDC8",
+          "#6B7585",
+          "#FDA29B",
+          "#6CE9A6",
+          "#FEC84B",
+          "#A4BCFD",
+          "#D6BBFB",
+          "#A5F0FC",
+          "#FCFBFA"
+        ]
+      },
+      "surfaces": {
+        "backgroundOpacity": 0.98
+      }
+    }
+  },
+  "materials": {},
+  "assets": {
+    "courier": {
+      "path": "assets/courier.png"
+    },
+    "brush": {
+      "path": "assets/brush.png"
+    },
+    "preview": {
+      "path": "assets/preview.png"
+    }
+  },
+  "decoration": {
+    "home.artwork": {
+      "asset": "courier",
+      "fit": "contain",
+      "focalPoint": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "compact": {
+        "asset": "courier",
+        "fit": "contain"
+      },
+      "regular": {
+        "asset": "courier",
+        "fit": "contain"
+      }
+    },
+    "shell.wallpaper": {
+      "asset": "brush",
+      "fit": "cover",
+      "opacity": 0.15
+    },
+    "home.wallpaper": {
+      "asset": "brush",
+      "fit": "cover",
+      "opacity": 0.28
+    },
+    "launch.artwork": {
+      "asset": "courier",
+      "fit": "contain"
+    }
+  },
+  "icons": {},
+  "homeIdentity": {
+    "name": {
+      "mode": "custom",
+      "text": "RELAY. MUQUN"
+    },
+    "logo": {
+      "mode": "hidden"
+    },
+    "artwork": {
+      "mode": "default"
+    }
+  },
+  "description": "Original punk courier illustration with borderless editorial ink, paired light and dark palettes, and shared mobile/desktop artwork.",
+  "tags": [
+    "anime",
+    "punk",
+    "courier",
+    "borderless",
+    "light",
+    "dark"
+  ],
+  "effects": {
+    "ambient": "none"
+  }
+}
