@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "vector-vixen",
   "name": "Vector Vixen",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
   "variants": {
@@ -28,7 +28,7 @@
         "info": "#285269"
       },
       "surfaces": {
-        "backgroundOpacity": 0.94
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#F1F4E9",
@@ -78,7 +78,7 @@
         "info": "#B4DDE7"
       },
       "surfaces": {
-        "backgroundOpacity": 0.94
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#151B19",
@@ -296,7 +296,14 @@
           "y": 0
         }
       }
-    }
+    },
+    "navigation.background": null,
+    "actions.background": null,
+    "cards.decoration": null,
+    "tabs.background": null,
+    "buttons.primary.background": null,
+    "home.composer.background": null,
+    "home.composer.decoration": null
   },
   "icons": {
     "chrome.back": {
@@ -334,40 +341,14 @@
   },
   "variantDecorations": {
     "light": {
-      "shell.wallpaper": {
-        "asset": "environment-continuity",
-        "fit": "cover",
-        "opacity": 0.16,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0
-        },
-        "compact": {
-          "asset": "environment-continuity",
-          "fit": "cover",
-          "opacity": 0.16,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        },
-        "regular": {
-          "asset": "environment-continuity",
-          "fit": "cover",
-          "opacity": 0.16,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        }
-      },
+      "shell.wallpaper": null,
       "home.artwork": {
         "asset": "home-hero",
         "fit": "contain",
         "opacity": 1,
         "focalPoint": {
           "x": 0.5,
-          "y": 0.5
+          "y": 1
         },
         "compact": {
           "asset": "home-hero",
@@ -375,7 +356,7 @@
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0.5
+            "y": 1
           }
         },
         "regular": {
@@ -384,14 +365,14 @@
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0.5
+            "y": 1
           }
         }
       },
       "home.wallpaper": {
         "asset": "environment-continuity",
         "fit": "cover",
-        "opacity": 0.45,
+        "opacity": 0.08,
         "focalPoint": {
           "x": 0.5,
           "y": 0
@@ -399,7 +380,7 @@
         "compact": {
           "asset": "environment-continuity",
           "fit": "cover",
-          "opacity": 0.45,
+          "opacity": 0.08,
           "focalPoint": {
             "x": 0.5,
             "y": 0
@@ -408,55 +389,14 @@
         "regular": {
           "asset": "environment-continuity",
           "fit": "cover",
-          "opacity": 0.45,
+          "opacity": 0.08,
           "focalPoint": {
             "x": 0.5,
             "y": 0
           }
         }
       },
-      "home.composer.background": {
-        "asset": "composer-continuity",
-        "fit": "contain",
-        "opacity": 0.44,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 1
-        },
-        "outset": {
-          "left": 12,
-          "right": 12,
-          "bottom": 8
-        },
-        "compact": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.44,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          },
-          "outset": {
-            "left": 12,
-            "right": 12,
-            "bottom": 8
-          }
-        },
-        "regular": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.44,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          },
-          "outset": {
-            "left": 12,
-            "right": 12,
-            "bottom": 8
-          }
-        }
-      },
+      "home.composer.background": null,
       "home.composer.decoration": null,
       "launch.artwork": {
         "asset": "home-hero",
@@ -484,10 +424,43 @@
             "y": 0.5
           }
         }
-      }
+      },
+      "navigation.background": null,
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     },
     "dark": {
-      "shell.wallpaper": {
+      "shell.wallpaper": null,
+      "home.artwork": {
+        "asset": "home-hero",
+        "fit": "contain",
+        "opacity": 1,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 1
+        },
+        "compact": {
+          "asset": "home-hero",
+          "fit": "contain",
+          "opacity": 1,
+          "focalPoint": {
+            "x": 0.5,
+            "y": 1
+          }
+        },
+        "regular": {
+          "asset": "home-hero",
+          "fit": "contain",
+          "opacity": 1,
+          "focalPoint": {
+            "x": 0.5,
+            "y": 1
+          }
+        }
+      },
+      "home.wallpaper": {
         "asset": "environment-continuity",
         "fit": "cover",
         "opacity": 0.12,
@@ -514,102 +487,7 @@
           }
         }
       },
-      "home.artwork": {
-        "asset": "home-hero",
-        "fit": "contain",
-        "opacity": 1,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "home-hero",
-          "fit": "contain",
-          "opacity": 1,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "home-hero",
-          "fit": "contain",
-          "opacity": 1,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
-      "home.wallpaper": {
-        "asset": "environment-continuity",
-        "fit": "cover",
-        "opacity": 0.32,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0
-        },
-        "compact": {
-          "asset": "environment-continuity",
-          "fit": "cover",
-          "opacity": 0.32,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        },
-        "regular": {
-          "asset": "environment-continuity",
-          "fit": "cover",
-          "opacity": 0.32,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        }
-      },
-      "home.composer.background": {
-        "asset": "composer-continuity",
-        "fit": "contain",
-        "opacity": 0.58,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 1
-        },
-        "outset": {
-          "left": 12,
-          "right": 12,
-          "bottom": 8
-        },
-        "compact": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.58,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          },
-          "outset": {
-            "left": 12,
-            "right": 12,
-            "bottom": 8
-          }
-        },
-        "regular": {
-          "asset": "composer-continuity",
-          "fit": "contain",
-          "opacity": 0.58,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          },
-          "outset": {
-            "left": 12,
-            "right": 12,
-            "bottom": 8
-          }
-        }
-      },
+      "home.composer.background": null,
       "home.composer.decoration": null,
       "launch.artwork": {
         "asset": "home-hero",
@@ -637,7 +515,12 @@
             "y": 0.5
           }
         }
-      }
+      },
+      "navigation.background": null,
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     }
   },
   "homeIdentity": {
@@ -651,17 +534,22 @@
       "mode": "default"
     }
   },
-  "description": "An original silver-haired fox-helmet courier in acid lime, gunmetal and titanium. Sharp anime cel shading and racing geometry frame focused surfaces, with character banners, mechanical glyphs and a complete day/night terminal palette.",
+  "description": "Vector dispatch: acid-lime racing accents, titanium courier and companion; keep crisp silhouettes without panel decorations. Borderless Home composition shared by phone and desktop.",
   "tags": [
     "anime",
     "cyber-kawaii",
     "mecha",
     "racing",
     "lime",
-    "courier"
+    "courier",
+    "borderless"
   ],
   "preview": "preview",
   "iconDirections": {
     "home.arrow": "up-right"
+  },
+  "homePresentation": {
+    "header": "cover",
+    "toolbarBackground": false
   }
 }
