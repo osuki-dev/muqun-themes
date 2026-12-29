@@ -28,3 +28,7 @@ Version 1.1.11 separates complete human/animal poses into transparent day/night 
 Version 1.1.12 increases transparent head/boot margins for native header and composer clearance, retaining complete poses.
 
 Version 1.1.13 uses grounded, complete full scenes for regular tablet wallpaper, with its separate regular foreground disabled. Compact phone artwork and ancillary asset bytes are preserved.
+
+## Composition illustration update
+
+`assets/composition-figure.png` and `assets/preview.png` are original AI-assisted artwork created for this theme with the built-in image generation tool. The source character identity, costume and pose were preserved while adding transparent safety margins. No third-party character or photograph was used. The preview shows this character against the theme's light and dark palettes.
