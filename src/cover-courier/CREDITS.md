@@ -48,3 +48,7 @@ Home input artwork is unchanged. Resolved mode/width declarations (responsive im
 | dark | regular | `{"asset":"composer-continuity","fit":"contain","opacity":0.26,"focalPoint":{"x":0.5,"y":0}}` | none |
 
 Omitted outset edges resolve to zero. Missing background/overhang paints nothing. Classic and Editorial share these slots. Source integrity, schema/asset validation, contrast and in-memory source packing are checked separately from visual inspection. Native phone/Pad checks in both layouts and modes (long drafts, keyboard, parameters open/closed and voice-to-text) remain unperformed; no theme was imported or auto-applied.
+
+## 1.0.14 original character and composition
+
+The new composition figure and gallery cover are original fictional adult anime artwork generated for Muqun using OpenAI built-in image generation. The figure was reframed with transparent margins to preserve the complete silhouette. No third-party characters, logos, photographs or text were introduced. License: All rights reserved.
