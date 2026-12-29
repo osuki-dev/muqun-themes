@@ -39,3 +39,7 @@ Home input artwork is unchanged. Resolved mode/width declarations (responsive im
 | dark | regular | `{"asset":"composer-edge-regular","fit":"cover","opacity":0.8,"focalPoint":{"x":0.5,"y":1},"outset":{"left":12,"right":12,"bottom":8}}` | none |
 
 Omitted outset edges resolve to zero. Missing background/overhang paints nothing. Classic and Editorial share these slots. Source integrity, schema/asset validation, contrast and in-memory source packing are checked separately from visual inspection. Native phone/Pad checks in both layouts and modes (long drafts, keyboard, parameters open/closed and voice-to-text) remain unperformed; no theme was imported or auto-applied.
+
+## Composition illustration update
+
+`assets/composition-figure.png` and `assets/preview.png` are original AI-assisted artwork created for this theme with the built-in image generation tool. The source character identity, costume and pose were preserved while adding transparent safety margins. No third-party character or photograph was used. The preview shows this character against the theme's light and dark palettes.
