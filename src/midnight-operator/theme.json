@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "midnight-operator",
   "name": "Midnight Operator",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "author": "Muqun Theme Collection",
   "license": "CC-BY-4.0",
   "preview": "preview",
@@ -17,9 +17,9 @@
         "textMuted": "#2F4650",
         "textSubtle": "#354A54",
         "textDisabled": "#8F918F",
-        "primary": "#345400",
+        "primary": "#0E5A70",
         "onPrimary": "#FFFFFF",
-        "primarySubtle": "#34540010",
+        "primarySubtle": "#0E5A7012",
         "border": "#BDCDD2",
         "borderStrong": "#6C818B",
         "danger": "#932F25",
@@ -31,7 +31,7 @@
       "terminal": {
         "background": "#EEF1F2",
         "foreground": "#10212B",
-        "cursor": "#345400",
+        "cursor": "#0E5A70",
         "link": "#075971",
         "selection": "#34540028",
         "ansi": [
@@ -67,9 +67,9 @@
         "textMuted": "#D4E3DC",
         "textSubtle": "#BDCFCC",
         "textDisabled": "#768396",
-        "primary": "#C5E978",
-        "onPrimary": "#1B2A0B",
-        "primarySubtle": "#C5E97812",
+        "primary": "#8EDAE8",
+        "onPrimary": "#10232B",
+        "primarySubtle": "#8EDAE812",
         "border": "#3B535F",
         "borderStrong": "#7795A0",
         "danger": "#FFC0AA",
@@ -81,7 +81,7 @@
       "terminal": {
         "background": "#111922",
         "foreground": "#F4F9EE",
-        "cursor": "#C5E978",
+        "cursor": "#8EDAE8",
         "link": "#A3DFEA",
         "selection": "#C5E97828",
         "ansi": [
@@ -116,83 +116,93 @@
     "actions": "solid"
   },
   "assets": {
-    "navigation": {
-      "path": "assets/navigation.png",
-      "sha256": "b4ab09755114afa68c351b8e09fdf3acb5037b49793ca8678ad46c016f27c2de"
-    },
     "composer": {
       "path": "assets/composer.png",
       "sha256": "b6882d73c170585703f1dbf63110b51b4f3b37d1ff1825616ac0e29915da4083"
     },
-    "actions": {
-      "path": "assets/actions.png",
-      "sha256": "8523d370a1afec65d8d3855582ce70b2d35231b80a33511bdaf302511574f5af"
-    },
-    "cards": {
-      "path": "assets/cards.png",
-      "sha256": "59e8bf4a0a1cb6c09444945808bdae2606b3da7f659918b0ef1737b916037b8a"
-    },
-    "buttons": {
-      "path": "assets/buttons.png",
-      "sha256": "d90df9b90bf49e322323f95680da642c7464cbfc4eb0cb5e6487dce49d5cdc61"
-    },
-    "tabs": {
-      "path": "assets/tabs.png",
-      "sha256": "0a1e3d7a77e933f628ad9abd10693c19e7e678f542f7abed45119dfcb00a1cbe"
-    },
-    "icon-back": {
-      "path": "assets/icon-back.png",
-      "sha256": "396a85eb072095a45866d7b9198f08b35024c4c7d8084ab02d05b760f48364ec"
-    },
-    "icon-send": {
-      "path": "assets/icon-send.png",
-      "sha256": "f5cd87f6183047de61f95d0fb9996d84cf19bb81bfb4350156b3612719ff5d68"
-    },
-    "icon-attach": {
-      "path": "assets/icon-attach.png",
-      "sha256": "892fc8d6196eebf0c56b9a6019450e8c60c3b1a0e3aa6d770c24321fa7a85a2a"
-    },
-    "icon-create": {
-      "path": "assets/icon-create.png",
-      "sha256": "af9493a7c5e57feb5255f47bbdf8b0eeb2a21fdf0f20f837a9c82af6615a21a2"
-    },
-    "icon-scan": {
-      "path": "assets/icon-scan.png",
-      "sha256": "e877c63693efa1e4cac475cab096d0e560e9062d304e8ca7d5b0c92df1a7ea54"
-    },
-    "icon-settings": {
-      "path": "assets/icon-settings.png",
-      "sha256": "d43cd974c89b37220210107bb1be059bb1848b16d8aaf2ea965a8f056f8e0d8b"
-    },
-    "icon-arrow": {
-      "path": "assets/icon-arrow.png",
-      "sha256": "51857fcd288411ff7ed703d8a2b3069a7a613d3bae4dbf1299188a3450dc9a92"
-    },
-    "launch": {
-      "path": "assets/launch.png",
-      "sha256": "741d5dab606868da9871928ff4740ecb03fb7c47dba3eccf1c8d890d6421c867"
-    },
-    "empty": {
-      "path": "assets/empty.png",
-      "sha256": "741d5dab606868da9871928ff4740ecb03fb7c47dba3eccf1c8d890d6421c867"
-    },
-    "home-artwork": {
-      "path": "assets/home-artwork.png",
-      "sha256": "2cf192f5a4cc88b15daccb864792970e5cdfec02ad8ab318863948528fcf91ec"
-    },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "60eb3a30adeff4bc20789e04c58608afa5542405dcb7bd37cb180dbebc0c1f49"
+      "sha256": "adac7e703ced121c9341efcf7852a378a5189f66ed585ded00623cd4594022b9"
     },
-    "home-composer-accent": {
-      "path": "assets/home-composer-accent.png"
+    "composition-figure": {
+      "path": "assets/composition-figure.webp",
+      "sha256": "dabd97f7258773933209e3b50d3b1d6ee24cb48826dbca84665b320fccbc6923"
     },
-    "icon-parameters": {
-      "path": "assets/icon-parameters.png",
-      "sha256": "4075e5c5e8ca44f51f5c3ae5f707c4c38e15e1d9eebfdbced9a39f61a73628e3"
+    "kit-icon-back": {
+      "path": "assets/kit-icon-back.png",
+      "sha256": "2858dc6e1a5b3af54b39ae9d0dcf968664b15da99cf2e1d442a5c37b108cfbed"
     },
-    "home-environment": {
-      "path": "assets/home-environment.png"
+    "kit-icon-send": {
+      "path": "assets/kit-icon-send.png",
+      "sha256": "750b9141c348d8ea4d10baecf591b6c134cf956add7e11ecb8a4767829335f73"
+    },
+    "kit-icon-attach": {
+      "path": "assets/kit-icon-attach.png",
+      "sha256": "1db6542bd597d9010de5cf21653d79c98c6d3c3aa77bf25b813cd18026d3551a"
+    },
+    "kit-icon-create": {
+      "path": "assets/kit-icon-create.png",
+      "sha256": "ee35d153461bf0ec719755373ae49414757fcc8e09e52d120623c4957da88bd4"
+    },
+    "kit-icon-scan": {
+      "path": "assets/kit-icon-scan.png",
+      "sha256": "7d26ec3f48bf1a8080080b606edba2a260ace9b32a2e8595250d1784cdd564a1"
+    },
+    "kit-icon-settings": {
+      "path": "assets/kit-icon-settings.png",
+      "sha256": "d940927e8187c805bb127bd46692f8c66e2e0d2de04e5b12e446f9223b6df697"
+    },
+    "kit-icon-parameters": {
+      "path": "assets/kit-icon-parameters.png",
+      "sha256": "afedf95709c91094c55361f78e3150599c93eb0c8a792afbbbe587ef2e9bd46c"
+    },
+    "kit-icon-conversation": {
+      "path": "assets/kit-icon-conversation.png",
+      "sha256": "3943d7e469969d6f7841743bb316e1f5b99328dd5252644249b425f4d4cfd808"
+    },
+    "kit-icon-arrow": {
+      "path": "assets/kit-icon-arrow.png",
+      "sha256": "cb32bbe7b515bab802caf5527d8990590a188788e53e259191ba4f9e9dc86756"
+    },
+    "kit-icon-search": {
+      "path": "assets/kit-icon-search.png",
+      "sha256": "4d115f1db8ddefb7c6c3b732b19a67123de58686f9015a3c896e4e7874256317"
+    },
+    "kit-icon-close": {
+      "path": "assets/kit-icon-close.png",
+      "sha256": "621a582de2c3f80f4219f58176d263076ca2d207844e97fa6017629ddb4fd886"
+    },
+    "kit-icon-bots": {
+      "path": "assets/kit-icon-bots.png",
+      "sha256": "d2b4df4f2d105074efb3201dc2f8a945daa2723c3a9d905bc8115ab066f32e43"
+    },
+    "kit-icon-terminal": {
+      "path": "assets/kit-icon-terminal.png",
+      "sha256": "425c17b49598e101c6edeec8cf1bffa9fc6497eae702714726fc278c2641b316"
+    },
+    "kit-icon-computer": {
+      "path": "assets/kit-icon-computer.png",
+      "sha256": "4761e1b799cdecfad5ba04f36cda2ca80db5d0760df6974bac9fc22136d6fdc6"
+    },
+    "kit-icon-project": {
+      "path": "assets/kit-icon-project.png",
+      "sha256": "888b630b32fcbcd51815a02e58ce3b0619af8c9623d433ef1a0013e79341ec5e"
+    },
+    "kit-icon-attention": {
+      "path": "assets/kit-icon-attention.png",
+      "sha256": "98301dc4c092c48a6abc244ac6ab03fed91c4db736d3666a31256146fa1bf914"
+    },
+    "kit-action-reply": {
+      "path": "assets/kit-action-reply.png",
+      "sha256": "d5af4461f11f2e65427e157760f8f664d0f7d41168c3544eb321ee9030e8fb34"
+    },
+    "kit-action-bot-manage": {
+      "path": "assets/kit-action-bot-manage.png",
+      "sha256": "6a0bedad62ab7cf3c496945df34f0ca681c5e6a09d1e86aa8ac771e636bfb129"
+    },
+    "kit-action-session-create": {
+      "path": "assets/kit-action-session-create.png",
+      "sha256": "cc778ea11ecc8d3fcea5c05ace2d5e7434e8574d5a8f42955de4049b0c23833d"
     }
   },
   "decoration": {
@@ -229,251 +239,211 @@
     "buttons.primary.background": null,
     "tabs.background": null,
     "launch.artwork": {
-      "asset": "launch",
+      "asset": "composition-figure",
       "fit": "contain",
       "opacity": 1,
       "focalPoint": {
         "x": 0.5,
         "y": 0.5
-      },
-      "compact": {
-        "asset": "launch",
-        "fit": "contain",
-        "opacity": 1,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      },
-      "regular": {
-        "asset": "launch",
-        "fit": "contain",
-        "opacity": 1,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
       }
     },
     "empty.artwork": {
-      "asset": "empty",
+      "asset": "composition-figure",
       "fit": "contain",
       "opacity": 1,
       "focalPoint": {
         "x": 0.5,
         "y": 0.5
-      },
-      "compact": {
-        "asset": "empty",
-        "fit": "contain",
-        "opacity": 1,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
-      },
-      "regular": {
-        "asset": "empty",
-        "fit": "contain",
-        "opacity": 1,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        }
       }
     },
     "home.artwork": {
-      "asset": "home-artwork",
+      "asset": "composition-figure",
       "fit": "contain",
       "opacity": 1,
       "focalPoint": {
         "x": 0.5,
-        "y": 0.08
-      },
-      "compact": {
-        "asset": "home-artwork",
-        "fit": "contain",
-        "opacity": 1,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.08
-        }
-      },
-      "regular": {
-        "asset": "home-artwork",
-        "fit": "contain",
-        "opacity": 1,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.08
-        }
+        "y": 0.5
       }
     },
     "home.composer.background": null,
-    "home.composer.decoration": null
+    "home.composer.decoration": null,
+    "home.wallpaper": null,
+    "shell.wallpaper": null,
+    "home.reply.artwork": {
+      "asset": "kit-action-reply",
+      "fit": "contain",
+      "opacity": 1
+    },
+    "home.bot-manage.artwork": {
+      "asset": "kit-action-bot-manage",
+      "fit": "contain",
+      "opacity": 1
+    },
+    "home.session-create.artwork": {
+      "asset": "kit-action-session-create",
+      "fit": "contain",
+      "opacity": 1
+    },
+    "home.bots.artwork": {
+      "asset": "kit-action-bot-manage",
+      "fit": "contain",
+      "opacity": 1
+    }
   },
   "icons": {
     "chrome.back": {
-      "asset": "icon-back",
+      "asset": "kit-icon-back",
       "render": "template"
     },
     "chrome.send": {
-      "asset": "icon-send",
+      "asset": "kit-icon-send",
       "render": "template"
     },
     "chrome.attach": {
-      "asset": "icon-attach",
+      "asset": "kit-icon-attach",
       "render": "template"
     },
     "chrome.create": {
-      "asset": "icon-create",
+      "asset": "kit-icon-create",
       "render": "template"
     },
     "chrome.scan": {
-      "asset": "icon-scan",
+      "asset": "kit-icon-scan",
       "render": "template"
     },
     "chrome.settings": {
-      "asset": "icon-settings",
-      "render": "template"
-    },
-    "home.arrow": {
-      "asset": "icon-arrow",
+      "asset": "kit-icon-settings",
       "render": "template"
     },
     "chrome.parameters": {
-      "asset": "icon-parameters",
+      "asset": "kit-icon-parameters",
+      "render": "template"
+    },
+    "chrome.conversation": {
+      "asset": "kit-icon-conversation",
+      "render": "template"
+    },
+    "home.arrow": {
+      "asset": "kit-icon-arrow",
+      "render": "template"
+    },
+    "chrome.search": {
+      "asset": "kit-icon-search",
+      "render": "template"
+    },
+    "chrome.close": {
+      "asset": "kit-icon-close",
+      "render": "template"
+    },
+    "home.bots": {
+      "asset": "kit-icon-bots",
+      "render": "template"
+    },
+    "home.bot-manage": {
+      "asset": "kit-icon-bots",
+      "render": "template"
+    },
+    "home.sessions": {
+      "asset": "kit-icon-conversation",
+      "render": "template"
+    },
+    "home.terminal": {
+      "asset": "kit-icon-terminal",
+      "render": "template"
+    },
+    "home.computer": {
+      "asset": "kit-icon-computer",
+      "render": "template"
+    },
+    "home.project": {
+      "asset": "kit-icon-project",
+      "render": "template"
+    },
+    "home.disclosure": {
+      "asset": "kit-icon-arrow",
+      "render": "template"
+    },
+    "home.attention": {
+      "asset": "kit-icon-attention",
       "render": "template"
     }
   },
   "variantDecorations": {
     "light": {
       "shell.wallpaper": null,
-      "home.wallpaper": {
-        "asset": "home-environment",
-        "fit": "cover",
-        "opacity": 0.08,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0
-        },
-        "compact": {
-          "asset": "home-environment",
-          "fit": "cover",
-          "opacity": 0.08,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        },
-        "regular": {
-          "asset": "home-environment",
-          "fit": "contain",
-          "opacity": 0.08,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        }
-      },
+      "home.wallpaper": null,
       "home.composer.background": null,
       "home.composer.decoration": null,
       "home.artwork": {
-        "asset": "home-artwork",
+        "asset": "composition-figure",
         "fit": "contain",
-        "opacity": 1,
+        "opacity": 0.7,
         "focalPoint": {
           "x": 0.5,
-          "y": 1
-        },
-        "compact": {
-          "asset": "home-artwork",
-          "fit": "contain",
-          "opacity": 1,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          }
-        },
-        "regular": {
-          "asset": "home-artwork",
-          "fit": "contain",
-          "opacity": 1,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          }
+          "y": 0.5
         }
       },
       "navigation.background": null,
       "actions.background": null,
       "cards.decoration": null,
       "tabs.background": null,
-      "buttons.primary.background": null
+      "buttons.primary.background": null,
+      "launch.artwork": {
+        "asset": "composition-figure",
+        "fit": "contain",
+        "opacity": 1,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "empty.artwork": {
+        "asset": "composition-figure",
+        "fit": "contain",
+        "opacity": 1,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
     },
     "dark": {
       "shell.wallpaper": null,
-      "home.wallpaper": {
-        "asset": "home-environment",
-        "fit": "cover",
-        "opacity": 0.12,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0
-        },
-        "compact": {
-          "asset": "home-environment",
-          "fit": "cover",
-          "opacity": 0.12,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        },
-        "regular": {
-          "asset": "home-environment",
-          "fit": "contain",
-          "opacity": 0.12,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0
-          }
-        }
-      },
+      "home.wallpaper": null,
       "home.composer.background": null,
       "home.composer.decoration": null,
       "home.artwork": {
-        "asset": "home-artwork",
+        "asset": "composition-figure",
         "fit": "contain",
-        "opacity": 1,
+        "opacity": 0.8,
         "focalPoint": {
           "x": 0.5,
-          "y": 1
-        },
-        "compact": {
-          "asset": "home-artwork",
-          "fit": "contain",
-          "opacity": 1,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          }
-        },
-        "regular": {
-          "asset": "home-artwork",
-          "fit": "contain",
-          "opacity": 1,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 1
-          }
+          "y": 0.5
         }
       },
       "navigation.background": null,
       "actions.background": null,
       "cards.decoration": null,
       "tabs.background": null,
-      "buttons.primary.background": null
+      "buttons.primary.background": null,
+      "launch.artwork": {
+        "asset": "composition-figure",
+        "fit": "contain",
+        "opacity": 1,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "empty.artwork": {
+        "asset": "composition-figure",
+        "fit": "contain",
+        "opacity": 1,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
     }
   },
   "homeIdentity": {
@@ -488,11 +458,12 @@
       "mode": "default"
     }
   },
-  "description": "Night frequency: charcoal field operator, lime details and a low-contrast city ground; retain the seated radio silhouette. Borderless Home composition shared by phone and desktop.",
+  "description": "A silver-haired operator sits on a glass stool, looking into the open reading field. Cyan receiver lights and tailored charcoal clothing define a cool, unhurried midnight composition.",
   "tags": [
-    "editorial",
-    "illustration",
-    "urban",
+    "anime",
+    "operator",
+    "cyan",
+    "midnight",
     "borderless"
   ],
   "homePresentation": {
@@ -500,8 +471,48 @@
     "toolbarBackground": false
   },
   "iconDirections": {
-    "home.arrow": "up-right",
     "chrome.back": "left",
-    "chrome.send": "right"
+    "chrome.send": "up-right",
+    "home.arrow": "up-right",
+    "home.disclosure": "up-right"
+  },
+  "homeComposition": {
+    "default": {
+      "offsetX": 0,
+      "offsetY": 0
+    },
+    "classic": {
+      "anchor": "bottom-left",
+      "width": 0.86,
+      "height": 0.72,
+      "fade": "right",
+      "fadeStrength": 0.32,
+      "regular": {
+        "width": 0.7,
+        "height": 0.86
+      }
+    },
+    "editorial": {
+      "anchor": "bottom-left",
+      "width": 0.78,
+      "height": 0.83,
+      "fade": "right",
+      "fadeStrength": 0.28,
+      "regular": {
+        "width": 0.55,
+        "height": 0.92
+      }
+    },
+    "desktop": {
+      "anchor": "bottom-left",
+      "width": 0.48,
+      "height": 0.9,
+      "fade": "right",
+      "fadeStrength": 0.28,
+      "compact": {
+        "width": 0.8,
+        "height": 0.74
+      }
+    }
   }
 }
