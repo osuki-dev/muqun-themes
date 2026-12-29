@@ -192,10 +192,6 @@
       "path": "assets/kit-icon-attention.png",
       "sha256": "f7a60bd77be5f621dc7584f733c959172612a6b068f42eb2a593ff6c6a87e175"
     },
-    "kit-action-reply": {
-      "path": "assets/kit-action-reply.png",
-      "sha256": "a8e1c6dee085b7f51a7c92e8718016b9b949b25361d79ab51198a2e16c90b06a"
-    },
     "kit-action-bot-manage": {
       "path": "assets/kit-action-bot-manage.png",
       "sha256": "ad8077d013e4b0991b093b8f12dada18b7504560d8eb7cf4dc889836c0bfb488"
@@ -203,6 +199,10 @@
     "kit-action-session-create": {
       "path": "assets/kit-action-session-create.png",
       "sha256": "f1609ab38559bf851416f4790400e9cc92d9f9e38d78387feaf2550690bbd53e"
+    },
+    "kit-action-reply-wide": {
+      "path": "assets/kit-action-reply-wide.png",
+      "sha256": "cc7bd7f9eae6f864db67123ca379b5cceccd689441a5ee1ef9e26ff01b57650a"
     }
   },
   "decoration": {
@@ -243,7 +243,7 @@
     "home.wallpaper": null,
     "shell.wallpaper": null,
     "home.reply.artwork": {
-      "asset": "kit-action-reply",
+      "asset": "kit-action-reply-wide",
       "fit": "contain",
       "opacity": 1
     },
@@ -539,6 +539,40 @@
       "compact": {
         "width": 0.8,
         "height": 0.74
+      }
+    }
+  },
+  "homeActionSizes": {
+    "home.reply.artwork": {
+      "width": 120,
+      "height": 48,
+      "regular": {
+        "width": 150,
+        "height": 60
+      }
+    },
+    "home.bots.artwork": {
+      "width": 48,
+      "height": 54,
+      "regular": {
+        "width": 56,
+        "height": 62
+      }
+    },
+    "home.bot-manage.artwork": {
+      "width": 48,
+      "height": 54,
+      "compact": {
+        "width": 48,
+        "height": 48
+      }
+    },
+    "home.session-create.artwork": {
+      "width": 48,
+      "height": 52,
+      "regular": {
+        "width": 56,
+        "height": 60
       }
     }
   }
