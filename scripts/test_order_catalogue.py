@@ -11,7 +11,7 @@ spec.loader.exec_module(module)
 
 
 class CatalogueChronologyTest(unittest.TestCase):
-    def test_new_sources_sort_first_but_rebuilds_keep_publication_date(self):
+    def test_updates_move_first_without_changing_first_publication(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             def git(*args, date=None):
@@ -27,15 +27,22 @@ class CatalogueChronologyTest(unittest.TestCase):
                 (folder / 'theme.json').write_text('{}')
                 git('add', '.')
                 git('commit', '-qm', name, date=date)
-            catalogue = {'themes': [{'id': 'alpha'}, {'id': 'zulu'}]}
+            catalogue = {'themes': [{'id': 'alpha', 'version': '1.0.0', 'sha256': 'a'}, {'id': 'zulu', 'version': '1.0.0', 'sha256': 'z'}]}
             first = module.order_catalogue(root, catalogue, {})
             self.assertEqual([row['id'] for row in first['themes']], ['zulu', 'alpha'])
             (root / 'src/alpha/theme.json').write_text('{"version": "2.0.0"}')
             git('add', '.')
             git('commit', '-qm', 'rebuild old theme', date='2026-03-01T00:00:00Z')
             self.assertEqual(module.order_catalogue(root, catalogue, first), first)
+            updated_catalogue = {'themes': [{'id': 'alpha', 'version': '2.0.0', 'sha256': 'b'}, catalogue['themes'][1]]}
+            updated = module.order_catalogue(root, updated_catalogue, first)
+            self.assertEqual([row['id'] for row in updated['themes']], ['alpha', 'zulu'])
+            self.assertEqual(updated['themes'][0]['publishedAt'], first['themes'][1]['publishedAt'])
+            self.assertEqual(module.order_catalogue(root, updated_catalogue, updated), updated)
             # Missing/invalid legacy dates are recovered from source history.
-            self.assertEqual(module.order_catalogue(root, catalogue, {'themes': [{'id': 'alpha', 'publishedAt': 'invalid'}]}), first)
+            recovered = module.order_catalogue(root, catalogue, {'themes': [{'id': 'alpha', 'publishedAt': 'invalid'}]})
+            self.assertEqual(recovered['themes'][0]['id'], 'alpha')
+            self.assertEqual(recovered['themes'][0]['publishedAt'], first['themes'][1]['publishedAt'])
             with self.assertRaises(ValueError):
                 module.order_catalogue(root, {'themes': [{'id': 'missing'}]}, {})
 

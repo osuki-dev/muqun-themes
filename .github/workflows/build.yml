@@ -3,8 +3,8 @@ name: Build
 # After a merge to main: pack the sources that changed, regenerate index.json,
 # verify the result, publish both to the `release` branch and mirror what
 # differs into R2. The release branch is rebuilt whole and force-pushed every
-# time, so it is always exactly what main produces and binaries never
-# accumulate in history. muqun.dev/api/themes/ serves the R2 mirror; that is
+# time; its tree retains immutable version archives as well as current aliases.
+# muqun.dev/api/themes/ serves the R2 mirror; that is
 # what the website, `muqun-theme list` and the app read.
 on:
   push:
@@ -36,14 +36,21 @@ jobs:
         # whose digest changed, everything else keeps its bytes and sha256, and
         # the R2 step below uploads only what differs.
         run: |
-          if git fetch --quiet origin release 2>/dev/null; then
+          if git ls-remote --exit-code --heads origin release > /dev/null; then
+            git fetch --quiet origin release
             git checkout --quiet origin/release -- dist index.json
             cp index.json previous-index.json
             echo "restored $(jq '.themes | length' index.json) theme(s) from release"
           else
+            status=$?
+            # Exit 2 means no release branch; auth/network failures must not erase history.
+            [ "$status" -eq 2 ] || exit "$status"
             echo '{"format":"muqun-themes-index","themes":[]}' > previous-index.json
             echo "no release branch yet: building everything"
           fi
+
+      - name: Preserve currently published versions before rebuilding
+        run: python3 scripts/archive-versions.py --index previous-index.json
 
       - name: Pack changed sources and regenerate the catalogue
         run: bunx @osuki-dev/muqun-theme@2.4.1 build
@@ -51,8 +58,11 @@ jobs:
       - name: Verify the result the way a full check would
         run: bunx @osuki-dev/muqun-theme@2.4.1 check
 
-      - name: Order the shared gallery by first publication
+      - name: Order the shared gallery by latest update
         run: python3 scripts/order-catalogue.py
+
+      - name: Retain immutable versions and attach history links
+        run: python3 scripts/archive-versions.py --publish
 
       - name: Mirror what changed to R2
         # Keys match the release branch exactly, so the `package` and
@@ -92,16 +102,32 @@ jobs:
           # with. New images go up before the index, like the packages. Do not
           # delete older preview URLs: readers may still have a cached index.
           mkdir -p dist/previews
-          for ext in webp png jpg; do
+          for ext in webp png jpg jpeg; do
             case "$ext" in
               webp) type=image/webp ;;
               png) type=image/png ;;
-              jpg) type=image/jpeg ;;
+              jpg|jpeg) type=image/jpeg ;;
             esac
             aws s3 sync dist/previews "$BUCKET/dist/previews" --endpoint-url "$ENDPOINT" \
               --exclude "*" --include "*.$ext" \
               --content-type "$type" --cache-control "public, max-age=3600"
           done
+
+          # Immutable artifacts first, mutable version lists second, current index last.
+          for ext in muqun-theme png webp jpg jpeg; do
+            case "$ext" in
+              muqun-theme) type=application/zip ;;
+              png) type=image/png ;;
+              webp) type=image/webp ;;
+              *) type=image/jpeg ;;
+            esac
+            aws s3 sync dist/versions "$BUCKET/dist/versions" --endpoint-url "$ENDPOINT" \
+              --exclude "*" --include "*.$ext" --content-type "$type" \
+              --cache-control "public, max-age=31536000, immutable"
+          done
+          aws s3 sync dist/versions "$BUCKET/dist/versions" --endpoint-url "$ENDPOINT" \
+            --exclude "*" --include "*/index.json" --content-type "application/json; charset=utf-8" \
+            --cache-control "public, max-age=60"
 
           aws s3 cp index.json "$BUCKET/index.json" --endpoint-url "$ENDPOINT" \
             --content-type "application/json; charset=utf-8" --cache-control "public, max-age=60"
