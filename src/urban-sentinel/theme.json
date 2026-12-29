@@ -3,15 +3,16 @@
   "schemaVersion": 1,
   "id": "urban-sentinel",
   "name": "Urban Sentinel",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "author": "Community",
   "license": "CC0-1.0",
-  "description": "An androgynous model strides across a rooftop in sage cargo trousers, a cropped black jacket and citron sling bag. Restrained technical-fashion photography.",
+  "description": "Rooftop studio: retain the sage and citron technical-fashion silhouette on a quiet studio canvas, including wide screens. Borderless Home composition shared by phone and desktop.",
   "tags": [
     "photography",
     "fashion",
     "urban",
-    "sage"
+    "sage",
+    "borderless"
   ],
   "preview": "preview",
   "variants": {
@@ -36,7 +37,7 @@
         "info": "#0C5CB2"
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#F1F0E7",
@@ -98,7 +99,7 @@
         "info": "#70A5FF"
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#09130F",
@@ -269,7 +270,12 @@
       "opacity": 0.85
     },
     "home.composer.background": null,
-    "home.composer.decoration": null
+    "home.composer.decoration": null,
+    "navigation.background": null,
+    "actions.background": null,
+    "cards.decoration": null,
+    "tabs.background": null,
+    "buttons.primary.background": null
   },
   "variantDecorations": {
     "light": {
@@ -279,7 +285,7 @@
         "opacity": 1,
         "focalPoint": {
           "x": 0.5,
-          "y": 0.5
+          "y": 1
         },
         "compact": {
           "asset": "youth-foreground",
@@ -287,56 +293,33 @@
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": null
-      },
-      "home.wallpaper": {
-        "asset": "youth-light-regular",
-        "fit": "cover",
-        "opacity": 0.32,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "youth-light-compact",
-          "fit": "cover",
-          "opacity": 0.32,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
+            "y": 1
           }
         },
         "regular": {
-          "asset": "youth-light-regular",
+          "asset": "youth-foreground",
           "fit": "contain",
           "opacity": 1,
           "focalPoint": {
-            "x": 0,
-            "y": 0.5
+            "x": 0.5,
+            "y": 1
           }
         }
       },
+      "home.wallpaper": null,
       "shell.wallpaper": null,
       "home.composer.background": null,
       "home.composer.decoration": null,
-      "navigation.background": {
-        "asset": "chrome-light",
-        "fit": "cover",
-        "opacity": 0.55
-      },
+      "navigation.background": null,
       "composer.background": {
         "asset": "chrome-light",
         "fit": "cover",
         "opacity": 0.55
       },
-      "actions.background": {
-        "asset": "chrome-light",
-        "fit": "cover",
-        "opacity": 0.55
-      }
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     },
     "dark": {
       "home.artwork": {
@@ -345,7 +328,7 @@
         "opacity": 1,
         "focalPoint": {
           "x": 0.5,
-          "y": 0.5
+          "y": 1
         },
         "compact": {
           "asset": "youth-foreground",
@@ -353,56 +336,33 @@
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": null
-      },
-      "home.wallpaper": {
-        "asset": "youth-dark-regular",
-        "fit": "cover",
-        "opacity": 0.38,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "youth-dark-compact",
-          "fit": "cover",
-          "opacity": 0.38,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
+            "y": 1
           }
         },
         "regular": {
-          "asset": "youth-dark-regular",
+          "asset": "youth-foreground",
           "fit": "contain",
           "opacity": 1,
           "focalPoint": {
-            "x": 0,
-            "y": 0.5
+            "x": 0.5,
+            "y": 1
           }
         }
       },
+      "home.wallpaper": null,
       "shell.wallpaper": null,
       "home.composer.background": null,
       "home.composer.decoration": null,
-      "navigation.background": {
-        "asset": "chrome-dark",
-        "fit": "cover",
-        "opacity": 0.55
-      },
+      "navigation.background": null,
       "composer.background": {
         "asset": "chrome-dark",
         "fit": "cover",
         "opacity": 0.55
       },
-      "actions.background": {
-        "asset": "chrome-dark",
-        "fit": "cover",
-        "opacity": 0.55
-      }
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null
     }
   },
   "homeIdentity": {
@@ -418,7 +378,7 @@
   },
   "homePresentation": {
     "header": "cover",
-    "toolbarBackground": true
+    "toolbarBackground": false
   },
   "icons": {
     "chrome.back": {
