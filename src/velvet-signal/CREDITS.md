@@ -43,3 +43,7 @@ Compact and regular slots explicitly contain the foreground. Native UI surfaces 
 ## Composer continuity
 
 Sparse transparent theme-specific input ornaments generated with OpenAI imagegen; exact prompt is recorded in ENVIRONMENT-PROMPTS.md. No character duplication, opaque input plate, or enclosing frame.
+
+## Composition illustration update
+
+`assets/composition-figure.png` and `assets/preview.png` are original AI-assisted artwork created for this theme with the built-in image generation tool. The source character identity, costume and pose were preserved while adding transparent safety margins. No third-party character or photograph was used. The preview shows this character against the theme's light and dark palettes.
