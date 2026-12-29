@@ -3,17 +3,18 @@
   "schemaVersion": 1,
   "id": "cyber-miko",
   "name": "Cyber Miko",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "author": "Muqun",
   "license": "CC0-1.0",
-  "description": "A welcoming shrine attendant in ivory and vermilion watercolor, quiet garden scenery, and restrained midnight lantern bloom. Separate wordless artwork and wallpaper for both Home layouts.",
+  "description": "Shrine signal: ivory and vermilion with subtle midnight architecture; the attendant is the only foreground subject. Borderless Home composition shared by phone and desktop.",
   "tags": [
     "anime",
     "cyberpunk",
     "miko",
     "torii",
     "shrine",
-    "neo-tokyo"
+    "neo-tokyo",
+    "borderless"
   ],
   "preview": "preview",
   "variants": {
@@ -38,7 +39,7 @@
         "info": "#154EA6"
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#F6F0E6",
@@ -100,7 +101,7 @@
         "info": "#80ACFF"
       },
       "surfaces": {
-        "backgroundOpacity": 1
+        "backgroundOpacity": 0.98
       },
       "terminal": {
         "background": "#1A1416",
@@ -194,7 +195,15 @@
       "sha256": "65a48da9ef095c6e194d122fa262425a4d403bc6e163a39bf46d45a1abd3ade4"
     }
   },
-  "decoration": {},
+  "decoration": {
+    "navigation.background": null,
+    "actions.background": null,
+    "cards.decoration": null,
+    "tabs.background": null,
+    "buttons.primary.background": null,
+    "home.composer.background": null,
+    "home.composer.decoration": null
+  },
   "variantDecorations": {
     "light": {
       "home.artwork": {
@@ -202,16 +211,16 @@
         "fit": "contain",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.62,
-          "y": 0.35
+          "x": 0.5,
+          "y": 1
         },
         "compact": {
           "asset": "figure",
           "fit": "contain",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.62,
-            "y": 0.35
+            "x": 0.5,
+            "y": 1
           }
         },
         "regular": {
@@ -219,15 +228,15 @@
           "fit": "contain",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.62,
-            "y": 0.35
+            "x": 0.5,
+            "y": 1
           }
         }
       },
       "home.wallpaper": {
         "asset": "wallpaper-light",
         "fit": "cover",
-        "opacity": 0.65,
+        "opacity": 0.1,
         "focalPoint": {
           "x": 0.7,
           "y": 0.6
@@ -235,7 +244,7 @@
         "compact": {
           "asset": "wallpaper-light",
           "fit": "cover",
-          "opacity": 0.65,
+          "opacity": 0.1,
           "focalPoint": {
             "x": 0.7,
             "y": 0.6
@@ -244,40 +253,14 @@
         "regular": {
           "asset": "wallpaper-light",
           "fit": "cover",
-          "opacity": 0.65,
+          "opacity": 0.1,
           "focalPoint": {
             "x": 0.7,
             "y": 0.6
           }
         }
       },
-      "shell.wallpaper": {
-        "asset": "wallpaper-light",
-        "fit": "cover",
-        "opacity": 0.2,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "wallpaper-light",
-          "fit": "cover",
-          "opacity": 0.2,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "wallpaper-light",
-          "fit": "cover",
-          "opacity": 0.2,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
+      "shell.wallpaper": null,
       "empty.artwork": {
         "asset": "figure",
         "fit": "contain",
@@ -332,33 +315,7 @@
           }
         }
       },
-      "navigation.background": {
-        "asset": "chrome-light",
-        "fit": "cover",
-        "opacity": 0.55,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "chrome-light",
-          "fit": "cover",
-          "opacity": 0.55,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "chrome-light",
-          "fit": "cover",
-          "opacity": 0.55,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
+      "navigation.background": null,
       "composer.background": {
         "asset": "chrome-light",
         "fit": "cover",
@@ -386,33 +343,12 @@
           }
         }
       },
-      "actions.background": {
-        "asset": "chrome-light",
-        "fit": "cover",
-        "opacity": 0.55,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "chrome-light",
-          "fit": "cover",
-          "opacity": 0.55,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "chrome-light",
-          "fit": "cover",
-          "opacity": 0.55,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      }
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null,
+      "home.composer.background": null,
+      "home.composer.decoration": null
     },
     "dark": {
       "home.artwork": {
@@ -420,16 +356,16 @@
         "fit": "contain",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.62,
-          "y": 0.35
+          "x": 0.5,
+          "y": 1
         },
         "compact": {
           "asset": "figure",
           "fit": "contain",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.62,
-            "y": 0.35
+            "x": 0.5,
+            "y": 1
           }
         },
         "regular": {
@@ -437,15 +373,15 @@
           "fit": "contain",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.62,
-            "y": 0.35
+            "x": 0.5,
+            "y": 1
           }
         }
       },
       "home.wallpaper": {
         "asset": "wallpaper-dark",
         "fit": "cover",
-        "opacity": 0.7,
+        "opacity": 0.18,
         "focalPoint": {
           "x": 0.7,
           "y": 0.6
@@ -453,7 +389,7 @@
         "compact": {
           "asset": "wallpaper-dark",
           "fit": "cover",
-          "opacity": 0.7,
+          "opacity": 0.18,
           "focalPoint": {
             "x": 0.7,
             "y": 0.6
@@ -462,40 +398,14 @@
         "regular": {
           "asset": "wallpaper-dark",
           "fit": "cover",
-          "opacity": 0.7,
+          "opacity": 0.18,
           "focalPoint": {
             "x": 0.7,
             "y": 0.6
           }
         }
       },
-      "shell.wallpaper": {
-        "asset": "wallpaper-dark",
-        "fit": "cover",
-        "opacity": 0.2,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "wallpaper-dark",
-          "fit": "cover",
-          "opacity": 0.2,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "wallpaper-dark",
-          "fit": "cover",
-          "opacity": 0.2,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
+      "shell.wallpaper": null,
       "empty.artwork": {
         "asset": "figure",
         "fit": "contain",
@@ -550,33 +460,7 @@
           }
         }
       },
-      "navigation.background": {
-        "asset": "chrome-dark",
-        "fit": "cover",
-        "opacity": 0.55,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "chrome-dark",
-          "fit": "cover",
-          "opacity": 0.55,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "chrome-dark",
-          "fit": "cover",
-          "opacity": 0.55,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      },
+      "navigation.background": null,
       "composer.background": {
         "asset": "chrome-dark",
         "fit": "cover",
@@ -604,33 +488,12 @@
           }
         }
       },
-      "actions.background": {
-        "asset": "chrome-dark",
-        "fit": "cover",
-        "opacity": 0.55,
-        "focalPoint": {
-          "x": 0.5,
-          "y": 0.5
-        },
-        "compact": {
-          "asset": "chrome-dark",
-          "fit": "cover",
-          "opacity": 0.55,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        },
-        "regular": {
-          "asset": "chrome-dark",
-          "fit": "cover",
-          "opacity": 0.55,
-          "focalPoint": {
-            "x": 0.5,
-            "y": 0.5
-          }
-        }
-      }
+      "actions.background": null,
+      "cards.decoration": null,
+      "tabs.background": null,
+      "buttons.primary.background": null,
+      "home.composer.background": null,
+      "home.composer.decoration": null
     }
   },
   "homeIdentity": {
