@@ -1,11 +1,31 @@
-# Original artwork prompts
+# Spore Protocol illustration prompts
 
-Built-in OpenAI image generation, 2026-10-11. No external reference images.
+The four Home scene illustrations were generated with the OpenCode built-in image generation tool, model `opencode/gemini-nano-banana-3`. Each dark scene was generated as an edit of its light scene used as the only reference image; each compact portrait was recomposed from the same theme art, so the character, pose and props stay consistent. No third-party reference artwork was supplied.
 
-## Home explorer
+## Wide regular light scene (`assets/home-scene-light.jpg`)
 
-Use case: stylized-concept. Asset: original transparent foreground illustration for botanical anime app theme Spore. Modern 2D anime young adult female botanical field explorer, short dark blue hair, calm curious expression, sage lichen-green light utility jacket, ivory shirt, charcoal trousers, simple small periwinkle backpack, holding a small field notebook. Walking naturally along a short moss path with a few elegant natural blue-violet mushrooms around her feet and one sparse fern. Fully visible complete body and shoes, confident clear silhouette. Flat editorial anime linework and matte watercolor color planes, not 3D, not specimen boxes, not miniature diorama, no laboratory props, no ornate fantasy filigree. Lichen, misty periwinkle, ink and warm ivory palette. Composition wide 3:2 with explorer toward right, foreground path low and sparse, entire top left and outer margins transparent for native title. Genuine transparent background, no scenery wall, no floating particles, no text, logo, watermark.
+Wide 3:2 recomposition: the complete moss explorer (olive field jacket, backpack, glowing sleeve detector) stands in the left-middle at 13%-25% width and 15%-46% height (the theme hides its Home title, so the left column above the launch tiles is open); the right 55% carries environment only — giant translucent glowing mushroom canopy, smaller mushrooms, ferns, mossy logs and daylight shafts — with no people on the right.
 
-## Independent startup explorer
+## Wide regular dark scene (`assets/home-scene-dark.jpg`)
 
-Use case: stylized-concept. Asset: independent centered transparent startup illustration for Spore botanical anime app theme. Original modern 2D anime young adult female botanical explorer, short dark blue hair, curious calm face, lichen-green light utility jacket, ivory shirt, charcoal trousers, simple periwinkle small backpack, holding a small cream field notebook to chest. Complete standing figure including both shoes, centered balanced silhouette, generous transparent margin, absolutely no scenery, mushroom pile, equipment box or miniature props. Refined anime linework, matte watercolor planes, restrained sage/periwinkle/ink/ivory. Friendly outdoors field researcher identity, normal human proportions. Genuine transparent alpha background, no floor or halo, no text/logo/watermark. 2:3 vertical composition.
+Reference image: the theme's wide light scene.
+
+Dark edit from the wide light scene as the only reference: same explorer, pose, position and framing; deep indigo-teal night forest, calm dark top-left mist, glowing periwinkle/cyan mushrooms and drifting spores, brighter sleeve detector; right 55% environment only.
+
+## Compact light scene (`assets/home-scene-light-compact.jpg`)
+
+Vertical 9:16 phone recomposition: the entire left 68% is calm pale ivory-green forest mist; the complete explorer is smaller in the lower-right corner inside 70%-97% width and 40%-88% height, with the glowing mushroom canopy behind and above him on the right.
+
+## Compact dark scene (`assets/home-scene-dark-compact.jpg`)
+
+Reference image: the theme's compact light scene.
+
+Dark edit from the compact light scene: same composition; the left 68% is a calm deep indigo-teal night forest wash, the right side has glowing mushrooms and bright spores, and the sleeve detector glows brighter.
+
+## Quiet text zones and transforms
+
+Quiet text-safe areas were composited with ImageMagick using the variant background colour (`#F2F5EE` light, `#151F22` dark). The compact portraits fade the left text area fully to the background colour up to about 63% width and reach zero opacity by about 74%, keeping the right subject intact. The wide regular scenes use a left/title/heading quiet gradient (full to about 44% width, zero by about 64%) with a soft oval protection around the subject so the character or object stays at full contrast. For tiny-workshop and interface-playground the generated regular scene was scaled down and placed on the final 3:2 canvas with mirrored background extensions; sulfur-and-silence was scaled and cropped around the traveler. No text, interface or third-party art is baked into any image.
+
+## Vector artwork
+
+The nineteen icon glyphs and the four action-slot story illustrations are original vector drawings authored for this theme and rasterised with rsvg-convert. They were not generated by an image model and do not use third-party icon sets.
