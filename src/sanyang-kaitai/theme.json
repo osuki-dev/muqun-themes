@@ -144,7 +144,7 @@
   "assets": {
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "c1cbdf9584d889e71fdfda5b39d8f8ea140237990650b3c97499f5af3f22dac8"
+      "sha256": "11cdb2dce26e498edadf86520ec3f1c03b5c923db7e19b881041edb03f78e68b"
     },
     "character": {
       "path": "assets/character.webp",
@@ -252,11 +252,11 @@
     },
     "five-lambs-crimson": {
       "path": "assets/five-lambs-crimson.webp",
-      "sha256": "e0f76982c7dd529e7fabd5f3fed36cab47762a7fa3d2b5040965cf8e2d493d2b"
+      "sha256": "f2a1894dbfeec13f179506cb41df7d5b60bf10cb197ba83ee65a5136ef7c73d0"
     },
     "five-lambs-day": {
       "path": "assets/five-lambs-day.webp",
-      "sha256": "240a7ab98bea1b50ff7b10577d44868d812caea233ac37d5cfea7d273e3d4730"
+      "sha256": "223dca257d812cea9020f54bb8f5e3059c2770016b22d02f3d0032889206d29a"
     }
   },
   "decoration": {

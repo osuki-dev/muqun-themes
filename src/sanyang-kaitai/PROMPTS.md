@@ -7,3 +7,5 @@ Four separate transparent square prop prompts: paired golden copper bells with v
 Gallery edit: side-by-side scene-derived cover, ivory daytime left and crimson night right, large foreground lamb and staggered companions, no text/phone frame/UI.
 
 Background-only readability revision: day silk facing the left/centre text path becomes diffuse peach-coral satin with vivid red recesses; foreground irises become honey-amber with small dark pupils. Night broad wool/cheeks/cloud faces fall in deep warm burgundy bounce shadow, keeping expressive faces and narrow gold rim light. Preserve five sheep, exact composition and full bottom scenery, no global wash/blur or shrinking. Gallery updated to match the final local lighting.
+
+Fixed graphic clearance: the wheat companion leans its face left, leaving its former right-side face position for the unchanged flower action. The day lantern front is a clean pale-apricot lit surface under dark search/settings glyphs; night lantern shading remains unchanged. Large lower sheep size, all five sheep, real controls and list remain unchanged.
