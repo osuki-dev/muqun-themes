@@ -13,3 +13,5 @@ Native App import/apply, actual keyboard/voice/attachment/send and panels remain
 Action prop set: headphones and records; reply cassette; amplifier adjustment knob and wrench; fresh manuscript folder. Props retain distinct reply / companions / management / creation semantics; they are not crops from the main painting.
 
 Final phone pose correction: OpenAI built-in image editing shifted only the keyboard player’s head/neck up and left so her eyes, nose and mouth clear the fixed reply prop. Her scale, hands playing the keyboard, overall scene, Pad art, all glyphs, action props and controls are preserved. Two edited portrait originals are retained in the external city-face-originals delivery folder.
+
+Bassist follow-up: a localized built-in OpenAI image edit lowers the adult male bassist’s head/neck toward his instrument, clearing the reply cassette under long titles. The keyboardist, instrument gestures, lower scene and all UI resources are retained. Original edited paintings are in the external city-bassist-originals folder.

@@ -179,7 +179,7 @@
   "assets": {
     "wallpaper-phone-light": {
       "path": "assets/wallpaper-phone-light.webp",
-      "sha256": "55e0f0dd93398e0b80def54f14bec6189e351f990fd53cde148fb82dbb6755a3"
+      "sha256": "dd59eaa02f3a43a34d38d04630eaf38484ec1d42ebbd96e88940ee8410cb7319"
     },
     "wallpaper-tablet-light": {
       "path": "assets/wallpaper-tablet-light.webp",
@@ -187,7 +187,7 @@
     },
     "wallpaper-phone-dark": {
       "path": "assets/wallpaper-phone-dark.webp",
-      "sha256": "9c4ea6114e65c9798c7f4aeb1cd1388678b9dbbd9d66997110e684188cbe84e6"
+      "sha256": "cec46f91e705797d990f7786e7459fe7c0c2b57dc6ea4576342235d5e6e2f950"
     },
     "wallpaper-tablet-dark": {
       "path": "assets/wallpaper-tablet-dark.webp",
