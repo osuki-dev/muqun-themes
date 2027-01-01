@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "last-light-in-lofoten",
   "name": "Last Light in Lofoten",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "Theme contributors",
   "license": "All rights reserved",
   "description": "A steel-blue Lofoten coast at dusk, where a beacon tower with a thin cyan signal ring lights the wet rocks beside red cabins. A hand holds a steaming thermos against the sea and the warm windows of the shore.",
@@ -256,11 +256,11 @@
     },
     "scene-light-phone": {
       "path": "assets/scene-light-phone.webp",
-      "sha256": "8bce872fc45e78a7d2f4b1917c071749c5d8344a04efb0f2590ed917817de381"
+      "sha256": "f3abeaf01c399c93bd6ddc3e0cfa81f158e2cd4184eeba3f16d19ef1799fe1f9"
     },
     "scene-dark-phone": {
       "path": "assets/scene-dark-phone.webp",
-      "sha256": "bba97fa3960023e1265e403b43a5326e5f4087c0e8438bbde7e818f1b972947b"
+      "sha256": "dc6e787e0d1f7c09fb17ae8469d6484fb152be216e257bbc722ee5bc7b1244f0"
     },
     "scene-light-pad": {
       "path": "assets/scene-light-pad.webp",
@@ -288,7 +288,7 @@
     },
     "action-reply": {
       "path": "assets/action-reply.webp",
-      "sha256": "2259f1c480bcc5c64246cc2fe14b16db413b9f1072822ea84aec45f59e5357b8"
+      "sha256": "8c46769a037c173b09021f37f2cdb39c8eafd106524024cb0bdf2f24c5fe6c7c"
     },
     "action-create": {
       "path": "assets/action-create.webp",
@@ -296,7 +296,7 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "cb8139053b8be35e6461fafdb768b7079838222a9cc913b429c4480d859e827b"
+      "sha256": "26ef151aec64fc7fc6eb7dd097e6bd5b61c137fcc221a99e59d18e9dd19bb5c8"
     }
   },
   "decoration": {

@@ -1,17 +1,17 @@
-# Original illustration brief
+# Compact illustration brief
 
-Tool: OpenAI built-in image generation. Date: 2027-01-01. No private reference uploaded.
+Original OpenAI built-in image generation and image editing, 2027-01-01.
 
-## Harbor rehearsal
+Adult keyboard and bass musicians share an expressive close-up above a complete harbor terrace and equipment foreground. Day uses ivory equipment, linen trousers and honey wood; night uses indigo/plum skin and cloth shadows with localized harbor lights.
 
-Two adult keyboard and bass musicians exchange a glance on a harbor terrace. Apricot and sea-green daylight becomes indigo with local coral lamps. The group connects to a stone retaining wall rather than floating on empty sky.
+Portrait roughly 9:19.5, expressive large characters and shared action, full detailed lower 25–35% scene. Preserve original theme identity. Local readability edits: lighter natural materials for dark daytime text; colored night shadows replacing large bright surfaces behind pale text. Preserve face/gesture shape, continuity and depth. No global wash, character shrinking, UI or words.
 
-Regular canvas: complete faces, hands and principal props in the left upper region visible above the actual Muqun Create card; quiet upper/right regions; connected environment and convincing material depth. Protect the app's title/brand and real controls. Day and night retain the same narrative with different light, not a global color filter.
+The existing regular and action artworks retain their original authorship documented in CREDITS. No private image was uploaded. Local processing only resized and converted the generated paintings.
 
-Compact canvas: The sea and haze form the reading field; actual black-and-white piano keys, cable and reflections occupy the bottom corners. Keep the whole scrolling text field readable, with a calm center and restrained corners. Preserve material detail rather than fading the whole image. No printed words, logos, fake controls, watermarks or decorative arrows.
+## Final semantic actions and gallery
 
-Four separate transparent action requests: pass a blank demo cassette; musician companion portrait; adjust an amplifier; assemble a new keyboard stand. Each is an independently generated pose or interaction, not a crop of the wallpaper. Maintain recognizable action objects at the actual declared UI sizes.
+Generate four transparent-background independent props: headphones and records; reply cassette; amplifier adjustment knob and wrench; fresh manuscript folder. No people, animals, faces, robot characters, full scene, lettering or UI. Clear silhouette at small action size. Match the theme material and palette. Keep functional glyphs separate. Gallery: original 1024×640 wide composition from the final immersive art, light left and dark right, prominent matching characters, continuous scene detail, no UI or title.
 
-Gallery: a coherent 1024 × 640 promotional painting from the same characters and materials, light look on the left and dark look on the right, no text or UI.
+Final phone pose correction: OpenAI built-in image editing shifted only the keyboard player’s head/neck up and left so her eyes, nose and mouth clear the fixed reply prop. Her scale, hands playing the keyboard, overall scene, Pad art, all glyphs, action props and controls are preserved. Two edited portrait originals are retained in the external city-face-originals delivery folder.
 
-All subsequent image edits used the image-generation tool; only resizing and format conversion were performed locally.
+Bassist follow-up: a localized built-in OpenAI image edit lowers the adult male bassist’s head/neck toward his instrument, clearing the reply cassette under long titles. The keyboardist, instrument gestures, lower scene and all UI resources are retained. Original edited paintings are in the external city-bassist-originals folder.

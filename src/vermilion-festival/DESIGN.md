@@ -21,3 +21,10 @@ All 19 distinct template glyphs and four independent Home action illustrations r
 CLI 2.5.0 validate, contrast, pack and repository check are run. Current website preview covers Classic/Editorial, phone/tablet and light/dark, plus browser-only long English/Chinese titles and all-row long-text scrolling. Website tablet Classic/Editorial uses the same mock and is not evidence of native layout equivalence. Native import/apply, desktop, keyboard, multiline Home draft, parameters, dictation, attachment/send interaction and old-release compatibility remain unverified because no usable native Muqun session is available.
 
 Light-mode muted/subtle text is deepened against the actual illustrated background. Dark colors and the remaining palette are unchanged. Token contrast alone does not measure wallpaper pixels.
+
+
+## Immersive phone background revision — 2027-01-01
+
+The original Classic/Editorial controls, avatar column, row count and scrolling remain unchanged. Large protagonists are painted into compact wallpaper; text crossing a subject is expected. Local materials and illumination support legibility: light variants use brighter natural cloth/wood/stone, dark variants place skin, white paper and reflections into colored night shadow while retaining edge light. Continuous lower scenery and the large character scale remain. No blanket veil, character shrinking or independent phone cutout was introduced.
+
+Gallery preview now matches the revised day/night art. All 19 icons, four actions, Pad/regular artwork and 32 asset declarations remain. Native import, keyboard, voice and panel states remain untested. Current website baseline and explicitly labelled browser text fixtures were captured; no CSS/control layout was altered.

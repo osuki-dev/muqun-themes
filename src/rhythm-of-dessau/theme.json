@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "rhythm-of-dessau",
   "name": "Rhythm of Dessau",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
   "description": "A Bauhaus architectural maquette in warm white paper, frosted glass and steel tube: cantilevered blocks with crisp cast shadows, a frosted window grid with warm inner glow, stepped paper terraces and one glossy vermilion ball, in separate phone and wide day/night compositions.",
@@ -135,11 +135,11 @@
     },
     "scene-light-compact": {
       "path": "assets/scene-light-compact.webp",
-      "sha256": "6c2908e66a7552e2e70bce16653368a00a14d6a2dbf273507d55750fda3ec06a"
+      "sha256": "b50d5f7168c274ed270dde37a746bad1e798d975537eb135cc82d3b2a57c72d6"
     },
     "scene-dark-compact": {
       "path": "assets/scene-dark-compact.webp",
-      "sha256": "cb2f9f7971fa4e78b6e7a3bcaa1852b49ac8153a6c9e343f90bdd62a82d470ea"
+      "sha256": "469755483cb969d9b7df67f551cb896ea627bf67b3191176613695424f862ff0"
     },
     "icon-back": {
       "path": "assets/icon-back.png",
@@ -235,7 +235,7 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "9f9500ff09cf2b1ed1187385d7e45fb5bfcd87078e22203a33a99e332ebcffb3"
+      "sha256": "09ce09954c5f99b6cfb1d8b20decd9a3324b47005768dbe0dfe94de61a6e7763"
     }
   },
   "decoration": {
@@ -367,7 +367,7 @@
         "compact": {
           "asset": "scene-light-compact",
           "fit": "cover",
-          "opacity": 0.96,
+          "opacity": 1,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5
@@ -424,7 +424,7 @@
         "compact": {
           "asset": "scene-dark-compact",
           "fit": "cover",
-          "opacity": 0.96,
+          "opacity": 1,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5

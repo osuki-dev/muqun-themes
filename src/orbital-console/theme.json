@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "orbital-console",
   "name": "Orbital Console",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
   "description": "An orbital maintenance bay in ceramic white, midnight blue and safety orange: a near-large curved docking ring and a small distant ring frame an EVA repair mech and floating assistant working at one glowing orange interface, with guide lights on the hull corners.",
@@ -176,7 +176,7 @@
   "assets": {
     "wallpaper-phone-light": {
       "path": "assets/wallpaper-phone-light.webp",
-      "sha256": "afd788a9727be6a45a2560a2c02ca8ae1903a27e04c134bac7cb354a264c5a1e"
+      "sha256": "65e29fbfc7f1621c4f276518651f1266bd7a5551fa1851474a90928def2cd79a"
     },
     "wallpaper-tablet-light": {
       "path": "assets/wallpaper-tablet-light.webp",
@@ -184,7 +184,7 @@
     },
     "wallpaper-phone-dark": {
       "path": "assets/wallpaper-phone-dark.webp",
-      "sha256": "dbbd9cd4626520e51cbad6ff402dc51bba1a425cd33c37c5ae609579ed6fb6ad"
+      "sha256": "2ffa4fa224262e41de6273ba22162b8b8e3a05d0db2ee07fe85e597c9c05fb2d"
     },
     "wallpaper-tablet-dark": {
       "path": "assets/wallpaper-tablet-dark.webp",
@@ -268,23 +268,23 @@
     },
     "action-reply": {
       "path": "assets/action-reply.png",
-      "sha256": "2dfa5565e2ffe7e9297e403a39b3224a9b313dfd6bf47dedc4fd83f93692724d"
+      "sha256": "a63a40ad9e1feebe556504a8392650efb7732cc617bc593c1f2d19b8f03041c9"
     },
     "action-bots": {
       "path": "assets/action-bots.png",
-      "sha256": "6046382209a9f9390a386ebc27f3e6ffb45c4a514f99a16473045f41f9d57281"
+      "sha256": "12b1aa3eea2d6c38a3f0f4561b714818db8d59200c78842162d3052320010193"
     },
     "action-bot-manage": {
       "path": "assets/action-bot-manage.png",
-      "sha256": "b92da7bfcbe4ed098c944488aafe2411212f23c2bd9f0d2636c1c9a37ac2edc2"
+      "sha256": "a7576c91038fba2baf3997bcc8171939070fafa651e20aeb17426250817443cf"
     },
     "action-session-create": {
       "path": "assets/action-session-create.png",
-      "sha256": "fc3d883b65711382f9a305595c7e948659db0c7da1e01d596a9dec34efb686d9"
+      "sha256": "a63d1e0a085bebe2a6cc0ef1276630b5f38fe41a9567fd8f5354f6b8efdb0ef7"
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "2dba3ca150ef56a794c8f0ee8636f69c0bc1db1ed958b2d98e8e74480657a702"
+      "sha256": "7100dfc623b6e5c40072e723fa3dcde4c830953bb34d78716c76dbad5f5c4577"
     }
   },
   "decoration": {

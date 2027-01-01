@@ -40,3 +40,20 @@ Production direction: Phone: a newly generated environment-only canal. Distant b
 Prompt constraints: Japanese anime illustration; distinct original environment; complete subjects; no baked text, UI, logos or fake buttons; broad quiet full-width reading area; independent compact composition; mode-matched geometry. Light assets establish composition, then night edit requests preserve exact layout and change light/material colour only. Targeted correction requests reduce or move header objects, remove list-area props and protect the existing title/toolbar. Native palettes and glyphs are unchanged.
 
 No image was procedurally repainted in this revision. ImageMagick was used only to resize/encode selected generated PNGs to the package JPEGs, to perform the Ink lossless preview conversion, and for deterministic gallery/contact-sheet rendering.
+
+
+## Immersive28 portrait generation brief (2027-01-01)
+
+Large red-umbrella traveler and an older boatkeeper exchange patterned cloth. The bottom third connects a wooden boat, rope, wet stone steps, mooring posts and canal water.
+
+Original Japanese anime adults, large expressive face/action occupying half the phone width or more, people integrated into full opaque portrait background rather than stickers. Main close figure on right and interacting partner/prop toward left. Lower25–35percent must have connected foreground/midground/background with tangible materials and shadows, never blank faded bottom half or isolated corner detail. Keep local lower contrast where possible near overlay copy, but do not wash out the painting. No fakeUI, text/logos or framed panels. Night edit preserves anatomy/pose/geometry and changes light. Existing Pad stays unchanged. Full prompts were sent directly to built-in image generation; no provider CLI or procedural illustration substitute.
+
+
+## Background readability revision
+
+Latest user decision: characters remain in the background; text crossing a character is expected, and overlap alone is not a rejection. Built-in OpenAI image generation edited local material lighting only: bright diffuse light lifts dark clothing/tires/rocks in light mode; coloured night shadow restrains skin, white fabric, lamps and bright foreground materials in dark mode. Large characters, expressions, interaction and continuous lower scenery are preserved. No App/CLI/site or control-layout changes, no separate hero added. Existing Pad and19+4assets unchanged. Current browser readability review supersedes the earlier overlap-only rejection; native states remain untested.
+
+
+## Fixed toolbar background refinement
+
+A pale coral-red sunlit umbrella panel and reduced rib detail separate the dark search/settings glyphs; the umbrella remains red. OpenAI built-in image generation edited the existing compact light illustration only. Character scale, expression, interaction and lower scenery remain unchanged; dark and regular art, icons and controls are unchanged. The gallery preview remains the preceding full-scene composition because this is a small material-lighting refinement.

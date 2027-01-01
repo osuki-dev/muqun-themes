@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "sulfur-and-silence",
   "name": "Sulfur and Silence",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
   "description": "A geothermal valley in chalk daylight and blue-hour night. Phone layouts open onto steam and mineral pools; the traveler and boardwalk remain in the wide scene.",
@@ -135,11 +135,11 @@
     },
     "scene-light-compact": {
       "path": "assets/home-scene-light-compact.jpg",
-      "sha256": "5fbe9b7e95f2ed40e2d1f5d6a29a5ba0511d7de839b771f7fa9f99db63994ad9"
+      "sha256": "b12e89154dd0111df38d904162679ba7b110bb5b6b70fba081cffc24bbcb420f"
     },
     "scene-dark-compact": {
       "path": "assets/home-scene-dark-compact.jpg",
-      "sha256": "cc259d786897b71bacee185394115500bae43d86aa83f324ef28e90bafe25a18"
+      "sha256": "f29cabfaae582b06cd52359dc5d1c654f389b4414107fb7b4dbed891bcebbf83"
     },
     "icon-back": {
       "path": "assets/icon-back.png",
@@ -235,7 +235,7 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "3233aa126a3f9d3e9acbcd3766733a7ffa50dda9d1f096a05c5d3a946a0fac1d"
+      "sha256": "d98daf15e32c97f2b50311b2aff0262b65f374dedbbf5f08b41dd4fc35cbb495"
     }
   },
   "decoration": {
@@ -367,9 +367,9 @@
         "compact": {
           "asset": "scene-light-compact",
           "fit": "cover",
-          "opacity": 0.95,
+          "opacity": 1,
           "focalPoint": {
-            "x": 0.85,
+            "x": 0.5,
             "y": 0.5
           }
         },
@@ -396,7 +396,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.85,
+            "x": 0.5,
             "y": 0.5
           }
         },
@@ -424,9 +424,9 @@
         "compact": {
           "asset": "scene-dark-compact",
           "fit": "cover",
-          "opacity": 0.96,
+          "opacity": 1,
           "focalPoint": {
-            "x": 0.85,
+            "x": 0.5,
             "y": 0.5
           }
         },
@@ -453,7 +453,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.85,
+            "x": 0.5,
             "y": 0.5
           }
         },

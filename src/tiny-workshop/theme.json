@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "tiny-workshop",
   "name": "Tiny Workshop",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
   "description": "A mechanic and a small repair mecha tune a coral bicycle. Phone layouts use a complete miniature header scene; wide layouts show the repair group below the title in daylight and warm evening light.",
@@ -138,11 +138,11 @@
     },
     "scene-light-compact": {
       "path": "assets/home-scene-light-compact.jpg",
-      "sha256": "f8619e7cc7e8c9ec2b8a838e4b05d56323d15afdd3fe63ba6f05facacd6ebdb3"
+      "sha256": "8da87dfef275601b6f8cf67c5e6b4d92e7804b572a5e71c35fb3ede7e17b73ec"
     },
     "scene-dark-compact": {
       "path": "assets/home-scene-dark-compact.jpg",
-      "sha256": "356f6f771e89000e3460f8750af1773167cff733704db7d329193f4fae3e9526"
+      "sha256": "7ae3c0f7d673d58a2f0ba4fd7e0dccec8f788924dc0fabb5323c5d0cb68bddfc"
     },
     "icon-back": {
       "path": "assets/icon-back.png",
@@ -238,7 +238,7 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "ae002f12e8c80b4641e33b2083e83b5ffaa12a4bd86e0e1ab4300880bc9a0afb"
+      "sha256": "cb3ec2c85024507ae802de3050dcd981820fd2ee04a143ca28394df7f62672cb"
     }
   },
   "decoration": {
@@ -370,9 +370,9 @@
         "compact": {
           "asset": "scene-light-compact",
           "fit": "cover",
-          "opacity": 0.95,
+          "opacity": 1,
           "focalPoint": {
-            "x": 0.5,
+            "x": 0.67,
             "y": 0.5
           }
         },
@@ -399,7 +399,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.5,
+            "x": 0.67,
             "y": 0.5
           }
         },
@@ -427,9 +427,9 @@
         "compact": {
           "asset": "scene-dark-compact",
           "fit": "cover",
-          "opacity": 0.96,
+          "opacity": 1,
           "focalPoint": {
-            "x": 0.5,
+            "x": 0.67,
             "y": 0.5
           }
         },
@@ -456,7 +456,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.5,
+            "x": 0.67,
             "y": 0.5
           }
         },

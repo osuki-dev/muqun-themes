@@ -1,23 +1,13 @@
-# Cloud Post Office 1.3.0
+# Cloud Post Office 1.3.1
 
-## Direction
+A large cloud cat receives a courier bird letter above an adult postal captain, skiff and layered cloud city. Day uses pale powder-blue uniforms and cream architecture; night shades fur, wings, skin and boat ceramic in blue with restrained amber windows.
 
-Cream cat and blue courier bird exchange one peach envelope across a diagonal cloud bridge. Powder-blue daylight and peach windows become moonlit navy and warm window light.
+The compact Home wallpaper is a dedicated immersive portrait. Large expressions and actions remain visible on the first screen; the lower quarter contains continuous foreground, middle distance and background. Text is intentionally drawn over the painting using the existing App layout. Local material and lighting edits improve readability without shrinking characters, adding a full-image opacity veil, hiding controls, or changing rows and scrolling.
 
-## Layout
+The regular wallpaper and all 19 functional glyphs are unchanged. All four Home action illustrations are now independent semantic props, without miniature character groups. Their mappings, sizes and functional controls are unchanged. The 1024×640 gallery preview now reflects the immersive character art, light on the left and dark on the right. No character foreground is overlaid; home.artwork stays null. There are 28 assets. Existing colors and minimum-version metadata are preserved. No App, CLI or website modifications are required.
 
-Sculpted cloud banks, a diagonal bridge and a sealed envelope stay at the bottom corners; navy night clouds preserve pale list text.
+Validation: CLI 2.5.0 validate, contrast and pack; repository check --sources --require-preview. Website review uses Classic/Editorial, light/dark, phone first screen and scroll end, Pad, and long English/Chinese title text-only fixtures. Controls/CSS/layout are not modified in these fixtures. Palette contrast validation does not measure every arbitrary text-over-art pixel.
 
-The phone uses a dedicated environment painting, not a crop of the tablet character group. The narrative characters appear in the independent action illustrations at the established UI sizes. This protects the full scrolling text width, including numbers and disclosure arrows. The regular wallpaper places the complete interaction in the visible left column above the Create card. Existing opaque content surfaces protect text elsewhere. `home.artwork` is null, so the same group is never doubled as a foreground cutout. No home composer background or decoration was added.
+Native App import/apply, actual keyboard/voice/attachment/send and panels remain untested because no usable native Muqun session was available. Browser evidence is not native verification.
 
-## Resource contract
-
-28 assets: 4 responsive wallpapers, 19 distinct functional template glyphs, 4 independently generated transparent action illustrations and a 1024 × 640 light-left/dark-right preview. The action narratives are: receive an open letter; cat-and-bird companion portrait; sort and stamp letters; launch a fresh dispatch. The existing reply/manage/create/bots mappings, tint behavior, directions and declared sizes are preserved. Empty state reuses the companion illustration. All metadata and visible artwork are free of Chinese lettering; artwork has no fabricated UI or text.
-
-## Validation
-
-Validated with CLI 2.5.0: `validate`, `contrast`, `pack`, and repository `check --sources --require-preview`. The packed theme round-trips. All five rewritten themes have 28 assets and their source image longest edges are at most 1024 px.
-
-Current muqun.dev browser preview coverage: Classic and Editorial, phone and tablet, light and dark; first screen, middle/end scroll, long English/Chinese title DOM fixtures and a tablet multiline draft DOM fixture. Phone Conversation and Terminal were also captured. The tablet web mock shares much of its composition between layouts. The website does not render `home.bots.artwork`; its non-empty mapping and resource are verified separately.
-
-No native Muqun App session was available. Native import/apply, desktop, real keyboard/voice/attachment/send, parameters, long draft, empty-state interaction, reduced motion, low opacity, missing-resource fallback and older-App compatibility remain unverified. Browser fixtures are not native evidence. Existing minimum-version metadata was not broadened.
+Action prop set: paired postal satchels; winged reply envelope; stamp and sorting bell; new parcel. Props retain distinct reply / companions / management / creation semantics; they are not crops from the main painting.

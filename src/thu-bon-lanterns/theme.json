@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "thu-bon-lanterns",
   "name": "Lanterns on the Thu Bon",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": "Theme contributors",
   "license": "All rights reserved",
   "description": "A woman in a conical hat arranges a fresh bouquet beside her flower-basket bicycle on a lantern-lit riverside quay. Peach and indigo carry daylight into golden lantern reflections on the water.",
@@ -256,11 +256,11 @@
     },
     "scene-light-phone": {
       "path": "assets/scene-light-phone.webp",
-      "sha256": "b88c3283fb6f64d3b68116733d33988547e908f324bb5ebfb41632064537daf1"
+      "sha256": "4373a0c52f50c2e767879a6dbd5ec1026fcdc630a6e1d7c02b4745d48ee450b6"
     },
     "scene-dark-phone": {
       "path": "assets/scene-dark-phone.webp",
-      "sha256": "1099d2d2199b219a29e73ed021ee1d9d750c12eca4f580ee7851998208f14d6d"
+      "sha256": "3ff4ac40be0b2d39e256d55ee62945e535f9317e8206b25568736224993fcb57"
     },
     "scene-light-pad": {
       "path": "assets/scene-light-pad.webp",
@@ -288,7 +288,7 @@
     },
     "action-reply": {
       "path": "assets/action-reply.webp",
-      "sha256": "d5607760ecdee9bda99ca58eba0b348cdee5ecbbaae678d008a073e4ac52675e"
+      "sha256": "0676da2d7fe74adb4c5106b5276f8dd024d28520108812fb53622d3e710adb03"
     },
     "action-create": {
       "path": "assets/action-create.webp",
@@ -296,7 +296,7 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "0ceae0bd864f5ae756293fcda9e4db2d79b8527e70170866427235a9b892cf78"
+      "sha256": "f46b363fa7728c29cfddc24e10bb1212ec387fc31555898534c8dd60824aaba7"
     }
   },
   "decoration": {

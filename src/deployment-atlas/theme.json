@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "deployment-atlas",
   "name": "Deployment Atlas",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": "Muqun Theme Collection",
   "license": "CC BY-SA 4.0",
   "description": "A heavy glacier survey mecha kneels on blue ice unfolding an accordion contour map. Matte white and slate armor with orange beacons meet pale morning ink-wash ridges and an aurora-lit polar night.",
@@ -259,11 +259,11 @@
     },
     "scene-light-phone": {
       "path": "assets/scene-light-phone.webp",
-      "sha256": "2ae56136fbf55aca72a06971ee05f5ce043cfc4bf43f4e246980db82af1c69ad"
+      "sha256": "24c5b7eca5acd5313e691bafaee3ce5d616a109bf9bf9bcf2dd636c227cb08f2"
     },
     "scene-dark-phone": {
       "path": "assets/scene-dark-phone.webp",
-      "sha256": "bab4bf38866e6827d3b9cb2be5bf4f12e43bc623532258bcaf929b373fc1c401"
+      "sha256": "3134ed2ea9287275d1d54fd2bd230442393e31087c7d8b6d1117b1ea2dd4d33f"
     },
     "scene-light-pad": {
       "path": "assets/scene-light-pad.webp",
@@ -291,15 +291,15 @@
     },
     "action-reply": {
       "path": "assets/action-reply.webp",
-      "sha256": "134d55bc2e43f8244407561915d113afcf9797f76bce7eaa4a34d4b461f94b68"
+      "sha256": "3bd484ee91b13c2027807022f02dc4937aa5fd95f489cbc2aef4edac03c30c08"
     },
     "action-create": {
       "path": "assets/action-create.webp",
-      "sha256": "9bf5da69e414d7aa8642963de67b5bd981d10f67311fad9895aff903502a8944"
+      "sha256": "e38dd95e286430173eacaadb37d0b59532e49ff09daca8a1b7b1243ac4f1840b"
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "e5c3b85c618f6143f316b3fd0dd1d31a1143c250e0d2da0bd7761077fe889ea8"
+      "sha256": "e2e8c09a4a0adf2e26801e70163abecec90c9161080abbc1e4d419eae49f80c0"
     }
   },
   "decoration": {

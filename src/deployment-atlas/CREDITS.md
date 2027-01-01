@@ -60,3 +60,9 @@ Only proportional downsampling and WebP encoding followed generation; transparen
 was supplied by the image tool. No third-party reference or private reference was
 uploaded. The existing theme hero was used solely as character reference for Atlas
 and Thu Bon. License remains CC BY-SA 4.0.
+
+## Immersive phone illustration draft (2027-01-01)
+
+Both `scene-light-phone.webp` and `scene-dark-phone.webp` are new original full-scene illustrations generated with the built-in OpenAI image generation tool under Codex direction. The night scene preserves its paired daytime characters and composition. Only proportional resizing/WebP encoding followed generation; preview is composed from these own images. Associated object action artwork replaces repeated whole-character actions. No private or third-party image was uploaded. Generation identifiers and original PNGs are retained in `theme-previews/immersive28/a/originals/`. Existing manifest license is retained.
+
+The readability revision uses the built-in OpenAI image tool to edit local material/light planes: diffuse light materials by day, colored night shadows with restrained rim light by night. Character scale, composition and full foreground are preserved. Original and revised sources are archived locally.

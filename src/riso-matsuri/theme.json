@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "riso-matsuri",
   "name": "Riso Matsuri",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "Muqun",
   "license": "CC-BY-4.0",
   "description": "A risograph summer festival in vermilion and ultramarine or night blue and lantern gold: two yukata companions pass a paper fan under a pennant cord and a small wind chime, with misregistered print edges and paper grain.",
@@ -179,7 +179,7 @@
   "assets": {
     "wallpaper-phone-light": {
       "path": "assets/wallpaper-phone-light.webp",
-      "sha256": "43d3cbb50c1fa882c348dfe513b5a06c922956e91daadba0a80e1b07b5f0f6a5"
+      "sha256": "84e43f89f5ae12ad0cb8da39f3c116ae8422d50b5cc8985fc55e0b7da4b9017c"
     },
     "wallpaper-tablet-light": {
       "path": "assets/wallpaper-tablet-light.webp",
@@ -187,7 +187,7 @@
     },
     "wallpaper-phone-dark": {
       "path": "assets/wallpaper-phone-dark.webp",
-      "sha256": "93f68d6ec1e272a74df20e0f98961a623428c0497b10aa32913de9a04ab59a40"
+      "sha256": "b36b46e6e094a796499d2779bc6170b05dcfcc423e6d887044342fb41c0a60c6"
     },
     "wallpaper-tablet-dark": {
       "path": "assets/wallpaper-tablet-dark.webp",
@@ -271,23 +271,23 @@
     },
     "action-reply": {
       "path": "assets/action-reply.png",
-      "sha256": "65327b46c119f51e44f960aac8d7b847ccbb397206bc971f06e5a014d5213e6d"
+      "sha256": "6f55b574f2dc8ac9d12063e06292c4ca1e4e9be329e9345fddd3cd12138390dc"
     },
     "action-bots": {
       "path": "assets/action-bots.png",
-      "sha256": "681629b28f868bbd18f745777d80bd945a6eb7d6f80779623eabf3a902a88a42"
+      "sha256": "24ad22224b0a779dcca2d486ca0bddb4a8366af34e93e1ee49afb7addd834d16"
     },
     "action-bot-manage": {
       "path": "assets/action-bot-manage.png",
-      "sha256": "3b735f31b016c4601f0671599136208b78adb96c5d7252e582a1a9e3766bb33f"
+      "sha256": "b47b8f9d047c81b601bfbcd1f5ca339503d53da9742990610160bee3f8451521"
     },
     "action-session-create": {
       "path": "assets/action-session-create.png",
-      "sha256": "00a6c3646f62aee7f25f942dbe0db3445015b3c47dd9b0e3aad34554c30a3491"
+      "sha256": "e071e5d718b23aa632eb5b209d53ac38fec5823d8c3400d9c8aaedda0c9da972"
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "1c0c95511dd9775f755c9c896e961a4f46b8f421ed5dfeac24093bd20ffa1520"
+      "sha256": "41ff280a6bdac7fc9a2f2105dc943eb383f8932db3ef286aece7798ba3050623"
     }
   },
   "decoration": {

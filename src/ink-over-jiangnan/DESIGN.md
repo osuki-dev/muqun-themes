@@ -48,3 +48,22 @@ All 19 references are independent non-null custom assets. Template rendering use
 Fixed authoring version: `@osuki-dev/muqun-theme@2.5.0`. Validate, contrast, pack round trip and the repository `check --sources --require-preview` are recorded in the Codex delivery report. Current live website captures cover Classic/Editorial, phone/tablet, light/dark, plus phone long-title and middle/end scroll fixtures. The website tablet mock is identical across the two selected layouts; it does not establish native differences.
 
 Native import/apply, desktop layout, keyboard, multiline Home composer, parameters, voice, attachments, reduced motion and low-opacity states are not tested: discovery reached the bridge in the parent task but no usable Muqun App session was available. Browser DOM fixtures are explicitly not native evidence. No merchant App, pairing or draft state was changed. No push, merge or publication is part of this local revision.
+
+
+## Immersive28 compact revision (2027-01-01)
+
+This section supersedes the previous environment-only/tiny-header compact direction. Large red-umbrella traveler and an older boatkeeper exchange patterned cloth. The bottom third connects a wooden boat, rope, wet stone steps, mooring posts and canal water.
+
+The character now belongs to the opaque portrait wallpaper at full compact opacity. No separate transparent home.artwork or homeComposition was added. Original regular/Pad art, all nineteen icons, four actions, palette/ANSI and surfaces are preserved. Phone Home and launch use the new portrait scene; no changes to App/website/CLI. Gallery preview displays complete light/dark portrait art on respective palette fields.
+
+The initial fixed-text mock prompted the subsequent local-lighting revision below. Text moving across background people is expected under the latest user decision; assess current readability rather than overlap itself. Contrast CLI checks palette pairs, not arbitrary painted pixels. Do not claim its pass resolves text on artwork. Native input/keyboard/voice/import states remain untested.
+
+
+## Background readability revision
+
+Latest user decision: characters remain in the background; text crossing a character is expected, and overlap alone is not a rejection. Built-in OpenAI image generation edited local material lighting only: bright diffuse light lifts dark clothing/tires/rocks in light mode; coloured night shadow restrains skin, white fabric, lamps and bright foreground materials in dark mode. Large characters, expressions, interaction and continuous lower scenery are preserved. No App/CLI/site or control-layout changes, no separate hero added. Existing Pad and19+4assets unchanged. Current browser readability review supersedes the earlier overlap-only rejection; native states remain untested.
+
+
+## Fixed toolbar background refinement
+
+A pale coral-red sunlit umbrella panel and reduced rib detail separate the dark search/settings glyphs; the umbrella remains red. OpenAI built-in image generation edited the existing compact light illustration only. Character scale, expression, interaction and lower scenery remain unchanged; dark and regular art, icons and controls are unchanged. The gallery preview remains the preceding full-scene composition because this is a small material-lighting refinement.
