@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "amber-relay",
   "name": "Amber Relay",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "Theme Collection",
   "license": "All rights reserved",
   "description": "Two original musicians exchange a vinyl record across a listening counter, amber lamps against cool teal shelves. Warm afternoon and night record-shop scenes, custom glyphs and four story Home actions.",
@@ -270,15 +270,15 @@
     },
     "wall-compact-light": {
       "path": "assets/wall-compact-light.webp",
-      "sha256": "7d9729bc931625ce29b53614bda4c554a82dd61404941cfce67a1633b6118840"
+      "sha256": "e8f92f0b6b6f440b253747b0a74e7b668cd626e18a6f70321b02ea7ff6450ac0"
     },
     "wall-compact-dark": {
       "path": "assets/wall-compact-dark.webp",
-      "sha256": "4c972ab5281daa93136348587bcd99abc6e5e05cd912e17cbf1723d0585c8b9b"
+      "sha256": "a0c25f3d776c465809325303c0be41891558c88be51d16385ce94968007bb60f"
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "bacc6011f1054819472d2680450d2bffbd3f868193ab69f94b6debdd8529a2a8"
+      "sha256": "f4ea83835b0660a3087ef788ae88d27e491a111f01844b04e1b890889e199635"
     }
   },
   "icons": {
