@@ -1,15 +1,67 @@
 # Tetromino Atelier
 
-A Tetris-inspired geometric study using tactile matte block sculptures, shallow relief and orthographic composition. Cobalt, tangerine and lemon pieces sit against warm white or deep graphite. Broad negative space keeps the workspace calm.
+## Art direction and composition
 
-Dedicated portrait and landscape wallpaper preserve the geometric composition. Shared wallpaper is restrained behind reading surfaces while Home retains stronger artwork. A contained block sculpture is declared for Home hero and empty states. Default Muqun identity is retained.
+Translucent amber, cobalt and cyan block assembly in a warm sunlit workshop; night brings local colored glass glints against a charcoal-plum wall.
 
-Stepped arrows and a rectilinear paperclip give the controls a related geometry. Complete UI and ANSI palettes distinguish actions and semantic roles in both modes. The preview pairs light on the left with dark on the right.
+Compact keeps the small complete arch above the title/list area. Regular preserves the previously accepted abstract foreground and workshop.
 
-The dedicated Home hero presents an architectural tetromino arch and stair pavilion. It is a separate transparent composition from the preserved empty-state illustration and is used in both modes and responsive sizes.
+This revision replaces the lower-right phone subject that previously intersected the scrolling list. It does not rely on a permanently empty lower-right pocket. Scene details are authored outside the main reading region; the whole image is not blurred or faded to conceal collisions. Phone subjects are deliberately smaller than tablet/gallery artwork.
 
-Editorial Home uses the cover header over the existing mode-specific block field, with that transparent pavilion as its foreground and unfilled native toolbar controls. Compact and regular widths retain their portrait and wide compositions. Classic Home continues to use the pavilion as its contained hero while preserving the default identity, palette, and startup behavior.
+## Assets and surfaces
 
-## Toolbar surfaces
+- `scene-light.png` / `scene-dark.png`: separately generated portrait phone Home scenes, at most 1024 pixels on the long edge.
+- `env-light.png` / `env-dark.png`: landscape regular scenes. `home.artwork.compact` is null. Regular retains the accepted foreground over its subject-free environment.
+- `preview.png`: retained 1024×640 cover made from this theme's own art, light left/dark right, no App controls or text.
+- `empty.png`: retained contained empty-state artwork.
+- Four independent `action-*.png` illustrations and nineteen distinct template glyphs are retained unchanged.
+- `home.composer.background` and `home.composer.decoration` stay explicitly null in both modes. No outset is declared. The theme adds no ornament inside/over the Home input.
+- Existing name/logo choices and existing unshipped version 1.2.0 are preserved. No new minimum App version or compatibility claim is invented.
 
-Toolbar controls use the normal theme surface. This theme does not force a transparent or specially translucent toolbar; readers can adjust surface opacity in the app.
+## 19 icon slots
+
+| Slot | Asset | Render | Function / direction |
+| --- | --- | --- | --- |
+| `chrome.back` | `icon-back` | `template` | drawn pointing left; iconDirections: left |
+| `chrome.send` | `icon-send` | `template` | drawn pointing up-right; iconDirections: up-right |
+| `chrome.attach` | `icon-attach` | `template` | paperclip shape |
+| `chrome.create` | `icon-create` | `template` | plus shape |
+| `chrome.scan` | `icon-scan` | `template` | scan brackets with centre code cell |
+| `chrome.settings` | `icon-settings` | `template` | gear with inner ring, distinct from sliders |
+| `chrome.parameters` | `icon-parameters` | `template` | three sliders, independent of settings |
+| `chrome.conversation` | `icon-conversation` | `template` | single speech bubble with three dots |
+| `home.arrow` | `icon-arrow` | `template` | drawn pointing up-right; iconDirections: up-right |
+| `chrome.search` | `icon-search` | `template` | magnifier |
+| `chrome.close` | `icon-close` | `template` | cross |
+| `home.bots` | `icon-bots` | `template` | robot head with antenna |
+| `home.bot-manage` | `icon-bot-manage` | `template` | robot head with small gear |
+| `home.sessions` | `icon-sessions` | `template` | stacked two-bubble session list glyph |
+| `home.terminal` | `icon-terminal` | `template` | prompt chevron and cursor in a rounded frame |
+| `home.computer` | `icon-computer` | `template` | monitor on a stand |
+| `home.project` | `icon-project` | `template` | folder with tab |
+| `home.disclosure` | `icon-disclosure` | `template` | downward chevron; iconDirections: down; app rotates per open state |
+| `home.attention` | `icon-attention` | `template` | bell with clapper |
+
+`iconDirections` declares `chrome.back: left`, `chrome.send: up-right`, `home.arrow: up-right` and `home.disclosure: down`, matching the drawn directions. `home.sessions` has its own stacked-bubble glyph and `home.disclosure` has its own chevron; neither reuses `chrome.conversation` or `home.arrow`. Every asset is a real non-empty PNG declared in `assets`; no slot relies on the app's system fallback.
+
+## 4 Home action slots and sizes
+
+| Slot | Asset | Pixels | `homeActionSizes` | Independent complete scene |
+| --- | --- | --- | --- | --- |
+| `home.bots.artwork` | `action-bots.png` | 256x256 | 52x52 compact / 60x60 regular | friendly small wheeled workshop lamp robot with translucent cobalt and lemon tetromino blocks as head and torso |
+| `home.reply.artwork` | `action-reply.png` | 480x192 | 120x48 compact / 160x64 regular | wide banner: two workshop lamp arms passing a glowing tangerine block over a small plinth |
+| `home.bot-manage.artwork` | `action-bot-manage.png` | 256x256 | 48x48 compact / 52x52 regular | articulated workshop arm fitting a cobalt block onto a tangerine block on a small plinth |
+| `home.session-create.artwork` | `action-session-create.png` | 256x256 | 48x48 compact / 56x56 regular | translucent cobalt, tangerine and lemon block cluster descending into a circular landing light ring |
+
+All four slots are declared with real illustrated assets; sizes match the actual artwork aspect ratios. The four images were generated separately for each slot as complete scenes and then chroma-keyed to transparent PNGs with padding; they are not crops of the main illustration, and no circular backdrop is used to hide cut edges.
+
+
+## Validation and evidence
+
+Fixed CLI 2.5.0 validate, contrast and pack were run for this revision. The final group report records the all-source check, exact commits and package sizes.
+
+Current website evidence is captured through `https://muqun.dev/themes/preview/` with the local CLI 2.5.0 source: Classic and Editorial, phone and tablet, light and dark. Phone captures include Home, Conversation and Terminal; tablet includes Home and Terminal. Additional browser-only fixtures replace the current-session title with long English/Chinese text and scroll the list to middle/end. Those fixtures are not native text-layout tests. The website's tablet layouts share a mock, so they are not independent native layout coverage.
+
+## Limits
+
+No native Muqun App import/apply, keyboard, voice-to-text, attachment, parameters panel, long draft, reduced-motion, low-opacity or missing-image fallback test was run. The bridge is reachable but no usable Muqun App session was available; historical 403 is not the current explanation. No merchant app or pairing was changed. No push, merge or publication was performed by this authoring pass.
