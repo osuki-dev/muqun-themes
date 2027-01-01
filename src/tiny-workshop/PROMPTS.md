@@ -1,11 +1,31 @@
-# Tiny Workshop generation briefs
+# Tiny Workshop illustration prompts
 
-Full redraw on 2026-10-11 using OpenAI built-in image generation, no external reference images.
+The four Home scene illustrations were generated with the OpenCode built-in image generation tool, model `opencode/gemini-nano-banana-3`. Each dark scene was generated as an edit of its light scene used as the only reference image; each compact portrait was recomposed from the same theme art, so the character, pose and props stay consistent. No third-party reference artwork was supplied.
 
-## Home story
+## Wide regular light scene (`assets/home-scene-light.jpg`)
 
-Use case: illustration-story. Asset type: modern youthful 2D anime editorial Home scene with genuinely transparent outer edges. Tiny Workshop: original adult woman age25 with short dark bob hair, bright confident expression, warm ivory cropped-length work jacket over blue-gray tee and comfortable slate trousers, standing beside and customizing a contemporary matte coral commuter bicycle in a clean sunlit urban cycle studio. Large half/three-quarter body character dominates scene; hands applying a small geometric handlebar wrap, bike front wheel and frame integrated beside her, only one simple hex tool on minimal nearby surface. Refined contemporary Japanese editorial anime illustration with clean ink outlines, flat color planes and subtle cel shading. Slate-blue, warm cream and coral palette, one broad pale skylight plane and sparse geometric studio shelving fade into genuine transparency at edges; not a vignette diorama, no tiny model scene, no steampunk, brass, antique workbench, machinery collection, toy look, ornate frame, lettering, logos, watermark. Face and hands large legible, generous only 5 percent outer margin, subject fills canvas. Portrait 4:5 composition, fully contain head, hands, and main bicycle wheel.
+Wide 3:2 recomposition: a high-angle workshop view where the complete group — cycle mechanic in slate-blue apron, coral-orange commuter bicycle on repair stand, and small boxy white repair mecha with coral accents and visible ball joints holding the coral bicycle wheel with clear gripper contact — stands on a raised platform in the upper-left. The generated 16:9 scene was scaled to 79% and placed on a 3:2 canvas with mirrored background extensions on the right, top and bottom so the whole group sits at 9%-32% width and 27%-53% height: below the top-left title and above the launch tiles. The right 55% carries environment only — tool wall, workbench, hanging wheels, warm lamps, windows — with no people or mecha on the right.
 
-## Independent startup character
+## Wide regular dark scene (`assets/home-scene-dark.jpg`)
 
-Use case: illustration-story. Asset type: independent genuinely transparent square native startup illustration. Original adult woman age25 short dark bob, bright confident expression, ivory modern work jacket over slate-blue tee, half-body casual pose holding a simple coral bicycle helmet close to hip and lifting other hand to tie hair, youthful contemporary cycle-studio identity. Premium 2D Japanese editorial anime linework, flat cream/slate/coral shapes with delicate cel shading. Large expressive face, waist-up silhouette fills 80 percent of canvas, complete hands and head, real transparent RGBA background. No workbench, bicycle, tools, gear collection, steampunk, brass, background rectangle, 3D figurine, lettering, logos, border or watermark.
+Reference image: the theme's wide light scene.
+
+Dark edit from the wide light scene as the only reference: same group, pose, position and framing; evening workshop with warm amber lamps, deep blue dusk outside the windows, rim light on the coral bicycle and white mecha, empty lower foreground; right 55% environment only.
+
+## Compact light scene (`assets/home-scene-light-compact.jpg`)
+
+Phone Home header-band composition: a calm pale warm ivory workshop-wall gradient fills the 9:16 canvas; a soft-feathered crop of the accepted repair group (mechanic, coral bicycle, repair mecha holding the wheel with clear gripper contact) is scaled to 168 px high and placed in the top header band at image x 34%-60%, y 6%-19% — on the phone screen this is roughly x 31%-61%, y 6.6%-18.6%, between the CYCLE brand and the header icons and above the scope row, bots and list. All list rows, numbers and arrows sit over the quiet wall and stay fully clear.
+
+## Compact dark scene (`assets/home-scene-dark-compact.jpg`)
+
+Reference image: the theme's compact light scene.
+
+Dark counterpart composed from the dark regular repair group on a deep blue-slate workshop gradient with a soft warm lamp glow around the header vignette; same header-band position, all list rows over the quiet dark wall.
+
+## Quiet text zones and transforms
+
+Quiet text-safe areas were composited with ImageMagick using the variant background colour (`#EEF2F4` light, `#16232D` dark). The compact portraits fade the left text area fully to the background colour up to about 63% width and reach zero opacity by about 74%, keeping the right subject intact. The wide regular scenes use a left/title/heading quiet gradient (full to about 44% width, zero by about 64%) with a soft oval protection around the subject so the character or object stays at full contrast. For tiny-workshop and interface-playground the generated regular scene was scaled down and placed on the final 3:2 canvas with mirrored background extensions; sulfur-and-silence was scaled and cropped around the traveler. No text, interface or third-party art is baked into any image.
+
+## Vector artwork
+
+The nineteen icon glyphs and the four action-slot story illustrations are original vector drawings authored for this theme and rasterised with rsvg-convert. They were not generated by an image model and do not use third-party icon sets.

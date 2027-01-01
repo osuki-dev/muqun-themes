@@ -1,3 +1,7 @@
+# Tiny Workshop artwork provenance
+
+## Earlier revisions
+
 # Tiny Workshop artwork credits
 
 All rights reserved. Original assets created for Muqun Theme Collection.
@@ -34,3 +38,14 @@ Home input artwork is unchanged. Resolved mode/width declarations (responsive im
 | dark | regular | `{"asset":"composer-accent-regular","fit":"contain","opacity":0.42,"focalPoint":{"x":0.5,"y":0},"outset":{"left":0,"right":0,"bottom":0}}` | `{"asset":"composer-overhang","fit":"contain","opacity":0.85,"focalPoint":{"x":1,"y":0}}` |
 
 Omitted outset edges resolve to zero. Missing background/overhang paints nothing. Classic and Editorial share these slots. Source integrity, schema/asset validation, contrast and in-memory source packing are checked separately from visual inspection. Native phone/Pad checks in both layouts and modes (long drafts, keyboard, parameters open/closed and voice-to-text) remain unperformed; no theme was imported or auto-applied.
+
+## Complete artwork revision, version 1.2.1
+
+All artwork in this revision was authored for the Muqun Theme Collection and is covered by the theme's existing licence (`Tiny Workshop` LICENSE.md).
+
+- `assets/home-scene-light.jpg` and `assets/home-scene-dark.jpg` (wide regular/desktop) and `assets/home-scene-light-compact.jpg` and `assets/home-scene-dark-compact.jpg` (portrait phone) — original AI-generated illustrations. Generated with the OpenCode built-in image generation tool, model `opencode/gemini-nano-banana-3`. Each dark scene was edited from its light scene as the sole reference image to keep the same subject, pose and composition under evening lighting. The compact portraits and the final wide regular scenes were recomposed from the same theme art; for tiny-workshop and interface-playground the regular scene was scaled down and placed on the final 3:2 canvas with mirrored background extensions, and sulfur-and-silence was scaled and cropped around the traveler. Quiet text-safe zones (and a soft oval subject protection where needed) were composited with ImageMagick from the variant background colour (`#EEF2F4` light, `#16232D` dark), fading to zero on the subject and right side. No third-party artwork or reference images were used. Prompts and transforms are recorded in PROMPTS.md.
+- `assets/icon-back.png`, `icon-send.png`, `icon-attach.png`, `icon-create.png`, `icon-scan.png`, `icon-settings.png`, `icon-parameters.png`, `icon-conversation.png`, `icon-arrow.png`, `icon-search.png`, `icon-close.png`, `icon-bots.png`, `icon-bot-manage.png`, `icon-sessions.png`, `icon-terminal.png`, `icon-computer.png`, `icon-project.png`, `icon-disclosure.png`, `icon-attention.png` — original vector glyphs drawn for this theme, rasterised to 128×128 transparent PNG with rsvg-convert. They render as `template` alpha shapes; source directions are recorded in `iconDirections`. No third-party icon set or stock art was used.
+- `assets/action-reply.png`, `action-bots.png`, `action-bot-manage.png`, `action-session-create.png` — original vector story illustrations drawn for this theme from the theme palette and rasterised with rsvg-convert. No third-party artwork was used.
+- `assets/preview.png` — deterministic 1024×640 gallery cover composed from the theme's two wide regular scenes and palette with ImageMagick; purely visual, no App screen, controls, labels or text. For tiny-workshop the compact phone scene is a quiet workshop-wall gradient with a soft-feathered crop of the accepted repair group placed in the phone header band (between the brand and header icons, above the bots and list), so every list row stays clear; its gallery preview is composed from the two wide regular scenes and the theme palette with ImageMagick.
+
+Earlier revision notes above describe assets that were retired in this revision; their provenance is retained for the record.
