@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "maple-kite",
   "name": "Maple Kite",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "Theme contributors",
   "license": "CC0-1.0",
   "description": "A red diamond kite pulls a diagonal across an autumn maple riverside path while a cream puppy leaps after a falling leaf. Warm afternoon turns into lamp-lit dusk with glowing lanterns.",
@@ -259,11 +259,11 @@
     },
     "scene-light-phone": {
       "path": "assets/scene-light-phone.webp",
-      "sha256": "bf33667e47945372016ec8ab5980d9f4cf704316149c0b8f65b2ceddd494502e"
+      "sha256": "df3bc75b08151290326a241a6b195a5d77e1455dd61e86ba354839c241364ff1"
     },
     "scene-dark-phone": {
       "path": "assets/scene-dark-phone.webp",
-      "sha256": "b13f8f5ec1d96e98a62b686f72afb09133443637fa4fb5d90c496b0c2a745b7a"
+      "sha256": "7629a4f9360098b6a28f8711f8e88bcf71c4fc25c187e8b9832a0f6edf03eeea"
     },
     "scene-light-pad": {
       "path": "assets/scene-light-pad.webp",
@@ -283,7 +283,7 @@
     },
     "action-bots": {
       "path": "assets/action-bots.webp",
-      "sha256": "8f040d8f7e784204f0f11b199c661613d29852ea482ff61c5deca61d92a3fd2b"
+      "sha256": "86f0a229619d9ce6af96048bfe9f46f35c269ce87c52551fd6d2f26ee1a6ece5"
     },
     "action-manage": {
       "path": "assets/action-manage.webp",
@@ -291,7 +291,7 @@
     },
     "action-reply": {
       "path": "assets/action-reply.webp",
-      "sha256": "3a1d1ff35b9fe77e1613f1f100aec76d1f67f821f9d72ebed39f8390167fc4b3"
+      "sha256": "47d023aa40dff8f263d7823920a2d203c0f20b1f708fe7d0f389acd47b007b77"
     },
     "action-create": {
       "path": "assets/action-create.webp",
@@ -299,7 +299,7 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "4b4874eb1802367c856cb6669ccf03fab38d37ee901f50b91e5708e48d4237f3"
+      "sha256": "986f5b83359d3d2b7dbc92362bf00f7dee19b8a2cc837bf6525e3709ae13278c"
     }
   },
   "decoration": {

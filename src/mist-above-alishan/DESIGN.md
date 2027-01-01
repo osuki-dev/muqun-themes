@@ -53,3 +53,15 @@ Approved regular hero, four responsive environment backdrops, 19 distinct
 glyphs and the other three independent actions are retained. Composer background
 and decoration remain omitted in light/dark compact/regular, with no outset.
 No native keyboard, voice, long-draft, desktop, or parameters-panel claim is made.
+
+## Immersive phone draft — not layout-approved
+
+Large adult characters now inhabit the compact background scene with expressive close faces and continuous foreground across the lower 25–35%. Phone hero overlay remains disabled to avoid duplicating the scene. Pad composition and nineteen functional glyphs are unchanged; action mappings/sizes remain intact, with independently illustrated props replacing repeated characters.
+
+The current website and native fixed-wallpaper model cannot reserve text space. Default and scrolled UI can cross characters/hands/key props, and local visual text contrast is not guaranteed by palette validation. This is an artwork/integration draft only, not accepted for publication. No App/CLI/website or DOM/CSS layout modification was made. Native testing is unperformed.
+
+## Final background-only direction
+
+The user explicitly accepts text scrolling across background characters; overlap itself is not a failure. No dedicated hero region or application layout change is required. Local lighting/material edits improve copy readability while preserving large characters and continuous bottom scenery. Supersedes the earlier layout-authorization hold. Browser inspection and native coverage limits are recorded in the delivery report.
+
+Readability review: current browser default/scroll/long EN+ZH captures inspected in both layouts/modes. Main copy separation improved; fine metadata on textured light regions remains a review caveat. Native interaction coverage is untested. Fixed CLI2.5 validate/contrast/pack and full sources check completed; local report is theme-previews/immersive28/a/REPORT.md.
