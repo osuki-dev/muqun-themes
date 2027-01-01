@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "quiet-terminal",
   "name": "Quiet Terminal",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
   "description": "Low-saturation fog blue, graphite and soft white. A quiet light corridor with an ivory portal, a pale stone sphere and one thin cyan seam, with anime backgrounds, complete theme glyphs and Home action illustrations.",
@@ -326,15 +326,15 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "00ad390b03f125ea630603f013bce248faf39ae9b274a5f2987239680d7b7417"
+      "sha256": "c2cda3fabaaf08e97617d67f9f8c01946c06df49b209cdb273a53ebf330f6186"
     },
     "scene-dark": {
       "path": "assets/scene-dark.png",
-      "sha256": "a313f99f7aeba62b2d7a46a18e453515b6c3a4d1a8d19f5bbc4215deb6742215"
+      "sha256": "0c68011a622f6914494afe80be7879de25e005b13705d7c1f8bb2c76369efad1"
     },
     "scene-light": {
       "path": "assets/scene-light.png",
-      "sha256": "eb2d64389ff855934b316e8f9eb6a4ab76aac217263cd6a6c3668bbc209b04f6"
+      "sha256": "b062d4f16b42b48fc1d444a72b68fb37b8ae8f16e069a69a02c80256a67e5419"
     }
   },
   "variantDecorations": {
@@ -371,7 +371,7 @@
         "fit": "cover",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.75,
+          "x": 0.5,
           "y": 0.5
         },
         "compact": {
@@ -379,7 +379,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.75,
+            "x": 0.5,
             "y": 0.5
           }
         },
@@ -429,7 +429,7 @@
         "fit": "cover",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.75,
+          "x": 0.5,
           "y": 0.5
         },
         "compact": {
@@ -437,7 +437,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.75,
+            "x": 0.5,
             "y": 0.5
           }
         },

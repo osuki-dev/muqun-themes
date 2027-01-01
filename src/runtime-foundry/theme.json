@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "runtime-foundry",
   "name": "Night Drive",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "author": "Muqun Community",
   "license": "CC-BY-4.0",
   "preview": "preview",
@@ -214,15 +214,15 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "2e5257c669c5c505f1090b9efa57812282803d31645d91ab84c767aaec215d53"
+      "sha256": "e9818192a19ce34c384e047760021ee79789e7ecf7d2f00c62e9357e695efddd"
     },
     "scene-dark": {
       "path": "assets/scene-dark.png",
-      "sha256": "22cfa6ef10acc9287247e68d040f939d8595a9cd5fac2b343f566f51626f85e5"
+      "sha256": "ef6131d4c2d305185c3deb284e063542b9d929b885eff6dddf4e6349190f325c"
     },
     "scene-light": {
       "path": "assets/scene-light.png",
-      "sha256": "23fa1dfc9f6581e9ead99c1e8454645ec7b3360f5c6b6cde344179b9524e8062"
+      "sha256": "579eb44e9863da2ad0f8c32523a5991954a82827882ecfc0cda7736755e58cdd"
     }
   },
   "decoration": {
@@ -387,7 +387,7 @@
         "fit": "cover",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.75,
+          "x": 0.5,
           "y": 0.5
         },
         "compact": {
@@ -395,7 +395,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.75,
+            "x": 0.5,
             "y": 0.5
           }
         },
@@ -445,7 +445,7 @@
         "fit": "cover",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.75,
+          "x": 0.5,
           "y": 0.5
         },
         "compact": {
@@ -453,7 +453,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.75,
+            "x": 0.5,
             "y": 0.5
           }
         },

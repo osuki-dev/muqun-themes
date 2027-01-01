@@ -1,67 +1,21 @@
 # Night Drive
 
-## Art direction and composition
+Version 1.3.1. Phone-only immersive wallpaper refinement on the existing theme ID.
 
-Orange coastal sports coupe and an adult traveler on a coherent overlook road, peach-blue dawn and deep navy night with restrained cyan road details.
+## Current approved scope
 
-Compact uses a small header overlook connected to the distant coast; regular has a real elevated road, tires and feet with contact shadows. The pasted road rectangle and gray cutout are removed.
+The user explicitly selected background-only artwork and accepts text scrolling across characters. No App/CLI/website/layout change is part of this theme. Earlier standalone layout proposals are closed and not a dependency.
 
-This revision replaces the lower-right phone subject that previously intersected the scrolling list. It does not rely on a permanently empty lower-right pocket. Scene details are authored outside the main reading region; the whole image is not blurred or faded to conceal collisions. Phone subjects are deliberately smaller than tablet/gallery artwork.
+Large original adult characters retain their faces, expressions, interactions and half-frame-or-larger presence. Bottom25–35% remains continuous material scenery connected to the characters. No small cutout is repeated on top.
 
-## Assets and surfaces
+Day tyre/trousers are naturally filled gray, windshield reflects pale sky, paint uses broad diffuse apricot-orange reflection. Night skin/jacket and paint are muted violet/copper under small rim lights.
 
-- `scene-light.png` / `scene-dark.png`: separately generated portrait phone Home scenes, at most 1024 pixels on the long edge.
-- `env-light.png` / `env-dark.png`: landscape regular scenes. The compact and regular Home artwork are complete scenes; `home.artwork` is null and `homeIdentity.artwork.mode` is hidden, so no duplicated cutout is drawn.
-- `preview.png`: retained 1024×640 cover made from this theme's own art, light left/dark right, no App controls or text.
-- `empty.png`: retained contained empty-state artwork.
-- Four independent `action-*.png` illustrations and nineteen distinct template glyphs are retained unchanged.
-- `home.composer.background` and `home.composer.decoration` stay explicitly null in both modes. No outset is declared. The theme adds no ornament inside/over the Home input.
-- Existing name/logo choices and existing unshipped version 1.3.0 are preserved. No new minimum App version or compatibility claim is invented.
+Local material and illumination changes are painted by the built-in image editor, not a full-image opacity mask or blur. Original scale/composition remain. Compact scene images/focal points and the gallery cover changed; Pad regular images/composition,19functional glyphs and4independent action illustrations with sizing remain unchanged. Assets stay within32.
 
-## 19 icon slots
+## Evidence and limits
 
-| Slot | Asset | Render | Function / direction |
-| --- | --- | --- | --- |
-| `chrome.back` | `icon-back` | `template` | drawn pointing left; iconDirections: left |
-| `chrome.send` | `icon-send` | `template` | drawn pointing up-right; iconDirections: up-right |
-| `chrome.attach` | `icon-attach` | `template` | paperclip shape |
-| `chrome.create` | `icon-create` | `template` | plus shape |
-| `chrome.scan` | `icon-scan` | `template` | scan brackets with centre code cell |
-| `chrome.settings` | `icon-settings` | `template` | gear with inner ring, distinct from sliders |
-| `chrome.parameters` | `icon-parameters` | `template` | three sliders, independent of settings |
-| `chrome.conversation` | `icon-conversation` | `template` | single speech bubble with three dots |
-| `home.arrow` | `icon-arrow` | `template` | drawn pointing up-right; iconDirections: up-right |
-| `chrome.search` | `icon-search` | `template` | magnifier |
-| `chrome.close` | `icon-close` | `template` | cross |
-| `home.bots` | `icon-bots` | `template` | robot head with antenna |
-| `home.bot-manage` | `icon-bot-manage` | `template` | robot head with small gear |
-| `home.sessions` | `icon-sessions` | `template` | stacked two-bubble session list glyph |
-| `home.terminal` | `icon-terminal` | `template` | prompt chevron and cursor in a rounded frame |
-| `home.computer` | `icon-computer` | `template` | monitor on a stand |
-| `home.project` | `icon-project` | `template` | folder with tab |
-| `home.disclosure` | `icon-disclosure` | `template` | downward chevron; iconDirections: down; app rotates per open state |
-| `home.attention` | `icon-attention` | `template` | bell with clapper |
+CLI2.5.0 validate/contrast/pack plus all-source check; live muqun.dev preview Classic/Editorial x phone x light/dark, first screen, longEN/ZH and middle/end scroll. Fixtures change text and scroll only, no moved controls. Current screenshots under theme-previews/immersive28/c/round2/runtime-foundry/ui/.
 
-`iconDirections` declares `chrome.back: left`, `chrome.send: up-right`, `home.arrow: up-right` and `home.disclosure: down`, matching the drawn directions. `home.sessions` has its own stacked-bubble glyph and `home.disclosure` has its own chevron; neither reuses `chrome.conversation` or `home.arrow`. Every asset is a real non-empty PNG declared in `assets`; no slot relies on the app's system fallback.
+Palette contrast check is not an exhaustive wallpaper per-pixel guarantee; visual review focuses on actual text/icon readability over the retained detailed picture. Native Muqun screenshots/keyboard/voice/attachments/panels remain untested because the current native observation path is unavailable. No alternate credentials or user-state changes.
 
-## 4 Home action slots and sizes
-
-| Slot | Asset | Pixels | `homeActionSizes` | Independent complete scene |
-| --- | --- | --- | --- | --- |
-| `home.bots.artwork` | `action-bots.png` | 256x256 | 52x52 compact / 60x60 regular | anime adult driver bust with long dark-brown hair, cream jacket and copper key fob with cyan ring |
-| `home.reply.artwork` | `action-reply.png` | 480x192 | 120x48 compact / 160x64 regular | wide banner: driver leaning on the coupe with cyan headlight strip and coastal guardrail lamp |
-| `home.bot-manage.artwork` | `action-bot-manage.png` | 256x256 | 48x48 compact / 52x52 regular | driver kneeling at the coupe front wheel with a wrench; complete driver and complete car |
-| `home.session-create.artwork` | `action-session-create.png` | 256x256 | 48x48 compact / 56x56 regular | copper-orange coupe with one scissor door open and cyan interior glow |
-
-All four slots are declared with real illustrated assets; sizes match the actual artwork aspect ratios. The four images were generated separately for each slot as complete scenes and then chroma-keyed to transparent PNGs with padding; they are not crops of the main illustration, and no circular backdrop is used to hide cut edges.
-
-
-## Validation and evidence
-
-Fixed CLI 2.5.0 validate, contrast and pack were run for this revision. The final group report records the all-source check, exact commits and package sizes.
-
-Current website evidence is captured through `https://muqun.dev/themes/preview/` with the local CLI 2.5.0 source: Classic and Editorial, phone and tablet, light and dark. Phone captures include Home, Conversation and Terminal; tablet includes Home and Terminal. Additional browser-only fixtures replace the current-session title with long English/Chinese text and scroll the list to middle/end. Those fixtures are not native text-layout tests. The website's tablet layouts share a mock, so they are not independent native layout coverage.
-
-## Limits
-
-No native Muqun App import/apply, keyboard, voice-to-text, attachment, parameters panel, long draft, reduced-motion, low-opacity or missing-image fallback test was run. The bridge is reachable but no usable Muqun App session was available; historical 403 is not the current explanation. No merchant app or pairing was changed. No push, merge or publication was performed by this authoring pass.
+The1024×640 gallery cover is new original scene artwork with daylight on the left and night on the right, showing the final immersive character composition. Cover-only follow-up does not alter the reviewed wallpaper or controls.

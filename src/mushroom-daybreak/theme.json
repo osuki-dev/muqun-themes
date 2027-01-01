@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "mushroom-daybreak",
   "name": "Mushroom Daybreak",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "Muqun Community",
   "license": "CC-BY-4.0",
   "preview": "preview",
@@ -214,15 +214,15 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "33e400ed815ab06ef3c02cad8dec4f90730128cfdbdc91c6d801863be6d55657"
+      "sha256": "58aa6ad60c9e26dca1f32299b694cd39c7208f33980d651e03c0a3f808df46c1"
     },
     "scene-dark": {
       "path": "assets/scene-dark.png",
-      "sha256": "8f5e8a8880a989adbe40d4f791cbd1d8e6226864ebd336b93613bd5e3e011cd3"
+      "sha256": "3e2abe3eb940117314efe2a5be6ae54f95f19af678d166e244f615145eed9f27"
     },
     "scene-light": {
       "path": "assets/scene-light.png",
-      "sha256": "89ace6df6b42ced80432eee23cbacdd9883c78fc4817a1738bd510e7b3eaf369"
+      "sha256": "5ea34f2ff4ba58294598fa7dc1fc11c0c3e89a09d455e08614baf9b2cb13ab73"
     }
   },
   "decoration": {
@@ -387,7 +387,7 @@
         "fit": "cover",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.75,
+          "x": 0.5,
           "y": 0.5
         },
         "compact": {
@@ -395,7 +395,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.75,
+            "x": 0.5,
             "y": 0.5
           }
         },
@@ -445,7 +445,7 @@
         "fit": "cover",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.75,
+          "x": 0.5,
           "y": 0.5
         },
         "compact": {
@@ -453,7 +453,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.75,
+            "x": 0.5,
             "y": 0.5
           }
         },

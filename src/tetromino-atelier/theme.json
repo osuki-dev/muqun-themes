@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "tetromino-atelier",
   "name": "Tetromino Atelier",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "Muqun Theme Collection",
   "license": "Unofficial fan art; underlying rights reserved",
   "homePresentation": {
@@ -226,15 +226,15 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "fcbcde859ae1089ea24ab4ad9db90bc4e98ebab41f918e722401ce46fb635fba"
+      "sha256": "d716a04ebc4a99bb01177cf50b7133213fa5b5a85b42239b9b97c058aae3fde0"
     },
     "scene-dark": {
       "path": "assets/scene-dark.png",
-      "sha256": "f65b3b3e09b4f1325eb5aba5b77f9108a2b254b9ba94050cefda4dae3dbeddda"
+      "sha256": "e24fc278fbd985f3863ab373f08509defc1563284ef9551ffce4d500d17f2d83"
     },
     "scene-light": {
       "path": "assets/scene-light.png",
-      "sha256": "7e06c3b47260eb41deb5cb27d2dca82f5a892e6add597dd3a6c67c5e743382bd"
+      "sha256": "341eb5441c6a6be518caabe19f14012bb8f377abbdddbf2f340b3a00ed6a376d"
     }
   },
   "decoration": {
@@ -417,7 +417,7 @@
         "fit": "cover",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.75,
+          "x": 0.5,
           "y": 0.5
         },
         "compact": {
@@ -425,7 +425,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.75,
+            "x": 0.5,
             "y": 0.5
           }
         },
@@ -475,7 +475,7 @@
         "fit": "cover",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.75,
+          "x": 0.5,
           "y": 0.5
         },
         "compact": {
@@ -483,7 +483,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.75,
+            "x": 0.5,
             "y": 0.5
           }
         },

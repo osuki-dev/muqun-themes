@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "soft-machines",
   "name": "Soft Machines",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
   "homePresentation": {
@@ -222,15 +222,15 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "025e8331023b499831a8d2a0c54d94c1d5eb96e988341ded6ca8dc079002a0e7"
+      "sha256": "b3cb0a5ae5046dadae02dacb9a8672a7b5fbbf2377715986cd95eaf81280c146"
     },
     "scene-dark": {
       "path": "assets/scene-dark.png",
-      "sha256": "10004bbc48545534ca47233b848988f14aee2feee8d17c3ad46e4964800754e0"
+      "sha256": "0a699ea4f0240e617349e7146644a5984ae0db090181ed0a1f29910e4fea5f0f"
     },
     "scene-light": {
       "path": "assets/scene-light.png",
-      "sha256": "8344001eab4bd9e73e83106c6a9afaa9c30130fa61f76340b56185b3af3415cd"
+      "sha256": "d3ecafb1a36cb7a6150144cf3be975306dec511ce57ca837278742cf066a8ea6"
     }
   },
   "decoration": {
@@ -395,7 +395,7 @@
         "fit": "cover",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.75,
+          "x": 0.5,
           "y": 0.5
         },
         "compact": {
@@ -403,7 +403,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.75,
+            "x": 0.5,
             "y": 0.5
           }
         },
@@ -453,7 +453,7 @@
         "fit": "cover",
         "opacity": 1,
         "focalPoint": {
-          "x": 0.75,
+          "x": 0.5,
           "y": 0.5
         },
         "compact": {
@@ -461,7 +461,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.75,
+            "x": 0.5,
             "y": 0.5
           }
         },
