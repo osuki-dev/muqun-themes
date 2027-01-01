@@ -1,35 +1,18 @@
 # Artwork and license
 
-Lucky Little Lamb (sanyang-kaitai), version 1.1.0.
+## 五羊开泰 — sanyang-kaitai 1.2.0 draft
 
-The mascot, transparent compact composition, four action illustrations,
-light wallpaper, dark wallpaper and gallery cover were created specifically for this theme on 2027-01-01 using
-OpenAI's built-in image generation tool. The compact composition and cover use
-the newly generated mascot and backgrounds as their references. No outside
-characters, stock photographs, logos, fonts or reference artwork were used.
+The crimson five-lamb portrait was supplied by the owner through their authorized design session on 2027-01-01. It was generated specifically for this theme from the original 1.1.0 mascot using OpenAI built-in image generation. The superseded horizontal arrangement is not used. No private user screenshot is included, uploaded, or used as a generation input.
 
-The art direction is an original round-faced baby lamb with tiny golden horn
-buds, scarlet scarf, golden bell and a plain red envelope, in a soft plush/clay
-illustration style. Light artwork uses milk white with scarlet lanterns; dark
-artwork uses crimson with warm gold accents. All artwork is wordless.
+The coordinated ivory daylight variant, local night-lighting revision, four transparent festive prop actions, and light/dark gallery cover were created by Codex using OpenAI built-in image generation on 2027-01-01. The day variant changes lighting and the empty reading background while preserving the five-lamb composition. A later local edit uses luminous honey-amber foreground irises. Night wool and cloud surfaces were relit in colored shadows to support white text; characters were not shrunk or faded. Props are paired bells (bots), a red envelope (reply), an ingot with wrench (manage), and plum blossoms (create); none contains a sheep.
 
-| File | Purpose |
+| Files | Provenance |
 | --- | --- |
-| assets/character.webp | Transparent square mascot, 1024 x 1024 |
-| assets/lamb-compact.webp | Transparent 2:1 responsive banner, 1024 x 512 |
-| assets/wallpaper-light.webp | Light portrait wallpaper, 768 x 1152 |
-| assets/wallpaper-dark.webp | Dark portrait wallpaper, 768 x 1152 |
-| assets/preview.png | Two-mode gallery cover, 1024 x 640 |
-| assets/action-*.webp | Four distinct transparent action illustrations, 384 x 384 |
-| assets/icon-*.png | Nineteen original functional alpha-mask glyphs, 96 x 96 |
+| assets/five-lambs-crimson.webp | Built-in lighting edit of the owner-supplied original five-lamb portrait; warm night shadow treatment |
+| assets/five-lambs-day.webp | Built-in image edit of supplied portrait, daylight companion |
+| assets/action-*.webp | Four new independent built-in generated transparent props |
+| assets/preview.png | Built-in generated side-by-side cover from the two scene images |
+| assets/character.webp, wallpaper-light.webp, wallpaper-dark.webp | Original 1.1.0 built-in generated artwork; retained for regular/Pad layout |
+| assets/icon-*.png | Nineteen original 1.1.0 functional glyphs drawn by Codex, unchanged |
 
-The nineteen rounded line glyphs were drawn specifically for this theme by
-Codex as simple functional geometry and exported to static transparent PNG.
-No third-party icon library is included.
-
-Generated alpha was preserved. ImageMagick was used only for output sizing,
-format conversion and metadata removal. No image authoring code is packaged.
-
-Theme data and original artwork are dedicated under CC0-1.0 to the extent
-permitted by applicable rights. This does not imply ownership of the image
-generation service or its trademarks.
+ImageMagick was used only for sizing, format conversion, and metadata removal. Generated transparency was retained. No third-party stock or protected character material is included. Original theme data and artwork are dedicated under CC0-1.0 to the extent permitted by applicable rights.

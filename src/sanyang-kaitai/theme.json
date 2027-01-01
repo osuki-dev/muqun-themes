@@ -2,11 +2,11 @@
   "format": "muqun-theme",
   "schemaVersion": 1,
   "id": "sanyang-kaitai",
-  "name": "Lucky Little Lamb",
-  "version": "1.1.0",
+  "name": "五羊开泰",
+  "version": "1.2.0",
   "author": "Muqun Theme Collection",
   "license": "CC0-1.0",
-  "description": "A little cloud of wool, a lucky red envelope and a golden bell. Celebrate the Year of the Sheep with scarlet lanterns, milk-white mornings and rich crimson nights.",
+  "description": "Five joyful little lambs celebrate among crimson silk, golden clouds and festive gifts. A close-up red-envelope lamb anchors the rich portrait scene.",
   "tags": [
     "lunar-new-year",
     "spring-festival",
@@ -144,15 +144,11 @@
   "assets": {
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "150d90e4fc0b79ab14d7f13b3b0b5661465fcad1652cdeb617c4baa76fb17746"
+      "sha256": "c1cbdf9584d889e71fdfda5b39d8f8ea140237990650b3c97499f5af3f22dac8"
     },
     "character": {
       "path": "assets/character.webp",
       "sha256": "cd4506b064940d813d5e316acabc46bba97efccc1612dcdcf69f9253635c9d98"
-    },
-    "lamb-compact": {
-      "path": "assets/lamb-compact.webp",
-      "sha256": "6292ca025d82005669310cfec08480735b0e3358ec432e5d2cac74466b1cb006"
     },
     "wallpaper-light": {
       "path": "assets/wallpaper-light.webp",
@@ -240,19 +236,27 @@
     },
     "action-bots": {
       "path": "assets/action-bots.webp",
-      "sha256": "85ac11b95d3b2bbd11d6c2e88d0a034d032dbd2cb147ebfdd3c11818d83c9a30"
+      "sha256": "c24323c9f7fa7b8c68a2523bd831705a97517369c2b6f7558b5ba74ead9732cf"
     },
     "action-reply": {
       "path": "assets/action-reply.webp",
-      "sha256": "b0477c71bcac33d1b7ff43b4a3a10194e95c6225339d7e5ade8a0f7c420d53d8"
+      "sha256": "d6255a11cf3c565ad3a7422223aa15456fdf2892c727b938f1530551c5d7d621"
     },
     "action-manage": {
       "path": "assets/action-manage.webp",
-      "sha256": "108b06f0523272d4b9242021abaee916c30b2d512732affd8b176ead195b866f"
+      "sha256": "68ad67ae97ce00cabe6a238748a2ea9a00cdcf31046eeba2769d1a8a61c076f0"
     },
     "action-create": {
       "path": "assets/action-create.webp",
-      "sha256": "127b1861e12b01a06a55f112ff6ccbc2b021119d97eb53ab54e6ca117b8f7d17"
+      "sha256": "502f7cfe83744c4c70589694c19918ad30d3e88edc004434182d35d52b11a84c"
+    },
+    "five-lambs-crimson": {
+      "path": "assets/five-lambs-crimson.webp",
+      "sha256": "e0f76982c7dd529e7fabd5f3fed36cab47762a7fa3d2b5040965cf8e2d493d2b"
+    },
+    "five-lambs-day": {
+      "path": "assets/five-lambs-day.webp",
+      "sha256": "240a7ab98bea1b50ff7b10577d44868d812caea233ac37d5cfea7d273e3d4730"
     }
   },
   "decoration": {
@@ -265,15 +269,7 @@
         "x": 0.5,
         "y": 0.5
       },
-      "compact": {
-        "asset": "lamb-compact",
-        "fit": "contain",
-        "opacity": 1,
-        "focalPoint": {
-          "x": 1,
-          "y": 0
-        }
-      },
+      "compact": null,
       "regular": {
         "asset": "character",
         "fit": "contain",
@@ -334,12 +330,12 @@
           "y": 0
         },
         "compact": {
-          "asset": "wallpaper-light",
+          "asset": "five-lambs-day",
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0
+            "y": 0.36
           }
         },
         "regular": {
@@ -363,12 +359,12 @@
           "y": 0
         },
         "compact": {
-          "asset": "wallpaper-dark",
+          "asset": "five-lambs-crimson",
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
             "x": 0.5,
-            "y": 0
+            "y": 0.36
           }
         },
         "regular": {
