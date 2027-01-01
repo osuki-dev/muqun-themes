@@ -1,17 +1,13 @@
-# Original illustration brief
+# Compact illustration brief
 
-Tool: OpenAI built-in image generation. Date: 2027-01-01. No private reference uploaded.
+Original OpenAI built-in image generation and image editing, 2027-01-01.
 
-## Curved docking bay
+A large mech, adult pilot and drone align a coupling above a curved hangar floor with repair cart and cable reel. Day uses pale titanium joints and ivory platform surfaces; night shades ceramic and skin blue and replaces continuous glowing tracks with small recessed lights.
 
-A white-and-orange maintenance mech kneels beside a drone at one orange coupler. A near-to-far docking arc replaces the cloud theme diagonal. Ceramic daylight becomes midnight-blue with restrained docking lights.
+Portrait roughly 9:19.5, expressive large characters and shared action, full detailed lower 25–35% scene. Preserve original theme identity. Local readability edits: lighter natural materials for dark daytime text; colored night shadows replacing large bright surfaces behind pale text. Preserve face/gesture shape, continuity and depth. No global wash, character shrinking, UI or words.
 
-Regular canvas: complete faces, hands and principal props in the left upper region visible above the actual Muqun Create card; quiet upper/right regions; connected environment and convincing material depth. Protect the app's title/brand and real controls. Day and night retain the same narrative with different light, not a global color filter.
+The existing regular and action artworks retain their original authorship documented in CREDITS. No private image was uploaded. Local processing only resized and converted the generated paintings.
 
-Compact canvas: Hull and solar-wing corners surround a quiet space field; the regular group is low and horizontal beneath the default Muqun wordmark and above the Create card. Keep the whole scrolling text field readable, with a calm center and restrained corners. Preserve material detail rather than fading the whole image. No printed words, logos, fake controls, watermarks or decorative arrows.
+## Final semantic actions and gallery
 
-Four separate transparent action requests: return a parts container; mech-and-drone companion portrait; tighten a joint; install a fresh module. Each is an independently generated pose or interaction, not a crop of the wallpaper. Maintain recognizable action objects at the actual declared UI sizes.
-
-Gallery: a coherent 1024 × 640 promotional painting from the same characters and materials, light look on the left and dark look on the right, no text or UI.
-
-All subsequent image edits used the image-generation tool; only resizing and format conversion were performed locally.
+Generate four transparent-background independent props: paired communication beacons; reply dispatch capsule; maintenance tools; new docking module. No people, animals, faces, robot characters, full scene, lettering or UI. Clear silhouette at small action size. Match the theme material and palette. Keep functional glyphs separate. Gallery: original 1024×640 wide composition from the final immersive art, light left and dark right, prominent matching characters, continuous scene detail, no UI or title.

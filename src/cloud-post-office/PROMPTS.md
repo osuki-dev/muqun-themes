@@ -1,17 +1,13 @@
-# Original illustration brief
+# Compact illustration brief
 
-Tool: OpenAI built-in image generation. Date: 2027-01-01. No private reference uploaded.
+Original OpenAI built-in image generation and image editing, 2027-01-01.
 
-## Soft-clay cloud mail
+A large cloud cat receives a courier bird letter above an adult postal captain, skiff and layered cloud city. Day uses pale powder-blue uniforms and cream architecture; night shades fur, wings, skin and boat ceramic in blue with restrained amber windows.
 
-Cream cat and blue courier bird exchange one peach envelope across a diagonal cloud bridge. Powder-blue daylight and peach windows become moonlit navy and warm window light.
+Portrait roughly 9:19.5, expressive large characters and shared action, full detailed lower 25–35% scene. Preserve original theme identity. Local readability edits: lighter natural materials for dark daytime text; colored night shadows replacing large bright surfaces behind pale text. Preserve face/gesture shape, continuity and depth. No global wash, character shrinking, UI or words.
 
-Regular canvas: complete faces, hands and principal props in the left upper region visible above the actual Muqun Create card; quiet upper/right regions; connected environment and convincing material depth. Protect the app's title/brand and real controls. Day and night retain the same narrative with different light, not a global color filter.
+The existing regular and action artworks retain their original authorship documented in CREDITS. No private image was uploaded. Local processing only resized and converted the generated paintings.
 
-Compact canvas: Sculpted cloud banks, a diagonal bridge and a sealed envelope stay at the bottom corners; navy night clouds preserve pale list text. Keep the whole scrolling text field readable, with a calm center and restrained corners. Preserve material detail rather than fading the whole image. No printed words, logos, fake controls, watermarks or decorative arrows.
+## Final semantic actions and gallery
 
-Four separate transparent action requests: receive an open letter; cat-and-bird companion portrait; sort and stamp letters; launch a fresh dispatch. Each is an independently generated pose or interaction, not a crop of the wallpaper. Maintain recognizable action objects at the actual declared UI sizes.
-
-Gallery: a coherent 1024 × 640 promotional painting from the same characters and materials, light look on the left and dark look on the right, no text or UI.
-
-All subsequent image edits used the image-generation tool; only resizing and format conversion were performed locally.
+Generate four transparent-background independent props: paired postal satchels; winged reply envelope; stamp and sorting bell; new parcel. No people, animals, faces, robot characters, full scene, lettering or UI. Clear silhouette at small action size. Match the theme material and palette. Keep functional glyphs separate. Gallery: original 1024×640 wide composition from the final immersive art, light left and dark right, prominent matching characters, continuous scene detail, no UI or title.

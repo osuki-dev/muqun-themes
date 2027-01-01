@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "cloud-post-office",
   "name": "Cloud Post Office",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "author": "Community",
   "license": "All rights reserved",
   "description": "A soft clay cloud post office: a courier bird dives to deliver a peach envelope across a diagonal cloud bridge while a cloud cat reaches up to receive it, in sunny powder blue and peach days and moonlit warm-window nights.",
@@ -176,7 +176,7 @@
   "assets": {
     "wallpaper-phone-light": {
       "path": "assets/wallpaper-phone-light.webp",
-      "sha256": "fdd84ddb17736a1ab9dfeabefc4417610a9d468d362dd5d6af7cf7940f8961bd"
+      "sha256": "073c851e3ca3b2d30320179079e1eee43c477aae05df4e1be19387dabec707f0"
     },
     "wallpaper-tablet-light": {
       "path": "assets/wallpaper-tablet-light.webp",
@@ -184,7 +184,7 @@
     },
     "wallpaper-phone-dark": {
       "path": "assets/wallpaper-phone-dark.webp",
-      "sha256": "ed6bd52486c6e59f5e4a41bfa69508c637c7debc9129a22caadc43dfbfea2dcd"
+      "sha256": "8c2fdc59823beacb2d601f2806a4b513ec1797cf0288778857ed97fa1e7b0013"
     },
     "wallpaper-tablet-dark": {
       "path": "assets/wallpaper-tablet-dark.webp",
@@ -268,23 +268,23 @@
     },
     "action-reply": {
       "path": "assets/action-reply.png",
-      "sha256": "dbcfdf9f6c6c3d85d3cd8a61da0871594e409082c92703bad5a4ecd75936f2f5"
+      "sha256": "063cd9ba97cabb733b31674bf3189c1346aa862e1dc0c957f7c263be5c0975c7"
     },
     "action-bots": {
       "path": "assets/action-bots.png",
-      "sha256": "c4a62d6c608bb9ca3e478f01e071c603bd511ad6d2619a363a8845c2d91bdca3"
+      "sha256": "fe1df862d0eb8bea817601462cd6f6dcb5a38066c0e807cf79c0f198d6c29ac9"
     },
     "action-bot-manage": {
       "path": "assets/action-bot-manage.png",
-      "sha256": "4123cf3a22a21b124f9d7712b63b1ef5eac1d758489e26dd9e30bd8513ccd78c"
+      "sha256": "419a986c4b797e058f97f81e6465bf6fc63889e96ba5e9f7fd884a44bc605582"
     },
     "action-session-create": {
       "path": "assets/action-session-create.png",
-      "sha256": "b5cc23fb25427f718dd906c3b3bc1a05f6d7accefe8aeb37d87c52b4284dd999"
+      "sha256": "c9f2e5503069867c0a7feeb0322dbc0b44ba5311df89bdc7bf7ad4db797d8e18"
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "c9b9d9fc8f1acf7bf45134ea7fe04df5f31c1946b67b9a1bab0c3029b3b22318"
+      "sha256": "2612b8c656b7e1795e8b044020ed3ae8cf321687a1bb7233f290dbe09cd9c894"
     }
   },
   "decoration": {

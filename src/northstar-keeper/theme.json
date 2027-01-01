@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "northstar-keeper",
   "name": "Northstar Keeper",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "Independent Artists",
   "license": "CC0-1.0",
   "description": "Stargazing partners beneath rose dusk and ink-blue night: a fox astronomer adjusts a brass telescope while a little owl perches beside it, thin star trails sweep the upper-left sky and a faint line links their gaze to Polaris.",
@@ -179,7 +179,7 @@
   "assets": {
     "wallpaper-phone-light": {
       "path": "assets/wallpaper-phone-light.webp",
-      "sha256": "762ea62a22f6b22fce33a82e7453f2c12be025268d3a97ca8bd4c5d7a72569d9"
+      "sha256": "32f97b2ce252cc4044e3536fe8e9bff20872513f0e6cd0aea23c9209481987c0"
     },
     "wallpaper-tablet-light": {
       "path": "assets/wallpaper-tablet-light.webp",
@@ -187,7 +187,7 @@
     },
     "wallpaper-phone-dark": {
       "path": "assets/wallpaper-phone-dark.webp",
-      "sha256": "15d1c60d87154c6911e65ff5aed4ac35a95446fc3880c96f415c01d4f2d372d2"
+      "sha256": "ab94a02f2f6647c471c1ee342b06bdda6e6d17f87f82b3206fc9ffe7d95ed853"
     },
     "wallpaper-tablet-dark": {
       "path": "assets/wallpaper-tablet-dark.webp",
@@ -271,23 +271,23 @@
     },
     "action-reply": {
       "path": "assets/action-reply.png",
-      "sha256": "7ae25a983df5fee64d23c41e54a20492070b83986553d5cdc5548d0f5f7e7768"
+      "sha256": "6fd16c6ba6081c990dfd5a0721b8054595fff3ee3fb703b3cdbc5156be82c50f"
     },
     "action-bots": {
       "path": "assets/action-bots.png",
-      "sha256": "5f62daa218391cfe3455cd6e5bb3009478b61c59ce13819efc0b9f3194dc0f8d"
+      "sha256": "e94ae96e2c0b847f932ddafaba296d4b5104f67c8f35d7f4c6e61b4f31fd59c1"
     },
     "action-bot-manage": {
       "path": "assets/action-bot-manage.png",
-      "sha256": "b242dffe596c5d0e7d8bc49fb8f77d0287a0c0a21b9b94973c9ee0618529b734"
+      "sha256": "64560d7a36aafaadd19f1a36bb003df43c17cbe7d29d19601d682a6855003eec"
     },
     "action-session-create": {
       "path": "assets/action-session-create.png",
-      "sha256": "a9d6b2214ef602e2295706e84b24945555a1a1543c81856b17a56b3663a6b7e9"
+      "sha256": "9c34f71e81fb0b95339c22d4769f711abbf08baaf6d20bdfc5939ac82a5b41fc"
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "ca1e3da02bdd58b433a57f80b8f082ccb17111bf21465709036a5d14713902f3"
+      "sha256": "6a73d56c144ce7e6def9a10557a2512797f750fdc7adcec11f91a6255c02dbc7"
     }
   },
   "decoration": {
