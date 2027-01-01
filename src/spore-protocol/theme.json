@@ -6,7 +6,7 @@
   "version": "1.3.1",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
-  "description": "A Japanese anime moss explorer looks up at glowing mushroom canopies, sleeve spore detector answering the bioluminescent spores, with separate phone and wide day/night forest compositions.",
+  "description": "A quiet mushroom forest in sage daylight and deep bioluminescent night. Phone layouts use a misty forest corridor; the explorer and spore detector remain in the wide scene.",
   "tags": [
     "anime",
     "botanical",
@@ -138,11 +138,11 @@
     },
     "scene-light-compact": {
       "path": "assets/home-scene-light-compact.jpg",
-      "sha256": "f09afe0c846b1ff991914c027ad12aacc16ea368ea05855c056e42211adf2c39"
+      "sha256": "3a8709b703dc2f1dd1c55114b57dd930ba5fed186ca19a3d6cc4bcddf5ea96c1"
     },
     "scene-dark-compact": {
       "path": "assets/home-scene-dark-compact.jpg",
-      "sha256": "c6386e3371ac48d2c3bf31b970925fe20260d9cbcefcda34cd193c1c712f5a24"
+      "sha256": "5fea8b2d6259c216982477d89eac96529f2362c15d0006f096c780e2d742a182"
     },
     "icon-back": {
       "path": "assets/icon-back.png",

@@ -1,3 +1,7 @@
+## Codex artwork revision — 2027-01-01 (current files)
+
+This section supersedes earlier authoring notes for the two compact Home scene JPEGs (light and dark). They were newly generated or edited by Codex with OpenAI's built-in image-generation tool from this theme's own original artwork. No third-party or private reference image was supplied. The original theme's licence and ownership remain unchanged. Source PNGs and prompt records are retained in the task workspace; packaged JPEGs are resized/encoded derivatives only, with no procedural repaint, white overlay or mirrored extension added in this revision.
+
 # Spore Protocol artwork provenance
 
 ## Earlier revisions
