@@ -1,31 +1,17 @@
-# Artwork prompts
+# Original artwork prompts — Quiet Terminal
 
-Original assets generated with OpenAI image generation. Final images are resized for packaging. The gallery preview uses the two original empty-state sculptures as references.
+Tool: built-in OpenAI `image_gen` through Codex. Existing theme artwork was the only visual input. Outputs were mechanically scaled to fit resource limits. No private reference image was supplied.
 
-## empty-light
+## Composition brief used for the final assets
 
-Use case: stylized-concept. Quiet Terminal app empty-state illustration, a single small sculptural still life isolated on genuinely transparent background. Two precision folded charcoal-gray aluminum strips subtly evoke an open pair of square brackets; between them one small matte fog-blue rectangular ceramic block, slightly offset. Understated Swiss industrial product editorial, almost orthographic 3/4 view, low relief, fine bevels, soft ambient occlusion confined directly under objects, immaculate material detail. Designed on soft-white UI, charcoal #27313C and slate-blue #57738F. Compact horizontal arrangement in square canvas, occupy central55%, generous transparent space. No text, no lettering, no words, no computer, no keyboard, no screen, no UI controls, no landscape, no cables, no border, no background.
+Silver concrete architecture, a cyan glass doorway and a steel sphere. Compact uses a tiny architectural model in the upper-left header gap; regular retains the accepted complete abstract foreground.
 
-## empty-dark
+The hidden title leaves less header height: the compact doorway is deliberately a tiny maquette, distinct from the larger regular composition.
 
-Use case: stylized-concept. Quiet Terminal app empty-state illustration, a single small sculptural still life isolated on genuinely transparent background. Two precision folded satin light-gray aluminum strips subtly evoke an open pair of square brackets; between them one small matte fog-blue rectangular ceramic block, slightly offset. Understated Swiss industrial product editorial, almost orthographic 3/4 view, low relief, fine bevels, soft ambient occlusion confined directly under objects, immaculate material detail. Designed on graphite #171C22 UI, silver-white #DDE4EB and fog-blue #A8C3DD. Compact horizontal arrangement in square canvas, occupy central55%, generous transparent space. No text, no lettering, no words, no computer, no keyboard, no screen, no UI controls, no landscape, no cables, no border, no background.
+Phone prompt: tall portrait 1:2 wallpaper, complete small subject in the actual header gap, genuinely calm broad central/lower reading field, material-rich architectural/environment edges, no global blur, no UI, text, logos or duplicate main subject. Follow-up edits reduced/moved the subject and support based on current live website screenshots, then created a separate night-lighting variant preserving positions and scale.
 
-## icon-back
+Regular prompt: landscape 3:2, preserve theme identity, one coherent perspective, no rectangular pasted contact patch. Full subject in left column below the large wordmark and above the Create card, natural foot/tire contact and real support. Upper-left title region remains quiet; right side carries scene depth behind cards. Night variant locks positions/scale and changes lighting/material response only.
 
-Use case: logo-brand. Original Quiet Terminal UI back glyph. Black opaque flat silhouette on genuinely transparent square. Precise monoline return arrow: a horizontal left pointing arrow at midheight, right endpoint turns vertically up with a short squared bend, like a carriage return symbol without typography. Uniform thick stroke, crisp subtle radius, large clean clear left arrowhead, centered with20% margin. Readable at17px. No shading, texture, text, box or extra symbols.
+Lighting prompts: light follows the palette and scene described above; dark uses locally lit edges/materials and a consistently dark reading field. No bright stripes across central text, no invented UI or lettering.
 
-## icon-send
-
-Use case: logo-brand. Original Quiet Terminal UI send glyph. Black opaque flat silhouette on genuinely transparent square. Precise right pointing arrow built from one bold horizontal shaft joining a wide chevron arrowhead, with a single small square interruption in shaft near the left end suggesting a terminal cursor cell. Simple geometric crisp subtly rounded stroke, centered with20% margin. Readable at17px, arrowhead unmistakably right. No shading, texture, text, box or extra symbols.
-
-## icon-attach
-
-Use case: logo-brand. Quiet Terminal attachment UI glyph. Single thick bold black paperclip silhouette, diagonal from lower left to upper right at45degrees, on genuinely transparent square background. Broad rounded-square loop rather than narrow oval, clear long transparent interior channel and visible inner return stroke with open end. Uniform bold stroke around1/9 of symbol width, uses75% of square canvas with balanced margins. Industrial precise monospaced bracket geometry, instantly readable at17pixels. No typography, no shading, no texture, no extra marks.
-
-## preview
-
-Use case: ads-marketing. Gallery preview cover for Quiet Terminal. Landscape8:5 target1024x640. Exactly equal vertical halves: left background flat soft white #F3F5F6, right flat graphite #171C22. Reference1 provides the dark graphite folded-bracket sculpture with fog-blue ceramic block for the left half; reference2 provides the silver folded-bracket sculpture for the right half. Place a small sculpture centered in each half with very generous space, around one third of each half's width. Precise calm industrial minimalism, restrained details, soft compact shadows. A short fine fog-blue horizontal line low in each half is the only extra visual element. No typography, no text, no fake UI, no device screens, no landscape, no controls, no grids, no borders. Preserve sculpture materials and distinct day/night lighting; matte quiet finish.
-
-## Home illustration
-
-Create a new standalone Home illustration, square 1024x1024, true transparent background. An original restrained desktop still life: three thin graphite metal command slates stacked like a small staircase, a fog-blue ceramic sphere balanced at left and a soft-white upright rectangular frame behind, finely brushed metal and matte porcelain. No brackets surrounding a cursor cube. Quiet architectural arrangement without any printed symbols. Entire object visible with generous transparent margins on every side, premium detailed illustration, readable at 180dp tall, no text, logos, watermark, border, scenery background or interface. Complete silhouette, no cropping. Distinct new composition, not an empty-state icon.
+Final prompts and generated source images are retained in the authoring-session evidence; package assets contain no scripts or session data.

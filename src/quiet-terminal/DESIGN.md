@@ -1,21 +1,67 @@
 # Quiet Terminal
 
-Graphite, fog blue and soft white keep the interface calm and precise. Separate light and dark ANSI palettes retain meaningful red, green, amber, blue, magenta and cyan families with restrained saturation.
+## Art direction and composition
 
-Opaque solid planes keep Home, Conversation and Terminal visually quiet. Artwork appears only in the contained empty-state illustration: folded metal brackets and a single ceramic cursor block, rendered separately for each mode. All responsive sizes use the contained square composition. Default Muqun name and logo remain visible.
+Silver concrete architecture, a cyan glass doorway and a steel sphere. Compact uses a tiny architectural model in the upper-left header gap; regular retains the accepted complete abstract foreground.
 
-The back glyph recalls a carriage return, send combines an arrow with a cursor cell, and attachment follows squared monospaced bracket geometry. All three use template alpha so their tint follows the selected mode. The gallery preview pairs soft-white light mode on the left with graphite dark mode on the right.
+The hidden title leaves less header height: the compact doorway is deliberately a tiny maquette, distinct from the larger regular composition.
 
-## Home illustration
+This revision replaces the lower-right phone subject that previously intersected the scrolling list. It does not rely on a permanently empty lower-right pocket. Scene details are authored outside the main reading region; the whole image is not blurred or faded to conceal collisions. Phone subjects are deliberately smaller than tablet/gallery artwork.
 
-A dedicated contained Home composition now accompanies the server list. The original empty-state illustration remains separate. The new 768 × 768 PNG retains transparent edges for both palettes.
+## Assets and surfaces
 
-## Version 1.1.0 — Editorial Home
+- `scene-light.png` / `scene-dark.png`: separately generated portrait phone Home scenes, at most 1024 pixels on the long edge.
+- `env-light.png` / `env-dark.png`: landscape regular scenes. `home.artwork.compact` is null. Regular retains the accepted foreground over its subject-free environment.
+- `preview.png`: retained 1024×640 cover made from this theme's own art, light left/dark right, no App controls or text.
+- `empty.png`: retained contained empty-state artwork.
+- Four independent `action-*.png` illustrations and nineteen distinct template glyphs are retained unchanged.
+- `home.composer.background` and `home.composer.decoration` stay explicitly null in both modes. No outset is declared. The theme adds no ornament inside/over the Home input.
+- Existing name/logo choices and existing unshipped version 1.2.0 are preserved. No new minimum App version or compatibility claim is invented.
 
-## Unified Home artwork
+## 19 icon slots
 
-Classic and Editorial resolve one `home.artwork` foreground, using the manifest’s light/dark and compact/regular overrides. `home.wallpaper` remains the independent wallpaper. The layout positions the foreground; it never stacks a second Home illustration. `homeIdentity.artwork` controls default visibility. Startup reuses the same foreground unless an explicit `launch.artwork` preserves a distinct launch composition. Existing artwork filenames are retained; they do not identify rendering slots.
+| Slot | Asset | Render | Function / direction |
+| --- | --- | --- | --- |
+| `chrome.back` | `icon-back` | `template` | drawn pointing left; iconDirections: left |
+| `chrome.send` | `icon-send` | `template` | drawn pointing up-right; iconDirections: up-right |
+| `chrome.attach` | `icon-attach` | `template` | paperclip shape |
+| `chrome.create` | `icon-create` | `template` | plus shape |
+| `chrome.scan` | `icon-scan` | `template` | scan brackets with centre code cell |
+| `chrome.settings` | `icon-settings` | `template` | gear with inner ring, distinct from sliders |
+| `chrome.parameters` | `icon-parameters` | `template` | three sliders, independent of settings |
+| `chrome.conversation` | `icon-conversation` | `template` | single speech bubble with three dots |
+| `home.arrow` | `icon-arrow` | `template` | drawn pointing up-right; iconDirections: up-right |
+| `chrome.search` | `icon-search` | `template` | magnifier |
+| `chrome.close` | `icon-close` | `template` | cross |
+| `home.bots` | `icon-bots` | `template` | robot head with antenna |
+| `home.bot-manage` | `icon-bot-manage` | `template` | robot head with small gear |
+| `home.sessions` | `icon-sessions` | `template` | stacked two-bubble session list glyph |
+| `home.terminal` | `icon-terminal` | `template` | prompt chevron and cursor in a rounded frame |
+| `home.computer` | `icon-computer` | `template` | monitor on a stand |
+| `home.project` | `icon-project` | `template` | folder with tab |
+| `home.disclosure` | `icon-disclosure` | `template` | downward chevron; iconDirections: down; app rotates per open state |
+| `home.attention` | `icon-attention` | `template` | bell with clapper |
 
-## Toolbar surfaces
+`iconDirections` declares `chrome.back: left`, `chrome.send: up-right`, `home.arrow: up-right` and `home.disclosure: down`, matching the drawn directions. `home.sessions` has its own stacked-bubble glyph and `home.disclosure` has its own chevron; neither reuses `chrome.conversation` or `home.arrow`. Every asset is a real non-empty PNG declared in `assets`; no slot relies on the app's system fallback.
 
-Toolbar controls use the normal theme surface. This theme does not force a transparent or specially translucent toolbar; readers can adjust surface opacity in the app.
+## 4 Home action slots and sizes
+
+| Slot | Asset | Pixels | `homeActionSizes` | Independent complete scene |
+| --- | --- | --- | --- | --- |
+| `home.bots.artwork` | `action-bots.png` | 256x256 | 52x52 compact / 60x60 regular | complete stone sphere on its plinth with cyan seam and amber indicator |
+| `home.reply.artwork` | `action-reply.png` | 480x192 | 120x48 compact / 160x64 regular | wide banner: sphere on plinth, amber floor indicator and portal joined by a thin light line |
+| `home.bot-manage.artwork` | `action-bot-manage.png` | 256x256 | 48x48 compact / 52x52 regular | ivory portal frame calibrated by a small articulated measuring arm with level bubble |
+| `home.session-create.artwork` | `action-session-create.png` | 256x256 | 48x48 compact / 56x56 regular | ivory portal with cyan seam and a stone sphere beside its left post |
+
+All four slots are declared with real illustrated assets; sizes match the actual artwork aspect ratios. The four images were generated separately for each slot as complete scenes and then chroma-keyed to transparent PNGs with padding; they are not crops of the main illustration, and no circular backdrop is used to hide cut edges.
+
+
+## Validation and evidence
+
+Fixed CLI 2.5.0 validate, contrast and pack were run for this revision. The final group report records the all-source check, exact commits and package sizes.
+
+Current website evidence is captured through `https://muqun.dev/themes/preview/` with the local CLI 2.5.0 source: Classic and Editorial, phone and tablet, light and dark. Phone captures include Home, Conversation and Terminal; tablet includes Home and Terminal. Additional browser-only fixtures replace the current-session title with long English/Chinese text and scroll the list to middle/end. Those fixtures are not native text-layout tests. The website's tablet layouts share a mock, so they are not independent native layout coverage.
+
+## Limits
+
+No native Muqun App import/apply, keyboard, voice-to-text, attachment, parameters panel, long draft, reduced-motion, low-opacity or missing-image fallback test was run. The bridge is reachable but no usable Muqun App session was available; historical 403 is not the current explanation. No merchant app or pairing was changed. No push, merge or publication was performed by this authoring pass.

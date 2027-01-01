@@ -1,29 +1,18 @@
-# Brasswing Skies artwork
+# Brasswing Skies artwork provenance (1.1.0)
 
-All six character and airship harbor illustrations were generated specifically for this original Muqun theme with OpenAI image generation in September 2026. No franchise character, third-party photograph, or external reference artwork was used. Source: this authoring session (no public URL). Released with this theme under CC0-1.0.
+All artwork in this version was created for this theme refresh. No third-party
+reference artwork, photographs or franchise characters were used. The artwork is
+released under the theme licence, CC0-1.0.
 
-- `assets/home-light.webp` and `assets/home-dark.webp`: original Western hand-drawn raccoon aviator portrait and independently generated night-lighting variant.
-- `assets/launch-light.webp` and `assets/launch-dark.webp`: independent complete full-body launch illustrations, with travel suitcase and compass, consistent jacket, goggles and scarf. Actual transparent alpha is preserved.
-- `assets/wallpaper-light.webp` and `assets/wallpaper-dark.webp`: independent daylight and lantern-lit monumental brass airship harbor paintings.
-- `assets/icon-*.png`: seven original airframe-inspired geometric glyphs, authored as vectors and rasterized to transparent template PNG; CC0-1.0.
-- `assets/preview.png`: composed from this theme's own artwork and palette.
+| File | Origin and creator | Rights |
+| --- | --- | --- |
+| `assets/scene-light.webp` | Original image generated in this authoring session with the OpenCode built-in image generation tool (model `opencode/gemini-nano-banana-3`), then a light top readability wash from the theme's own light background `#F7EFE2`. No external source URL. | CC0-1.0 |
+| `assets/scene-dark.webp` | Original night edit from the light scene as the sole reference with the same tool and model (lantern-lit charcoal, warm runway and lamp glow), then the matching `#181311` top wash. | CC0-1.0 |
+| `assets/scene-light-compact.webp` | Original Codex built-in `image_gen` edit of this theme's own compact scene: quiet full-width reading area and dimensional corner material. Resized and encoded as WebP; no added opacity wash. No external source URL. | CC0-1.0 |
+| `assets/scene-dark-compact.webp` | Original Codex built-in `image_gen` edit of this theme's own compact scene: quiet full-width reading area and dimensional corner material. Resized and encoded as WebP; no added opacity wash. No external source URL. | CC0-1.0 |
+| `assets/icon-*.png` (19 files) | Original vector glyphs authored in this authoring session for Brasswing Skies and rasterised to 128×128 transparent template PNG. White alpha mask; the app supplies the tint. | CC0-1.0 |
+| `assets/action-reply.png`, `assets/action-bots.png`, `assets/action-bot-manage.png`, `assets/action-session-create.png` | Original independent 3D story illustrations generated with Codex built-in `image_gen`, using this theme's own scene only for design/material consistency. Transparent alpha retained; resized for packaging. No external source URL. | CC0-1.0 |
+| `assets/preview.png` | Retained gallery cover composed from this theme's original approved light/dark artwork; it depicts the complete subject retained in regular scenes, not the current compact UI layout. | CC0-1.0 |
 
-Supported glyphs: chrome.back, chrome.send, chrome.attach, chrome.create, chrome.scan, chrome.settings, home.arrow. The Home arrow points up-right, as declared by iconDirections. All other App glyphs remain built in.
-
-## Composer parameters (1.0.2)
-
-`assets/icon-parameters.png` is an existing original Muqun template glyph reused
-from runtime-foundry. Creator: Muqun. Source:
-https://github.com/osuki-dev/muqun-themes/tree/main/src/runtime-foundry/assets/icon-parameters.png
-Icon license: CC-BY-4.0. The rest of this theme retains its existing licensing.
-
-The hexagonal knobs complement the brass mechanism silhouette while retaining clear adjustment rails. This transparent sliders mask is
-independently declared as `chrome.parameters`, with template tinting in both
-light and dark modes. It does not replace or fall back to `chrome.settings`.
-No illustration, palette, surface opacity or composer decoration is changed.
-
-## Continuity review additions
-
-`assets/composer-corner-continuity.png`: original transparent theme-specific corner ornament generated with OpenAI built-in image generation on 2026-10-13. The central draft and bottom control areas are clear.
-
-Existing character, startup, glyph, palette, and gallery artwork were retained from the current published source. New artwork was copied without scripted image modification.
+Prompts are recorded in `PROMPTS.md`. No earlier 1.0.3 image bytes remain in the
+package.

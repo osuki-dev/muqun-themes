@@ -1,11 +1,54 @@
-# Native adaptation notes
+# Deployment Atlas — composition notes (1.2.0)
 
-Standard Editorial header keeps the title outside foreground overlap. Classic always contains Home art inside its 180pt compact / 132pt regular band; both assets are intentionally landscape. Home assets are trimmed to their complete alpha bounds plus24px transparent margins; compact and regular share the complete composition at up to1024px width, avoiding the formerly oversized regular canvas. Editorial standard also contains art in min(280,width/2). Alpha silhouettes are nonessential; disabling art removes the band. Long identity names and large text remain native App responsibilities.
+## Roles
 
-Launch is an independent 1024-square centered alpha illustration. No launch fit or opacity assumption is made because native launch consumes asset URI only.
+| Slot | Asset | Placement |
+| --- | --- | --- |
+| `home.wallpaper` | `scene-light-*` / `scene-dark-*` | Compact (phone) uses a calm environment backdrop: sky and soft glacier ridges with a small distant orange beacon glow near the horizon, so list text never crosses the mecha, its hands or the map. Regular (tablet) uses the wider scene with a soft top-left wash behind the foreground column. |
+| `home.artwork` | `hero` (light) / `hero-dark` (dark) | Regular (tablet) only: transparent cutout of the survey mecha and its folded contour map, contain-fit, complete silhouette, placed in the left column above the action cards. `compact` is explicitly `null` — phones draw no foreground. |
+| `empty.artwork` | `hero` | Square contain fit at 0.9 opacity. |
+| `launch.artwork` | omitted | Startup reuses the resolved Home foreground. |
+| `home.bots.artwork` | `action-bots` | 56×52 dp, 64×60 regular. |
+| `home.bot-manage.artwork` | `action-manage` | 48×48 dp. |
+| `home.reply.artwork` | `action-reply` | 120×48 dp, 160×64 regular. |
+| `home.session-create.artwork` | `action-create` | 52×48 dp, 60×56 regular. |
 
-Wallpapers contain only a sparse bottom/right contour or coastal glaze accent; no baked title, repeated foreground or software-logo cards. The 6 chrome/control slots use quiet transparent edge/rail motifs with empty label centers and authored opacity0.08–0.14. Native attenuation may reduce them further. Seven transparent template glyphs use consistent7px strokes; arrows visually inspected: back left, send up, Home arrow up-right.
+The wallpaper never contains the mecha, so the two layers do not repeat one figure.
+`homeComposition` places the regular foreground at the top-left of the Home viewport
+(left column above the action cards, clear of the Connections and Recent cards). Phones
+declare no foreground because measured phone layouts give text, number and arrow spans
+from the title down to the last row at every scroll position, and the app draws composed
+artwork as an absolute overlay outside the scrolling content; the compact scene
+therefore lives in the wallpaper, keeping the reading area quiet without a fade or blur.
 
-Gallery preview uses final source art and palette; it is a deterministic UI composition, not a native screenshot. CLI validate/contrast/pack were run; actual device import, launch handoff and interactions were not tested in this task.
+## Icons
 
-Editorial scale refinement: previous extra canvas reduced Alpha occupancy to about69%/46% (Atlas compact/regular) and80%/53% (Atlantic). Trim-plus24pxmargin preserves complete silhouettes and raises artwork scale within actual measured Editorial geometry. Standard header remains intentional: title stays outside art; Classic bottom-third overlap is accepted App behavior, not reason to shrink foreground. Independent launch unchanged.
+Nineteen roles are declared from nineteen template glyphs: `home.bot-manage` is an
+adjustment wrench, `home.sessions` is a pair of stacked bubbles, and `home.disclosure`
+is a down chevron, so bots, conversation, sessions, manage and the diagonal arrow are
+all separate drawings. `chrome.settings` (gear) and `chrome.parameters` (two adjustment
+rails) are separate drawings.
+
+## Checks
+
+`validate`, `contrast`, `pack` and `check --sources --require-preview` were run on the
+source tree. The muqun.dev theme preview was rendered for Classic and Editorial, phone
+and tablet, light and dark, with browser-only long-title and scrolled-list fixtures.
+Native app screenshots were not captured in this task.
+
+## Codex narrative action refinement
+
+A full white/slate survey mecha and drone jointly unfold a cream contour chart; orange beacons link the pair. The independent reply slot now uses a complete 160×64 dp
+composition (regular 180×72 dp), contain-fit at full opacity, retaining the
+existing functional action/accessibility target. Current native code clamps the
+Editorial phone slot to 76 dp width and Pad to 160 dp; the image scales proportionally,
+so the motif is intentionally simpler at Editorial size. This is verified by
+source inspection and current website screenshots, not a native-device claim.
+
+The fixed phone foreground remains disabled: its absence is deliberate, because
+scrolling rows can traverse the entire fixed wallpaper. The story now lives in
+the dedicated action slot and scrolls with content instead of underneath it.
+Approved regular hero, four responsive environment backdrops, 19 distinct
+glyphs and the other three independent actions are retained. Composer background
+and decoration remain omitted in light/dark compact/regular, with no outset.
+No native keyboard, voice, long-draft, desktop, or parameters-panel claim is made.
