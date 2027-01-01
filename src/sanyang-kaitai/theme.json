@@ -1,0 +1,339 @@
+{
+  "format": "muqun-theme",
+  "schemaVersion": 1,
+  "id": "sanyang-kaitai",
+  "name": "三阳开泰",
+  "version": "1.0.0",
+  "author": "Muqun Theme Collection",
+  "license": "CC0-1.0",
+  "description": "原创剪纸拼贴风格的羊年春节主题：奶油纸白与暖墨暗红之间，一只盘角小羊带着朱红灯笼、金箔祥云与梅枝，送上「三阳开泰」的新春祝福。",
+  "tags": [
+    "new-year",
+    "lunar-new-year",
+    "year-of-the-sheep",
+    "paper-cut",
+    "collage",
+    "folk-art",
+    "vermilion",
+    "gold",
+    "festive",
+    "warm"
+  ],
+  "preview": "preview",
+  "homePresentation": {
+    "header": "cover",
+    "toolbarBackground": true
+  },
+  "homeIdentity": {
+    "name": {
+      "mode": "hidden"
+    },
+    "logo": {
+      "mode": "hidden"
+    },
+    "artwork": {
+      "mode": "default"
+    }
+  },
+  "variants": {
+    "light": {
+      "colors": {
+        "background": "#F7F0E2",
+        "surface": "#FFF9ED",
+        "surfaceRaised": "#EDE1CC",
+        "border": "#D8C8AF",
+        "borderStrong": "#9C8468",
+        "text": "#2A211D",
+        "textMuted": "#66554B",
+        "textSubtle": "#715E53",
+        "textDisabled": "#A9947C",
+        "primary": "#A13523",
+        "onPrimary": "#FFF9ED",
+        "primarySubtle": "#A1352314",
+        "danger": "#9D2A2F",
+        "dangerSubtle": "#9D2A2F14",
+        "success": "#356A4A",
+        "warning": "#8B5A1E",
+        "info": "#3B5E72"
+      },
+      "surfaces": {
+        "backgroundOpacity": 1
+      },
+      "terminal": {
+        "background": "#F7F0E2",
+        "backgroundOpacity": 1,
+        "foreground": "#2A211D",
+        "cursor": "#A13523",
+        "link": "#3B5E72",
+        "selection": "#A1352333",
+        "ansi": [
+          "#2A211D",
+          "#A8321F",
+          "#2F6444",
+          "#7A4E12",
+          "#335E8C",
+          "#7A3E78",
+          "#176268",
+          "#66554B",
+          "#7A6654",
+          "#A82E24",
+          "#356A4A",
+          "#8B5A1E",
+          "#335E8C",
+          "#7E407B",
+          "#1F6E73",
+          "#2A211D"
+        ]
+      }
+    },
+    "dark": {
+      "colors": {
+        "background": "#1B1614",
+        "surface": "#251D19",
+        "surfaceRaised": "#332720",
+        "border": "#4A3B32",
+        "borderStrong": "#756151",
+        "text": "#F8EAD3",
+        "textMuted": "#D4C0A5",
+        "textSubtle": "#C9B396",
+        "textDisabled": "#8B7765",
+        "primary": "#E8B45E",
+        "onPrimary": "#211813",
+        "primarySubtle": "#E8B45E1A",
+        "danger": "#F08C78",
+        "dangerSubtle": "#F08C7820",
+        "success": "#9BC49A",
+        "warning": "#E7BE76",
+        "info": "#A7C3D1"
+      },
+      "surfaces": {
+        "backgroundOpacity": 1
+      },
+      "terminal": {
+        "background": "#1B1614",
+        "backgroundOpacity": 1,
+        "foreground": "#F8EAD3",
+        "cursor": "#E8B45E",
+        "link": "#A7C3D1",
+        "selection": "#E8B45E38",
+        "ansi": [
+          "#332720",
+          "#F08C78",
+          "#9BC49A",
+          "#E7BE76",
+          "#A7C3D1",
+          "#D9A8E0",
+          "#86D9D2",
+          "#D4C0A5",
+          "#9A8574",
+          "#FFA596",
+          "#B2D6B0",
+          "#F3D08F",
+          "#BED6E2",
+          "#E5C0EA",
+          "#A5E6E0",
+          "#F8EAD3"
+        ]
+      }
+    }
+  },
+  "materials": {
+    "default": "solid",
+    "navigation": "solid",
+    "composer": "solid",
+    "actions": "solid"
+  },
+  "assets": {
+    "preview": {
+      "path": "assets/preview.png",
+      "sha256": "2fde32f5f23e714dd20bd913b3227ec3edfe204beb87eef0aa58f336519fd722"
+    },
+    "wallpaper-light": {
+      "path": "assets/wallpaper-light.webp",
+      "sha256": "23fc26df69d6bd8ed03f43bdb75c3fb0c326b8c94853926063104d5005b1e20b"
+    },
+    "wallpaper-dark": {
+      "path": "assets/wallpaper-dark.webp",
+      "sha256": "b68cc5fbce47456ebe94420bb3ab5455d5e61bba3b5511ffc7102c2b4f9cb053"
+    },
+    "character": {
+      "path": "assets/character.webp",
+      "sha256": "9a38381a4aefcf0c34249fc231153a36217ec041834894ea704a3fbf6417ae77"
+    }
+  },
+  "decoration": {
+    "shell.wallpaper": null,
+    "launch.artwork": null,
+    "empty.artwork": null,
+    "home.composer.background": null,
+    "home.composer.decoration": null,
+    "home.wallpaper": {
+      "asset": "wallpaper-light",
+      "fit": "cover",
+      "opacity": 0.65,
+      "focalPoint": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "compact": {
+        "asset": "wallpaper-light",
+        "fit": "cover",
+        "opacity": 0.3,
+        "focalPoint": {
+          "x": 0.65,
+          "y": 0.5
+        }
+      },
+      "regular": {
+        "asset": "wallpaper-light",
+        "fit": "cover",
+        "opacity": 0.65,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "home.artwork": {
+      "asset": "character",
+      "fit": "contain",
+      "opacity": 0.85,
+      "focalPoint": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "compact": {
+        "asset": "character",
+        "fit": "contain",
+        "opacity": 0.26,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "regular": {
+        "asset": "character",
+        "fit": "contain",
+        "opacity": 0.85,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    }
+  },
+  "variantDecorations": {
+    "light": {
+      "home.wallpaper": {
+        "asset": "wallpaper-light",
+        "fit": "cover",
+        "opacity": 0.65,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "compact": {
+          "asset": "wallpaper-light",
+          "fit": "cover",
+          "opacity": 0.3,
+          "focalPoint": {
+            "x": 0.65,
+            "y": 0.5
+          }
+        },
+        "regular": {
+          "asset": "wallpaper-light",
+          "fit": "cover",
+          "opacity": 0.65,
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      },
+      "home.artwork": {
+        "asset": "character",
+        "fit": "contain",
+        "opacity": 0.85,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "compact": {
+          "asset": "character",
+          "fit": "contain",
+          "opacity": 0.26,
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "regular": {
+          "asset": "character",
+          "fit": "contain",
+          "opacity": 0.85,
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      }
+    },
+    "dark": {
+      "home.wallpaper": {
+        "asset": "wallpaper-dark",
+        "fit": "cover",
+        "opacity": 0.7,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "compact": {
+          "asset": "wallpaper-dark",
+          "fit": "cover",
+          "opacity": 0.35,
+          "focalPoint": {
+            "x": 0.65,
+            "y": 0.5
+          }
+        },
+        "regular": {
+          "asset": "wallpaper-dark",
+          "fit": "cover",
+          "opacity": 0.7,
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      },
+      "home.artwork": {
+        "asset": "character",
+        "fit": "contain",
+        "opacity": 0.9,
+        "focalPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "compact": {
+          "asset": "character",
+          "fit": "contain",
+          "opacity": 0.28,
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "regular": {
+          "asset": "character",
+          "fit": "contain",
+          "opacity": 0.9,
+          "focalPoint": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      }
+    }
+  }
+}
