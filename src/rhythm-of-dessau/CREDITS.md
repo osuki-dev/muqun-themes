@@ -1,11 +1,18 @@
-# Rhythm of Dessau
+# Rhythm of Dessau artwork provenance (1.1.0)
 
-Original AI-generated artwork created for Muqun with OpenAI image generation. No third-party images are bundled. All rights reserved. See PROMPTS.md for the asset prompts.
+All artwork in this version was created for this theme refresh. No third-party
+reference artwork or photographs were used. The artwork is released under the
+theme licence (see `LICENSE.md`).
 
-## Home illustration
+| File | Origin and creator | Rights |
+| --- | --- | --- |
+| `assets/scene-light.webp` | Original image generated in this authoring session with the OpenCode built-in image generation tool (model `opencode/gemini-nano-banana-3`), then a light top wash from the theme's own light background `#F0EEE8`. No external source URL. | Theme licence |
+| `assets/scene-dark.webp` | Original night edit from the light scene as the sole reference with the same tool and model (charcoal studio, warm inner window glow), then the matching `#181918` top wash. | Theme licence |
+| `assets/scene-light-compact.webp` | Original Codex built-in `image_gen` edit of this theme's own compact scene: quiet full-width reading area and dimensional corner material. Resized and encoded as WebP; no added opacity wash. No external source URL. | Theme licence |
+| `assets/scene-dark-compact.webp` | Original Codex built-in `image_gen` edit of this theme's own compact scene: quiet full-width reading area and dimensional corner material. Resized and encoded as WebP; no added opacity wash. No external source URL. | Theme licence |
+| `assets/icon-*.png` (19 files) | Original geometric vector glyphs authored in this authoring session for Rhythm of Dessau and rasterised to 128×128 transparent template PNG. White alpha mask; the app supplies the tint. | Theme licence |
+| `assets/action-reply.png`, `assets/action-bots.png`, `assets/action-bot-manage.png`, `assets/action-session-create.png` | Original independent 3D story illustrations generated with Codex built-in `image_gen`, using this theme's own scene only for design/material consistency. Transparent alpha retained; resized for packaging. No external source URL. | Theme licence |
+| `assets/preview.png` | Retained gallery cover composed from this theme's original approved light/dark artwork; it depicts the complete subject retained in regular scenes, not the current compact UI layout. | Theme licence |
 
-assets/home-hero.png is a newly generated original Home composition created with the built-in image-generation tool.
-
-## Native control additions (2026-10-10)
-
-`assets/icon-create.png`, `assets/icon-scan.png`, `assets/icon-settings.png`, and `assets/icon-arrow.png` are original geometric glyph drawings by Muqun Theme Collection, created for this theme, under the theme license. They use transparent alpha for native tinting. The arrow source points up-right. `assets/preview.png` is a source UI composition using this theme's preserved artwork and palette, not a device screenshot.
+Prompts are recorded in `PROMPTS.md`. No earlier 1.0.10 image bytes remain in the
+package.

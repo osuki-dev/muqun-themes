@@ -1,43 +1,48 @@
-# Asset prompts
+> Current revision: see the final **Codex image-generation revision** / **Codex built-in image_gen final prompt set** section. Earlier paragraphs record superseded draft compositions and are retained as design history.
 
-Generated with the built-in OpenAI image generation tool.
+# Rhythm of Dessau 1.1.0 artwork prompts
 
-## wide-light
+Generated in this authoring session with the OpenCode built-in image generation
+tool, model `opencode/gemini-nano-banana-3`. All prompts are wordless: no text,
+letters, logos, watermarks, borders or interface elements, no people.
 
-Use case: stylized-concept. Original premium modernist screenprint illustration for Germany / Dessau theme Rhythm of Dessau. Bauhaus Dessau glass curtain wall workshop building, white cubic bridge, precise black mullions, architectural axonometric collage with large vermilion disk, signal yellow square, graphite drafting lines. Concrete ivory, graphite, vermilion, signal yellow. Sophisticated paper grain, exceptionally crisp geometry and controlled composition, no text no logo no watermark. Reserve central 50 percent quiet for app UI, architecture and geometric rhythm concentrated on lower edge and sides. Landscape 1536x1024. Daylight, warm white sky with sparse geometrical compositional arcs, long crisp shadows.
+1. Regular (tablet/wide) light master: abstract Bauhaus architectural maquette
+   in warm white paper card, frosted glass and matte plaster; steel-tube window
+   grid, cantilevered blocks with crisp cast shadows, subtle warm inner glow,
+   signal-yellow accent; model in the upper-left column (about x 4–36%,
+   y 14–47%); calm top 13% reserved for a heading; calm centre and right
+   off-white paper backdrop; stepped paper terraces and one glossy vermilion
+   ball in the bottom corners; contact shadows and edge highlights.
+2. Regular dark: same composition; charcoal graphite studio, dark matte paper
+   surface, warm inner window glow, vermilion ball vivid, calm dark centre/right.
+3. Compact (phone) light: vertical 9:16; main model compressed into a small
+   scene in the right outer strip lower down (about x 64–93%, y 50–64%), below
+   the long-title zone and the Editorial action positions and above the
+   bottom-right terraces; left 63% and upper-right calm off-white paper; stepped
+   terraces and the single vermilion ball only in the bottom corners, calm
+   bottom middle. Regular: model shrunk and moved to about x 12–35%, y 33–53%,
+   leaving the top 28% calm for the Muqun wordmark/heading and staying
+   completely above the Create card.
+4. Compact dark: same composition; charcoal studio with warm window glow, calm
+   dark left/centre.
 
-## wide-dark
+Vector kit: the 19 glyphs and four action illustrations were authored as
+original SVG in the authoring session and rasterised with `rsvg-convert`.
 
-Use case: stylized-concept. Original premium modernist screenprint illustration for Germany / Dessau theme Rhythm of Dessau. Bauhaus Dessau glass curtain wall workshop building, white cubic bridge, precise black mullions, architectural axonometric collage with large vermilion disk, signal yellow square, graphite drafting lines. Concrete ivory, graphite, vermilion, signal yellow. Sophisticated paper grain, exceptionally crisp geometry and controlled composition, no text no logo no watermark. Reserve central 50 percent quiet for app UI, architecture and geometric rhythm concentrated on lower edge and sides. Landscape 1536x1024. Night interpretation in deep neutral graphite, lit warm-white glass grid, vermilion disk and sparse yellow squares, central field dark quiet.
+## Codex built-in image_gen final prompt set
 
-## portrait-light
+Generation mode: built-in tool, not CLI/API fallback. Inputs were solely this theme's existing authored scene files; no private or third-party reference was uploaded. Every action was a separate generation, not a crop.
 
-Use case: stylized-concept. Original premium modernist screenprint illustration for Germany / Dessau theme Rhythm of Dessau. Bauhaus Dessau glass curtain wall workshop building, white cubic bridge, precise black mullions, architectural axonometric collage with large vermilion disk, signal yellow square, graphite drafting lines. Concrete ivory, graphite, vermilion, signal yellow. Sophisticated paper grain, exceptionally crisp geometry and controlled composition, no text no logo no watermark. Reserve central 50 percent quiet for app UI, architecture and geometric rhythm concentrated on lower edge and sides. Portrait 1024x1536. Daytime vertical poster composition, architecture across lower quarter and right margin, pale concrete white open middle.
+### Compact scene edits
 
-## portrait-dark
+Ivory paper steps and a tiny vermilion ball stay at the extreme lower edges; night uses graphite paper and restrained inner edge light. The fixed middle-right model was removed because the create control and disclosure arrows crossed its roof. Regular architecture remains byte-for-byte unchanged.
 
-Use case: stylized-concept. Original premium modernist screenprint illustration for Germany / Dessau theme Rhythm of Dessau. Bauhaus Dessau glass curtain wall workshop building, white cubic bridge, precise black mullions, architectural axonometric collage with large vermilion disk, signal yellow square, graphite drafting lines. Concrete ivory, graphite, vermilion, signal yellow. Sophisticated paper grain, exceptionally crisp geometry and controlled composition, no text no logo no watermark. Reserve central 50 percent quiet for app UI, architecture and geometric rhythm concentrated on lower edge and sides. Portrait 1024x1536. Night vertical poster composition, lit architectural grid across lower quarter, graphite black open middle, red circle upper corner, yellow accent.
+Shared constraints: preserve portrait proportions, dimensional materials at outer corners, broad central x7–93% quiet at all heights for scrolling text; no UI, lettering, logos or characters in the fixed reading region. Light and dark were generated separately, with unchanged theme palette intent. No full-screen fade.
 
-## empty
+### Action prompts
 
-Use case: stylized-concept. Isolated original Bauhaus geometric architectural desk sculpture on fully transparent background. Small white cubic glass-grid building intersecting a vermilion semicircle and signal-yellow square, graphite structural lines, refined paper-cut axonometric illustration. Centered square 1024x1024, generous transparent margins, no text no logo no ground rectangle.
+Paper speech-bubble exchange / connected abstract modules / adjustment wheel and wrench / new glass module joining a maquette.
 
-## preview
+Shared constraints: premium original collectible 3D miniature; strong simple silhouette legible at declared 48–56 dp square actions or 120×48 dp reply; complete objects inside transparent margins, true alpha, no environment or typography. Preserve theme materials and character identity from the own-scene reference, but use a new gesture and story per slot.
 
-Use case: ads-marketing. Original museum-quality Bauhaus modernist poster cover titled exactly 'RHYTHM OF DESSAU'. Landscape 1536x1024. Bold restrained typographic composition with title centered in safe inner 70 percent. Architectural axonometric collage of Bauhaus Dessau white cubic bridge and glass workshop facade, large vermilion circle and signal yellow square, cream concrete paper and graphite black geometric areas, precise drafting grids, subtle paper grain. Beautiful intentional asymmetry. No other words no logos no watermark no device mockup.
-
-## icon-back
-
-Use case: logo-brand. Single small UI template icon, solid opaque black silhouette on genuinely transparent background. A left-pointing arrow constructed from two thick offset architectural stair-step bars, unmistakable left chevron, small square terminal. Inspired by Bauhaus stepped geometry. Centered square canvas with 12 percent transparent margin. Extremely clear at 17px, thick forms, no shading, no texture, no text, no white background, no thin lines.
-
-## icon-send
-
-Use case: logo-brand. Single small UI template icon, solid opaque black silhouette on genuinely transparent background. A bold triangular glider arrow pointing upper right, two separated geometric triangular planes, a single circular cutout in the lower plane, unmistakable send symbol in Bauhaus geometric language. Centered square canvas with 12 percent transparent margin. Extremely clear at 17px, thick forms, no shading, no texture, no text, no white background, no thin lines.
-
-## icon-attach
-
-Use case: logo-brand. Single small UI template icon, solid opaque black silhouette on genuinely transparent background. A thick squared paperclip formed from two nested rectangular U shapes with rounded inner corners, Bauhaus tubular steel furniture inspiration, clear open inner channel, unmistakable attachment paperclip. Centered square canvas with 12 percent transparent margin. Extremely clear at 17px, thick forms, no shading, no texture, no text, no white background, no thin lines.
-
-## Home illustration
-
-Create a new standalone Home illustration, square 1024x1024, true transparent background. An original modernist screenprint-style architectural sculpture: three staggered concrete-white terraces linked by a graphite external staircase, a vermilion cylinder on the lowest terrace and a small yellow cantilever canopy projecting left. Crisp screenprint grain, geometric architectural rhythm. Not a glass cube crossed by red semicircle and yellow panel. Entire object visible with generous transparent margins on every side, premium detailed illustration, readable at 180dp tall, no text, logos, watermark, border, scenery background or interface. Complete silhouette, no cropping. Distinct new composition, not an empty-state icon.
+Materials: ivory textured paper, frosted glass, brushed steel, vermilion sphere and warm amber internal lighting. Keep abstract: no people. The create action was edited to remove a cropped crane pulley and suspension wires, leaving the glass module hovering over its matching slot. One anthropomorphic draft was rejected and is not packaged.
