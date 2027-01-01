@@ -1,23 +1,18 @@
-# Reef Reverie asset provenance
+# Reef Reverie artwork provenance (1.1.0)
 
-This inventory covers the current 1.0.5 source assets. Historical descriptions of replaced characters are not descriptions of the current artwork. New illustrations were generated for the collection with built-in image generation; no third-party reference artwork was supplied. New artwork follows the theme license: CC0-1.0. No broader rights in retained assets are granted here.
+All artwork in this version was created for this theme refresh. No third-party
+reference artwork, photographs or franchise characters were used. The artwork is
+released under the theme licence, CC0-1.0.
 
-| Current file | Origin and creator | Rights |
+| File | Origin and creator | Rights |
 | --- | --- | --- |
-| `assets/scene-light.webp` | Collection original, built-in image generation in this refresh; source: this authoring session (no external source URL) | CC0-1.0 |
-| `assets/scene-dark.webp` | Collection original, built-in image generation in this refresh; source: this authoring session (no external source URL) | CC0-1.0 |
-| `assets/preview.png` | Collection composition of this theme’s current declared artwork and palette | CC0-1.0 |
-| `assets/icon-back.png` | Collection / osuki-dev; unchanged [repository source](https://github.com/osuki-dev/muqun-themes/blob/630898562fe0c0162901d00fc4d40ccb2af124e8/src/reef-reverie/assets/icon-back.png) | CC0-1.0 |
-| `assets/icon-send.png` | Collection / osuki-dev; unchanged [repository source](https://github.com/osuki-dev/muqun-themes/blob/630898562fe0c0162901d00fc4d40ccb2af124e8/src/reef-reverie/assets/icon-send.png) | CC0-1.0 |
-| `assets/icon-attach.png` | Collection / osuki-dev; unchanged [repository source](https://github.com/osuki-dev/muqun-themes/blob/630898562fe0c0162901d00fc4d40ccb2af124e8/src/reef-reverie/assets/icon-attach.png) | CC0-1.0 |
-| `assets/icon-create.png` | Collection / osuki-dev; unchanged [repository source](https://github.com/osuki-dev/muqun-themes/blob/630898562fe0c0162901d00fc4d40ccb2af124e8/src/reef-reverie/assets/icon-create.png) | CC0-1.0 |
-| `assets/icon-scan.png` | Collection / osuki-dev; unchanged [repository source](https://github.com/osuki-dev/muqun-themes/blob/630898562fe0c0162901d00fc4d40ccb2af124e8/src/reef-reverie/assets/icon-scan.png) | CC0-1.0 |
-| `assets/icon-settings.png` | Collection / osuki-dev; unchanged [repository source](https://github.com/osuki-dev/muqun-themes/blob/630898562fe0c0162901d00fc4d40ccb2af124e8/src/reef-reverie/assets/icon-settings.png) | CC0-1.0 |
-| `assets/icon-arrow.png` | Collection / osuki-dev; unchanged [repository source](https://github.com/osuki-dev/muqun-themes/blob/630898562fe0c0162901d00fc4d40ccb2af124e8/src/reef-reverie/assets/icon-arrow.png) | CC0-1.0 |
-| `assets/icon-parameters.png` | Collection / osuki-dev; unchanged [repository source](https://github.com/osuki-dev/muqun-themes/blob/630898562fe0c0162901d00fc4d40ccb2af124e8/src/reef-reverie/assets/icon-parameters.png) | CC0-1.0 |
-| `assets/figure.webp` | Collection original, built-in image generation in this refresh; source: this authoring session (no external source URL) | CC0-1.0 |
-| `assets/empty.webp` | Collection square adaptation of the current transparent figure | CC0-1.0 |
-| `assets/environment-light.webp` | Collection original, built-in image generation in this refresh; source: this authoring session (no external source URL) | CC0-1.0 |
-| `assets/environment-dark.webp` | Collection original, built-in image generation in this refresh; source: this authoring session (no external source URL) | CC0-1.0 |
+| `assets/scene-light.webp` | Original image generated in this authoring session with the OpenCode built-in image generation tool (model `opencode/gemini-nano-banana-3`), then a light top readability wash (peak 0.26) composited from the theme's own light background colour `#E9F4EC`. No external source URL. | CC0-1.0 |
+| `assets/scene-dark.webp` | Original image edited from the light scene as the sole reference with the same tool and model for deep-water night lighting and local bioluminescence, then the matching `#081510` top wash (peak 0.28). No external source URL. | CC0-1.0 |
+| `assets/scene-light-compact.webp` | Original Codex built-in `image_gen` edit of this theme's own compact scene: quiet full-width reading area and dimensional corner material. Resized and encoded as WebP; no added opacity wash. No external source URL. | CC0-1.0 |
+| `assets/scene-dark-compact.webp` | Original Codex built-in `image_gen` edit of this theme's own compact scene: quiet full-width reading area and dimensional corner material. Resized and encoded as WebP; no added opacity wash. No external source URL. | CC0-1.0 |
+| `assets/icon-*.png` (19 files) | Original vector glyphs authored in this authoring session for Reef Reverie and rasterised to 128×128 transparent template PNG. White alpha mask; the app supplies the tint. | CC0-1.0 |
+| `assets/action-reply.png`, `assets/action-bots.png`, `assets/action-bot-manage.png`, `assets/action-session-create.png` | Original independent 3D story illustrations generated with Codex built-in `image_gen`, using this theme's own scene only for design/material consistency. Transparent alpha retained; resized for packaging. No external source URL. | CC0-1.0 |
+| `assets/preview.png` | Retained gallery cover composed from this theme's original approved light/dark artwork; it depicts the complete subject retained in regular scenes, not the current compact UI layout. | CC0-1.0 |
 
-Historical creator statements and license notices remain available in the [pre-refresh credits](https://github.com/osuki-dev/muqun-themes/blob/630898562fe0c0162901d00fc4d40ccb2af124e8/src/reef-reverie/CREDITS.md). The file inventory above identifies which assets remain byte-for-byte; replaced assets and old prompts in that historical record are not bundled by this inventory. Original geometric control drawings are retained independently from the replaced character art.
+Prompts are recorded in `PROMPTS.md`. The previous 1.0.6 asset inventory is
+replaced by this one; no earlier image bytes remain in the package.
