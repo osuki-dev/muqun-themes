@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "city-pop-balcony",
   "name": "City Pop Balcony",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "Theme Collection",
   "license": "CC-BY-4.0",
   "description": "A harbor duet in apricot daylight and indigo night: an adult keyboardist and bassist trade glances and rhythm on a balcony above sea-green water, with a striped awning, distant harbor lights and restrained retro-cyber cable details.",
@@ -179,7 +179,7 @@
   "assets": {
     "wallpaper-phone-light": {
       "path": "assets/wallpaper-phone-light.webp",
-      "sha256": "0943d1c50a97f82b378f9f9e87af3b11fc637939e3cb6b544254ec7892e1cc76"
+      "sha256": "55e0f0dd93398e0b80def54f14bec6189e351f990fd53cde148fb82dbb6755a3"
     },
     "wallpaper-tablet-light": {
       "path": "assets/wallpaper-tablet-light.webp",
@@ -187,7 +187,7 @@
     },
     "wallpaper-phone-dark": {
       "path": "assets/wallpaper-phone-dark.webp",
-      "sha256": "61ebba6cd03efc264d249e534e3ff5c796685e9590f832fce1874fabf2d399df"
+      "sha256": "9c4ea6114e65c9798c7f4aeb1cd1388678b9dbbd9d66997110e684188cbe84e6"
     },
     "wallpaper-tablet-dark": {
       "path": "assets/wallpaper-tablet-dark.webp",
@@ -271,23 +271,23 @@
     },
     "action-reply": {
       "path": "assets/action-reply.png",
-      "sha256": "56445bfd21fef774932d62ba5d032f6a871bb9d2a116055dcbd93180a07ca0f2"
+      "sha256": "ddefd4ba045456e9fbea92bb86971e236bba70f6563e288ca6ece116f7138a59"
     },
     "action-bots": {
       "path": "assets/action-bots.png",
-      "sha256": "bd34482ab8cb81d84109099a8a3a5e89b85114f68ea1aefbed3aec24a5c8b6c6"
+      "sha256": "ad8b35e3dcd95f5d989b6484c1405021e78a5e3c632d0b0ceba44d16aad0849d"
     },
     "action-bot-manage": {
       "path": "assets/action-bot-manage.png",
-      "sha256": "238f512b62c561a9a4ee7619518400021ef352b1d462908e962735ea3fd9b098"
+      "sha256": "f8da4612cb5e3f5ee73fd5332554ca507fcfd9e624061bd6a229ce275ed64a1d"
     },
     "action-session-create": {
       "path": "assets/action-session-create.png",
-      "sha256": "ca0633be80335848a46a62087cf8bb4da0a870cd82196b851de3accd024976dd"
+      "sha256": "665206bf289401ed78fdabedd36c286a15cc2e3c2c66994ac7bb26e6694fffd8"
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "636786bc2639f6ef7a5b3d52a2546f74121e390ebb01ef297f3f54c8230cd107"
+      "sha256": "27d38b7d1f8b47995e3b0a53b60a60a202438052f93db5bcb1ae53ea02dc849f"
     }
   },
   "decoration": {
