@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "neon-pellet-run",
   "name": "After Hours",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "author": "Muqun Community",
   "license": "CC-BY-4.0",
   "description": "An original anime roller skater turns a rain-slick city corner, cyan light on the wheel axles and warm shop reflections tracing her speed. Quiet day and night street scenes, custom glyphs and four story Home actions.",
@@ -262,15 +262,15 @@
     },
     "wall-compact-light": {
       "path": "assets/wall-compact-light.webp",
-      "sha256": "335339248e456f7a348f40db14e9e6b7b952859810e4d0bfedc0961a289f9d6f"
+      "sha256": "4e176eb2417a3d6f4b7952a81d1bc3ee42aed499aa30c9f1f38b0767f824b44e"
     },
     "wall-compact-dark": {
       "path": "assets/wall-compact-dark.webp",
-      "sha256": "8ead10cbbe2bd8d496bc0afe8c018a91bf7f28c0bc70ae0172aad9eef27b5620"
+      "sha256": "58c517473075add8090ad0ced57d09c4201671e59102f2fcf0a16de6e523370f"
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "d497e0c530dc0858812cf7f6c5ea06b152b1f5c2f332b7af8f13dc742fef35c3"
+      "sha256": "063a5ab26067d59e56079017f55dc422fb29bb0f2b23b9801fe53e82d21c9abf"
     }
   },
   "icons": {
