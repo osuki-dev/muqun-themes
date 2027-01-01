@@ -6,7 +6,7 @@
   "version": "1.2.1",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
-  "description": "A cycle mechanic tunes a coral commuter bicycle while a small believable repair mecha supports the wheel, in separate phone and wide day and lamp-lit evening workshop compositions.",
+  "description": "A mechanic and a small repair mecha tune a coral bicycle. Phone layouts use a complete miniature header scene; wide layouts show the repair group below the title in daylight and warm evening light.",
   "tags": [
     "anime",
     "mecha",
@@ -130,19 +130,19 @@
   "assets": {
     "scene-light": {
       "path": "assets/home-scene-light.jpg",
-      "sha256": "d6a78e946ac5b0d0899cf9e3f8db2d0edd9f57f6c1b82c90ab6aeb4436c1ba79"
+      "sha256": "59a95846520671b608893094260916ce9f1242d34c32d792e2e4d703ac926be8"
     },
     "scene-dark": {
       "path": "assets/home-scene-dark.jpg",
-      "sha256": "b464c1ec62dce27393a4bc65754c10bf3d9e1bf677c460683d463f8858eafda4"
+      "sha256": "e2f0b76f8f09082e7171fdb5585a54e60f5ee0177100e2ea944f309cb092c015"
     },
     "scene-light-compact": {
       "path": "assets/home-scene-light-compact.jpg",
-      "sha256": "a62304f5df814e809ba87715308993695e54ef1069f1088ca2e350fc95ac582e"
+      "sha256": "f8619e7cc7e8c9ec2b8a838e4b05d56323d15afdd3fe63ba6f05facacd6ebdb3"
     },
     "scene-dark-compact": {
       "path": "assets/home-scene-dark-compact.jpg",
-      "sha256": "0616c4144b228ab11925de9d584ecd0cd84d817ff75aac84368bd45ba8b5caac"
+      "sha256": "356f6f771e89000e3460f8750af1773167cff733704db7d329193f4fae3e9526"
     },
     "icon-back": {
       "path": "assets/icon-back.png",
@@ -238,7 +238,7 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "f893cd94506605834c7273f25b4fc021b088789cb56625b349079674a07971df"
+      "sha256": "ae002f12e8c80b4641e33b2083e83b5ffaa12a4bd86e0e1ab4300880bc9a0afb"
     }
   },
   "decoration": {

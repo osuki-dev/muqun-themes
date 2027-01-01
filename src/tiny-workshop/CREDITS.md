@@ -1,3 +1,9 @@
+## Codex artwork revision — 2027-01-01 (current files)
+
+This section supersedes earlier authoring notes for all four Home scene JPEGs (compact and regular, light and dark). They were newly generated or edited by Codex with OpenAI's built-in image-generation tool from this theme's own original artwork. No third-party or private reference image was supplied. The original theme's licence and ownership remain unchanged. Source PNGs and prompt records are retained in the task workspace; packaged JPEGs are resized/encoded derivatives only, with no procedural repaint, white overlay or mirrored extension added in this revision.
+
+`assets/preview.png` was regenerated with the repository cover renderer from the new regular light/dark scenes, with left-side focal crops. It is a visual art/palette cover, not an App screenshot.
+
 # Tiny Workshop artwork provenance
 
 ## Earlier revisions
