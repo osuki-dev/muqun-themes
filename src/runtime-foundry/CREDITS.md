@@ -1,17 +1,9 @@
-# Artwork credits
+# Night Drive
 
-Home and independent startup art are original images generated for Night Drive with OpenAI built-in imagegen on 2026-10-11, with transparent background enabled. No branded car design, logos or third-party characters are included. Quiet coastal wallpapers, lane markings, raster template icons and gallery composition are original code-authored raster artwork. Attribution: Muqun Community. Distribution: CC-BY-4.0. All earlier machinery assets have been replaced.
+Original artwork created for Muqun Theme Collection. All rights reserved.
 
-## Home composer local preview
-
-`assets/home-composer-accent.png`: original theme-specific artwork generated with OpenAI imagegen, no third-party reference image. `assets/icon-parameters.png`: reused from Pine and Parchment in this repository, CC0-1.0.
-
-Final parameters glyph: reused from sugar-circuit in this repository, template, CC0-1.0, matching the mechanical/angular chrome family.
-
-## Continuity review additions
-
-`assets/scenery-light-continuity.png`: original scenery companion generated with OpenAI built-in image generation on 2026-10-13; theme-owned reference artwork only.
-
-`assets/scenery-dark-continuity.png`: original scenery companion generated with OpenAI built-in image generation on 2026-10-13; theme-owned reference artwork only.
-
-Existing character, startup, glyph, palette, and gallery artwork were retained from the current published source. New artwork was copied without scripted image modification.
+- `scene-light.png` and `scene-dark.png`: original illustrations edited/generated for this revision with OpenAI's built-in image generation tool through Codex, using only the theme's own artwork as inputs. Mechanical downscaling preserves the generated composition; no procedural repaint or external stock/reference art was used.
+- `env-light.png` and `env-dark.png`: new coherent original scenes generated with the same built-in tool in this revision.
+- Gallery cover, empty-state artwork and four independent Home action scenes: retained original OpenAI-generated illustrations from the preceding Codex CLI authoring pass. The action scenes were generated separately, not cropped from the main character.
+- Nineteen distinct template glyphs: original code-authored vector-derived transparent PNG shapes, tinted by the theme. Source: this theme directory.
+- No third-party characters, brands, stock images, private reference image or user conversations are included.

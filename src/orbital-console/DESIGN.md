@@ -1,22 +1,23 @@
-# Orbital Console
+# Orbital Console 1.2.0
 
-Aerospace white, midnight navy and safety orange frame an original orbital station. Ceramic modules, segmented docking rings and solar wings form sculptural hardware at the image edges, leaving a generous clear center for the interface. The spacecraft is an artistic design, not a technical reconstruction.
+## Direction
 
-Light mode pairs cool white surfaces with a deep orange action color; dark mode pairs layered navy surfaces with pale safety orange. Both include complete terminal palettes. Surface opacity is 94% and terminal opacity is 96%; CLI 1.8.1 reports shared readable floors of 90% and 89%, respectively.
+A white-and-orange maintenance mech kneels beside a drone at one orange coupler. A near-to-far docking arc replaces the cloud theme diagonal. Ceramic daylight becomes midnight-blue with restrained docking lights.
 
-Four independently generated wallpapers cover light/dark phone and tablet layouts. A transparent orbital probe illustrates the empty state. The 1024 × 640 gallery image shows light on the left and dark on the right. Back uses a chamfered wing arrow, send a spacecraft nose, and attach a docking-clamp loop, all alpha templates. Default Muqun home identity remains intact.
+## Layout
 
-## Review
+Hull and solar-wing corners surround a quiet space field; the regular group is low and horizontal beneath the default Muqun wordmark and above the Create card.
 
-Original artwork, the diptych cover and transparent edges were inspected. All three icons were reviewed in both theme tints at 17 px and 34 px.
+The phone uses a dedicated environment painting, not a crop of the tablet character group. The narrative characters appear in the independent action illustrations at the established UI sizes. This protects the full scrolling text width, including numbers and disclosure arrows. The regular wallpaper places the complete interaction in the visible left column above the Create card. Existing opaque content surfaces protect text elsewhere. `home.artwork` is null, so the same group is never doubled as a foreground cutout. No home composer background or decoration was added.
 
-The browser preview was visually inspected in both modes: phone Home, Conversation and Terminal, plus tablet Home and Terminal. Labels and controls remained legible, the artwork loaded, and the terminal background remained subdued. The gallery does not expose a separate tablet Conversation view. This is browser gallery verification, not an on-device import test.
+## Resource contract
 
-## Home illustration
+28 assets: 4 responsive wallpapers, 19 distinct functional template glyphs, 4 independently generated transparent action illustrations and a 1024 × 640 light-left/dark-right preview. The action narratives are: return a parts container; mech-and-drone companion portrait; tighten a joint; install a fresh module. The existing reply/manage/create/bots mappings, tint behavior, directions and declared sizes are preserved. Empty state reuses the companion illustration. All metadata and visible artwork are free of Chinese lettering; artwork has no fabricated UI or text.
 
-A dedicated contained Home composition now accompanies the server list. The original empty-state illustration remains separate. The new 768 × 768 PNG retains transparent edges for both palettes.
+## Validation
 
+Validated with CLI 2.5.0: `validate`, `contrast`, `pack`, and repository `check --sources --require-preview`. The packed theme round-trips. All five rewritten themes have 28 assets and their source image longest edges are at most 1024 px.
 
-## Unified Home artwork
+Current muqun.dev browser preview coverage: Classic and Editorial, phone and tablet, light and dark; first screen, middle/end scroll, long English/Chinese title DOM fixtures and a tablet multiline draft DOM fixture. Phone Conversation and Terminal were also captured. The tablet web mock shares much of its composition between layouts. The website does not render `home.bots.artwork`; its non-empty mapping and resource are verified separately.
 
-Classic and Editorial resolve one `home.artwork` foreground, using the manifest’s light/dark and compact/regular overrides. `home.wallpaper` remains the independent wallpaper. The layout positions the foreground; it never stacks a second Home illustration. `homeIdentity.artwork` controls default visibility. Startup reuses the same foreground unless an explicit `launch.artwork` preserves a distinct launch composition. Existing artwork filenames are retained; they do not identify rendering slots.
+No native Muqun App session was available. Native import/apply, desktop, real keyboard/voice/attachment/send, parameters, long draft, empty-state interaction, reduced motion, low opacity, missing-resource fallback and older-App compatibility remain unverified. Browser fixtures are not native evidence. Existing minimum-version metadata was not broadened.

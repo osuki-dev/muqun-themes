@@ -1,43 +1,42 @@
-# Artwork prompts
+# Sulfur and Silence illustration prompts
 
-Generated with OpenAI image generation. Wallpaper and glyph images are original generations. The preview references the theme's own two landscape images, with light on the left and dark on the right. Final assets are resized and encoded for packaging.
+The four Home scene illustrations were generated with the OpenCode built-in image generation tool, model `opencode/gemini-nano-banana-3`. Each dark scene was generated as an edit of its light scene used as the only reference image; each compact portrait was recomposed from the same theme art, so the character, pose and props stay consistent. No third-party reference artwork was supplied.
 
-## scene-wide-light
+## Wide regular light scene (`assets/home-scene-light.jpg`)
 
-Use case: stylized-concept. Original premium mineral monotype print illustration for Iceland theme Sulfur and Silence. Invented Iceland-inspired geothermal landscape, not a literal landmark. Basalt charcoal columnar rock, sulfur yellow mineral shoreline, ice lilac steam and silvery water, tactile pressed pigment and fine mineral grain, restrained sophisticated editorial art, no people, no buildings, no text, no border, no logos. Landscape 1536x1024. Pale chalk morning sky occupies upper half; black basalt pillars at far left and right foreground, winding sulfur edged geothermal pool across bottom third, delicate lilac vapor rising at edges. Quiet light central negative space for UI.
+Wide 3:2 recomposition: the complete side-profile traveler with backpack stands on the distant upper boardwalk in the left-middle, then the finished scene was scaled 150% around him and cropped to 3:2 so he sits at 22%-32% width and 31%-52% height (above the launch tiles, below the open title area); the right 55% carries environment only — boardwalk posts, steaming mint-turquoise pools, basalt rocks, mountains and cloud shadows — with no people on the right.
 
-## scene-wide-dark
+## Wide regular dark scene (`assets/home-scene-dark.jpg`)
 
-Use case: stylized-concept. Original premium mineral monotype print illustration for Iceland theme Sulfur and Silence. Invented Iceland-inspired geothermal landscape, not a literal landmark. Basalt charcoal columnar rock, sulfur yellow mineral shoreline, ice lilac steam and silvery water, tactile pressed pigment and fine mineral grain, restrained sophisticated editorial art, no people, no buildings, no text, no border, no logos. Landscape 1536x1024. Dark charcoal night with dim ice lilac horizon, basalt columns at sides, sulfur yellow ribbon around geothermal pool bottom third, silver steam right edge. Quiet dark central space for UI. No neon, no aurora.
+Reference image: the theme's wide light scene.
 
-## scene-portrait-light
+Dark edit from the wide light scene as the only reference: same traveler, position and framing; blue-hour twilight, deep slate-blue night mist in the top-left and left background, glowing mint pools, lit steam, warm boardwalk lanterns and faint stars; right 55% environment only.
 
-Use case: stylized-concept. Original premium mineral monotype print illustration for Iceland theme Sulfur and Silence. Invented Iceland-inspired geothermal landscape, not a literal landmark. Basalt charcoal columnar rock, sulfur yellow mineral shoreline, ice lilac steam and silvery water, tactile pressed pigment and fine mineral grain, restrained sophisticated editorial art, no people, no buildings, no text, no border, no logos. Portrait 1024x1536. Chalk morning, large quiet pale upper two thirds, narrow basalt ravine framing right side, foreground sulfur edged mineral pool and ice lilac steam at bottom. Distinct intimate vertical composition.
+## Compact light scene (`assets/home-scene-light-compact.jpg`)
 
-## scene-portrait-dark
+Vertical 9:16 phone recomposition: the entire left 68% is calm pale ivory sky and steam mist; the complete side-profile traveler is smaller in the lower-right corner inside 70%-97% width and 40%-88% height on the wooden boardwalk, with the pool and basalt behind him on the right.
 
-Use case: stylized-concept. Original premium mineral monotype print illustration for Iceland theme Sulfur and Silence. Invented Iceland-inspired geothermal landscape, not a literal landmark. Basalt charcoal columnar rock, sulfur yellow mineral shoreline, ice lilac steam and silvery water, tactile pressed pigment and fine mineral grain, restrained sophisticated editorial art, no people, no buildings, no text, no border, no logos. Portrait 1024x1536. Deep charcoal night, quiet dark upper two thirds, tall fractured basalt at left margin, crescent sulfur edged pool lower right and lilac vapor flowing near bottom. Distinct vertical composition. No neon, no aurora.
+## Compact dark scene (`assets/home-scene-dark-compact.jpg`)
 
-## empty-geode
+Reference image: the theme's compact light scene.
 
-Use case: stylized-concept. Original premium mineral monotype print illustration for Iceland theme Sulfur and Silence. Invented Iceland-inspired geothermal landscape, not a literal landmark. Basalt charcoal columnar rock, sulfur yellow mineral shoreline, ice lilac steam and silvery water, tactile pressed pigment and fine mineral grain, restrained sophisticated editorial art, no people, no buildings, no text, no border, no logos. Square transparent background isolated vignette: three staggered basalt prisms beside a small sulfur yellow mineral pool with one curling ice lilac steam plume. Compact exquisite monotype mini illustration, generous transparent margin, no rectangular backdrop.
+Dark edit from the compact light scene: same composition; the left 68% is a calm deep slate-blue and indigo night mist, the right side has warm amber boardwalk lanterns, a glowing mint pool and rim light on the traveler.
 
-## icon-back
+## Quiet text zones and transforms
 
-Use case: logo-brand. Single opaque black silhouette on genuinely transparent square background. UI back glyph formed by two thick faceted basalt bars joining in a clear left pointing chevron. Angular mineral fracture silhouette, bold simple shape readable at 17px, generous margin. No texture, shading, text, border or background.
+Quiet text-safe areas were composited with ImageMagick using the variant background colour (`#F4F2EB` light, `#1B1C20` dark). The compact portraits fade the left text area fully to the background colour up to about 63% width and reach zero opacity by about 74%, keeping the right subject intact. The wide regular scenes use a left/title/heading quiet gradient (full to about 44% width, zero by about 64%) with a soft oval protection around the subject so the character or object stays at full contrast. For tiny-workshop and interface-playground the generated regular scene was scaled down and placed on the final 3:2 canvas with mirrored background extensions; sulfur-and-silence was scaled and cropped around the traveler. No text, interface or third-party art is baked into any image.
 
-## icon-send
+## Vector artwork
 
-Use case: logo-brand. Single opaque black silhouette on genuinely transparent square background. UI send glyph: an ascending pointed geothermal steam plume shaped like an arrow pointing upper right, with one broad curved trailing wisp separated by a clear negative space. Bold simple mineral themed silhouette readable at17px, generous margin. No texture shading text border background.
+The nineteen icon glyphs and the four action-slot story illustrations are original vector drawings authored for this theme and rasterised with rsvg-convert. They were not generated by an image model and do not use third-party icon sets.
 
-## icon-attach
 
-Use case: logo-brand. Single opaque black silhouette on genuinely transparent square background. UI attachment glyph: a strong paperclip with angular hexagonal basalt crystal geometry, one long clear hollow center and inner return stroke. Diagonal lower left to upper right. Bold thick silhouette readable at17px generous margin. No texture shading text border background.
+## Codex built-in image revision (2027-01-01)
 
-## preview
+Tool: OpenAI built-in image generation, invoked directly by a Codex child agent. Inputs: only the theme's own original scene and generated intermediate variants. No external/private reference images.
 
-Use case: ads-marketing. Create a premium gallery preview cover for an Iceland mineral monotype theme called Sulfur and Silence. Use reference 1 as the LIGHT LEFT HALF and reference 2 as DARK RIGHT HALF, equally divided vertically at center. Maintain their beautiful basalt columns, geothermal pools, sulfur yellow mineral shoreline, ice lilac steam and exquisite mineral print textures. Landscape aspect 8:5, final target1024x640. Both halves compose one balanced panoramic artwork. No text, no labels, no typography, no UI, no phones, no frame. Make left unmistakably chalk daylight and right unmistakably charcoal night, equal halves. Preserve original illustration language.
+Production direction: Phone: a newly generated open geothermal basin with steam, distant ridges and mineral pools at the lower corners. No person or repeated boardwalk lines sit behind the list. Wide: the existing distant traveler and boardwalk remain unchanged.
 
-## Distinct Home hero
+Prompt constraints: Japanese anime illustration; distinct original environment; complete subjects; no baked text, UI, logos or fake buttons; broad quiet full-width reading area; independent compact composition; mode-matched geometry. Light assets establish composition, then night edit requests preserve exact layout and change light/material colour only. Targeted correction requests reduce or move header objects, remove list-area props and protect the existing title/toolbar. Native palettes and glyphs are unchanged.
 
-Create a NEW standalone square Home hero illustration, 1024x1024, intended to resize to768px. An Icelandic mineral-monotype vignette of a small angular black volcanic ridge enclosing a milky turquoise crater lake, with one sweeping lilac steam plume and a tiny sulfur-yellow shoreline. Broad asymmetrical layered caldera landform viewed from above at an angle; no basalt column stack. Rich granular mineral print texture. One cohesive central composition fitting within80% of canvas, generous transparent margins on all four sides. GENUINELY TRANSPARENT background with real alpha, no checkerboard texture, no colored rectangular backdrop, no white paper backdrop, no frame, no text, no logo. Beautiful readable contained illustration at180px display height. Subtle dark and light outlines keep subject legible on both light and dark app surfaces.
+No image was procedurally repainted in this revision. ImageMagick was used only to resize/encode selected generated PNGs to the package JPEGs, to perform the Ink lossless preview conversion, and for deterministic gallery/contact-sheet rendering.

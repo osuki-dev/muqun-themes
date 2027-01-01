@@ -1,17 +1,9 @@
 # Quiet Terminal
 
-## Home continuity candidate 1.1.8
+Original artwork created for Muqun Theme Collection. All rights reserved.
 
-The generated home-cover-continuity and home-paper continuity images are original fictional OpenAI image-generation artwork made on 2026-10-13 for Muqun Theme Collection. Cover references are this theme's own collection illustration. Wallpaper generation uses no third-party reference. License: the existing theme license. No script image editing was used. HOME-CONTINUITY.md records source review, responsive resolution, startup props and limitations. Published parameters/composer additions retain their original collection provenance.
-
-
-Original AI-generated artwork created with OpenAI image generation for Muqun Theme Collection. All rights reserved. See PROMPTS.md for the art briefs.
-
-## Home illustration
-
-assets/home-hero.png is a newly generated original Home composition created with the built-in image-generation tool.
-
-## 2026-09-24 interface extension
-
-The new `icon-*.png` files are original vector drawings exported to transparent template PNGs, with details tailored to this pack. `chrome-light.png` and `chrome-dark.png` are original geometric vector chrome accents. No outside source art was used for these additions.
-`wallpaper-light.png` and `wallpaper-dark.png` are original vector grid and diagonal light studies exported to PNG.
+- `scene-light.png` and `scene-dark.png`: original illustrations edited/generated for this revision with OpenAI's built-in image generation tool through Codex, using only the theme's own artwork as inputs. Mechanical downscaling preserves the generated composition; no procedural repaint or external stock/reference art was used.
+- `env-light.png` and `env-dark.png`: retained original generated environment illustrations from the preceding authoring pass.
+- Gallery cover, empty-state artwork and four independent Home action scenes: retained original OpenAI-generated illustrations from the preceding Codex CLI authoring pass. The action scenes were generated separately, not cropped from the main character.
+- Nineteen distinct template glyphs: original code-authored vector-derived transparent PNG shapes, tinted by the theme. Source: this theme directory.
+- No third-party characters, brands, stock images, private reference image or user conversations are included.

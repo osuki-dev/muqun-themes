@@ -1,37 +1,16 @@
 # Vermilion Days
 
-A cheerful clearly adult young anime man in a modern red varsity jacket, closed ivory tee, charcoal trousers and sneakers. Warm vermilion, cream and muted champagne supply the lively palette. The character is entirely casual and carries no decorative props. Source identifier remains `vermilion-festival` for package continuity; display name is Vermilion Days.
+Lantern alley with maple branches, tassels and wet stone reflections. The theme keeps its id, palette and identity, and upgrades to a complete illustrated set.
 
-All seven functional template icons and all eleven artwork slots are supplied. The shell stays quiet for work; Home adds distant abstract rounded rectangles and diagonal lines. Depth comes from the native wallpaper plane and natural jacket folds in a single transparent character foreground. No duplicate character layers, native titles or controls are baked into artwork.
+- Separate transparent hero foreground and character-free scene for light and dark on tablets, so Home never repeats the subject.
+- Phone compact wallpaper is a purpose-composed vertical key visual (not a blurred colour field): a vertical festival-alley key visual: the left and centre are calm dusk sky and clean stone lane for readable list text, while the right edge carries the stall eaves, blank red lanterns with tassels, maple leaves and the complete red-jacket figure at a clear size; maple/lantern at the top-right and lane reflections at the bottom. The separate compact hero is disabled (`null`) so there is no faint duplicate or list-crossed figure.
+- Regular tablet art keeps the detailed scene and a padded hero placed clear of the title and solid cards.
+- 19 distinct template glyphs covering every icon slot, including separate bot-management, stacked-session and right-chevron disclosure shapes, with declared source directions.
+- Four independent story illustrations for the Home action slots, sized with `homeActionSizes`:
+- `home.bots.artwork`: a small orange fox cub with a vermilion scarf carries a paper lantern.
+- `home.reply.artwork`: the young man crouches and waves to the fox cub in the lantern alley.
+- `home.bot-manage.artwork`: the young man ties a red tassel onto a round lantern at a stall table.
+- `home.session-create.artwork`: the young man walks through a lantern gate, jacket hem in the wind.
+- 1024×640 gallery preview, light left and dark right, purely visual.
 
-## Home composition
-
-Editorial uses cover with native toolbar surfaces, default Muqun title and hidden logo. Quiet transparent upper-left and right-aligned face leave title and utility space. Contain fit preserves the head and full silhouette. Compact focal point is(0.72,0); regular is(0.85,0), anchoring within Pad's wider artwork rectangle whose left edge is natively offset by15%. The native leading dock space remains open. The bottom32% fade affects trousers instead of the face. Classic uses the same complete contained silhouette at the size of its shorter band.
-
-Light/dark compact/regular are explicit for every slot. Wallpaper cover fit expands quiet abstract atmosphere on Pad. Startup is a distinct closer casual portrait with a collar-touch pose, rather than a Home crop. Empty-state artwork is an original square notebook/headphones still-life.
-
-## Slot matrix
-
-| Slot | Asset | Rendering |
-| --- | --- | --- |
-| shell.wallpaper | wallpaper-light / wallpaper-dark | cover; quiet ivory / wine |
-| home.wallpaper | home-wallpaper-light / home-wallpaper-dark | cover; abstract geometry |
-| home.artwork | home-artwork | contain; casual transparent character |
-| launch.artwork | launch-artwork | contain; independent closer portrait |
-| empty.artwork | empty | contain; square notebook/headphones |
-| navigation.background | navigation | cover; 6% opacity |
-| composer.background | composer | cover; 5% opacity |
-| actions.background | actions | cover; 5% opacity |
-| cards.decoration | cards | cover; 4.5% opacity |
-| buttons.primary.background | buttons | cover; 5% opacity |
-| tabs.background | tabs | cover; 4% opacity |
-
-## Icons and readability
-
-Seven128px alpha-template glyphs remain functional at native17pt. Back points left, send up, Home arrow right, matching iconDirections. Plus, paperclip, scanner corners and gear retain familiar meanings.
-
-Burnt vermilion primary and rose-crimson danger have distinct hues and native labels. Ivory day surfaces and wine-charcoal night surfaces maintain contrast; champagne warms night actions. UI/terminal opacity are100%. CLI contrast reports no full-opacity failures, with shared UI floor93% and ANSI floor95%.
-
-## Verification
-
-Created using local gallery search and `init vermilion-festival` from themes root. Every scaffold placeholder is replaced. Local validate, contrast and bare-id pack were run. Source assets and split gallery preview were visually inspected. Collection-wide check and native browser layout review belong to the main review; no device import is claimed.
+Validated with `muqun-theme` CLI 2.5.0. Contract checked against the App theme schema at origin/main commit `8de71f20`; the App `v4.0.0` tag is separate and was not tested here. Older apps ignore `homeActionSizes`, `homeComposition`, unknown icon names and the four action slots, keeping built-in glyphs and layout. Native App screenshots were not captured; see DESIGN.md.

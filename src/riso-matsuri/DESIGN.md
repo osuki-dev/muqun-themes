@@ -1,13 +1,23 @@
-# Riso Matsuri
+# Riso Matsuri 1.1.0
 
 ## Direction
 
-a two-ink summer matsuri print. The interface uses vermilion, ultramarine, uncoated paper. Light and dark variants are separately illustrated and art-directed rather than mechanically recolored.
+Two adult yukata companions pass a folding fan in a restrained Japanese summer scene. Vermilion and ultramarine print layers become night blue and gold with visible paper texture.
 
-## Home
+## Layout
 
-The home identity uses a short Japanese slogan. The hero is a transparent festival emblem, composed with generous transparent padding for both the home view and the app launch screen. Editorial Home reuses the separately lit light and dark emblems as its contained foreground at compact and regular widths. Classic and the startup treatment retain the existing hero behavior.
+Small flag and wind-chime details sit at the edges; stepped paper ripples and fan details finish the bottom corners without a lantern cluster.
 
-## Chrome
+The phone uses a dedicated environment painting, not a crop of the tablet character group. The narrative characters appear in the independent action illustrations at the established UI sizes. This protects the full scrolling text width, including numbers and disclosure arrows. The regular wallpaper places the complete interaction in the visible left column above the Create card. Existing opaque content surfaces protect text elsewhere. `home.artwork` is null, so the same group is never doubled as a foreground cutout. No home composer background or decoration was added.
 
-Back, send, and attach are custom monochrome template icons matched to the theme's line weight.
+## Resource contract
+
+28 assets: 4 responsive wallpapers, 19 distinct functional template glyphs, 4 independently generated transparent action illustrations and a 1024 × 640 light-left/dark-right preview. The action narratives are: pass a fan; festival companion portrait; retie a wind chime; unfold a fresh fan. The existing reply/manage/create/bots mappings, tint behavior, directions and declared sizes are preserved. Empty state reuses the companion illustration. All metadata and visible artwork are free of Chinese lettering; artwork has no fabricated UI or text.
+
+## Validation
+
+Validated with CLI 2.5.0: `validate`, `contrast`, `pack`, and repository `check --sources --require-preview`. The packed theme round-trips. All five rewritten themes have 28 assets and their source image longest edges are at most 1024 px.
+
+Current muqun.dev browser preview coverage: Classic and Editorial, phone and tablet, light and dark; first screen, middle/end scroll, long English/Chinese title DOM fixtures and a tablet multiline draft DOM fixture. Phone Conversation and Terminal were also captured. The tablet web mock shares much of its composition between layouts. The website does not render `home.bots.artwork`; its non-empty mapping and resource are verified separately.
+
+No native Muqun App session was available. Native import/apply, desktop, real keyboard/voice/attachment/send, parameters, long draft, empty-state interaction, reduced motion, low opacity, missing-resource fallback and older-App compatibility remain unverified. Browser fixtures are not native evidence. Existing minimum-version metadata was not broadened.

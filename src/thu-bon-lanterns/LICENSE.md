@@ -1,3 +1,3 @@
-# Lanterns on the Thu Bon — License
+# License
 
-All rights reserved. AI-generated artwork; see CREDITS.md for attribution and PROMPTS.md for provenance. No affiliation with depicted places or cultural institutions is implied.
+All artwork declared here is original work for Muqun Theme Collection and is distributed under the theme's existing license (All rights reserved). See CREDITS.md and DESIGN.md.

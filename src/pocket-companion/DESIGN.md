@@ -1,16 +1,21 @@
-# Pocket Companion
+# Composition and adaptation
 
-An original cocoa-furred otter with a cream muzzle and apricot neckerchief rests among smooth river pebbles. Soft pencil detail and tactile paper create a warm, quiet companion. Oat surfaces and cocoa text define the light variant; cocoa surfaces and apricot controls define the dark variant.
+Misty river and layered sage hills in light mode; a warm chocolate/plum river at night. A tiny lantern-and-rock shore fragment preserves the riverbank story at the extreme lower-right edge.
 
-The template glyphs interpret a tail as a back arrow, a folded cloth pocket as a paper-plane send action, and a rounded clip as the attachment control. The cover is 1024 x 640 with light on the left and dark on the right. Version 1.0.4 adds the responsive Home hero mapping; it introduces no new artwork.
+## Compact phone
 
-## Checks
+The phone uses an original environmental illustration at full authored opacity. The earlier character-in-wallpaper draft was rejected after every recent-session row was replaced with long text: the fixed wallpaper put text across faces, hands and props during scrolling. Final compact art therefore keeps each theme’s environment and edge materials while the complete characters remain in the four independent Home action illustrations, empty state, tablet art and gallery cover. No uniform tiny header character, duplicate cutout or global opacity wash is introduced. `home.artwork.compact` remains null.
 
-CLI 1.8.1 validation, contrast, package round trip, and full source checks pass. This theme has no validation warnings. The shared interface opacity floor is 94%; terminal is 91%, below the authored 96% values. Transparent illustrations and glyphs were inspected, including template tints at 17px and 34px in both modes.
+Both 768×1536 static WebP wallpapers were made with the built-in OpenAI image generation tool using this theme’s own source artwork. Post-processing only resized and converted the generated files; there is no procedural repaint or private external reference. English display identity is preserved and no words or interface controls are baked into artwork. Existing unshipped versions are retained.
 
-The official browser preview was visually reviewed in both light and dark modes: Phone Home, Conversation and Terminal, plus Tablet Home and Terminal. The contained pocket banner stays separate from navigation and composer controls. This verifies the gallery-rendered layouts, not a native-device import.
+## Regular tablet
 
+Original regular image pixels are preserved. The shared Classic/Editorial composition frame is changed from width/height 0.36/0.46, offsetY 0.16 to 0.34/0.42, offsetY 0.10. This shows the lower silhouette above the Create card in the current website preview. The older byte-hash change in all ten regular hero files was encoding-only: decoded pixel signatures match the prior round. This does not establish compatibility with releases that ignore the composition field.
 
-## Unified Home artwork
+## Functional resources
 
-Classic and Editorial resolve one `home.artwork` foreground, using the manifest’s light/dark and compact/regular overrides. `home.wallpaper` remains the independent wallpaper. The layout positions the foreground; it never stacks a second Home illustration. `homeIdentity.artwork` controls default visibility. Startup reuses the same foreground unless an explicit `launch.artwork` preserves a distinct launch composition. Existing artwork filenames are retained; they do not identify rendering slots.
+All 19 distinct template glyphs and four independent Home action illustrations remain present, with actual assets and declared directions. All 32 declared resources remain within the package contract. Composer background and decoration are unset, and no extra chrome/field artwork or ambient effect is added. The 1024×640 left-light/right-dark preview continues to show the unchanged regular artwork.
+
+## Verification boundaries
+
+CLI 2.5.0 validate, contrast, pack and repository check are run. Current website preview covers Classic/Editorial, phone/tablet and light/dark, plus browser-only long English/Chinese titles and all-row long-text scrolling. Website tablet Classic/Editorial uses the same mock and is not evidence of native layout equivalence. Native import/apply, desktop, keyboard, multiline Home draft, parameters, dictation, attachment/send interaction and old-release compatibility remain unverified because no usable native Muqun session is available.

@@ -1,13 +1,9 @@
 # Tetromino Atelier
 
-Unofficial Tetris-inspired fan art. New artwork was generated with OpenAI image generation; no existing game artwork was copied. Tetris rights belong to Tetris Holding, LLC; The Tetris Company, Inc. is its exclusive licensee. This theme is not affiliated with or endorsed by either company and grants no rights to the underlying franchise.
+Original artwork created for Muqun Theme Collection. All rights reserved.
 
-Rights-holder reference: https://tetris.com/news/the-tetris-company-celebrates-a-landmark-year-of-global-growth-in-2025
-
-See PROMPTS.md for generated artwork briefs.
-
-`assets/home-hero.png`: newly generated with OpenAI image generation for this theme; an architectural tetromino arch and stair pavilion. Existing franchise notices remain applicable.
-
-## Native control glyphs
-
-`assets/native-create.png`, `assets/native-scan.png`, `assets/native-settings.png`, `assets/native-arrow.png` are original geometric drawings by osuki-dev, created for this theme refresh. Source: this theme directory. License: Unofficial fan art; underlying rights reserved. Transparent template marks preserve native light/dark tinting.
+- `scene-light.png` and `scene-dark.png`: original illustrations edited/generated for this revision with OpenAI's built-in image generation tool through Codex, using only the theme's own artwork as inputs. Mechanical downscaling preserves the generated composition; no procedural repaint or external stock/reference art was used.
+- `env-light.png` and `env-dark.png`: retained original generated environment illustrations from the preceding authoring pass.
+- Gallery cover, empty-state artwork and four independent Home action scenes: retained original OpenAI-generated illustrations from the preceding Codex CLI authoring pass. The action scenes were generated separately, not cropped from the main character.
+- Nineteen distinct template glyphs: original code-authored vector-derived transparent PNG shapes, tinted by the theme. Source: this theme directory.
+- No third-party characters, brands, stock images, private reference image or user conversations are included.

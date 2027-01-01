@@ -1,19 +1,17 @@
-# Image prompts
+# Original illustration brief
 
-All raster artwork was generated with OpenAI image generation and finished for Muqun.
+Tool: OpenAI built-in image generation. Date: 2027-01-01. No private reference uploaded.
 
-## Background — Light
+## Printed summer festival
 
-Create a two-ink summer matsuri print in a refined editorial illustration style. Use vermilion, ultramarine, uncoated paper. Wide 2:1 composition, complete scene, no text, no logos, no cropped focal objects.
+Two adult yukata companions pass a folding fan in a restrained Japanese summer scene. Vermilion and ultramarine print layers become night blue and gold with visible paper texture.
 
-## Background — Dark
+Regular canvas: complete faces, hands and principal props in the left upper region visible above the actual Muqun Create card; quiet upper/right regions; connected environment and convincing material depth. Protect the app's title/brand and real controls. Day and night retain the same narrative with different light, not a global color filter.
 
-Reimagine the same visual world at night with independently painted lighting, deeper values, preserved detail, and restrained luminous accents. Wide 2:1 composition, no text or logos.
+Compact canvas: Small flag and wind-chime details sit at the edges; stepped paper ripples and fan details finish the bottom corners without a lantern cluster. Keep the whole scrolling text field readable, with a calm center and restrained corners. Preserve material detail rather than fading the whole image. No printed words, logos, fake controls, watermarks or decorative arrows.
 
-## Hero — Light
+Four separate transparent action requests: pass a fan; festival companion portrait; retie a wind chime; unfold a fresh fan. Each is an independently generated pose or interaction, not a crop of the wallpaper. Maintain recognizable action objects at the actual declared UI sizes.
 
-Create a transparent festival emblem as a complete centered object, transparent background, no cast-off cropping, no words, generous padding, app-icon clarity.
+Gallery: a coherent 1024 × 640 promotional painting from the same characters and materials, light look on the left and dark look on the right, no text or UI.
 
-## Hero — Dark
-
-Create a separately lit night variant of a transparent festival emblem, transparent background, complete silhouette, no words, generous padding.
+All subsequent image edits used the image-generation tool; only resizing and format conversion were performed locally.

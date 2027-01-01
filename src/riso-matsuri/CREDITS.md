@@ -1,22 +1,11 @@
-# Credits
+# Artwork credits
 
-- Art direction, palette, manifest, icons, and compositing: Muqun
-- Background and hero artwork: generated with OpenAI image generation
-- Preview: composed from the included light and dark artwork
+The four wallpapers, four action illustrations and gallery preview for Riso Matsuri 1.1.0 are original artwork generated with OpenAI's built-in image generation tool on 2027-01-01 at the user's direction. The artwork was iteratively composed and reviewed for Muqun by Codex. No external artwork or private reference image was uploaded, traced or included. Source: original generation, with no third-party source URL.
 
-No third-party images, trademarks, or fonts are included.
+Files: `assets/wallpaper-phone-light.webp`, `assets/wallpaper-phone-dark.webp`, `assets/wallpaper-tablet-light.webp`, `assets/wallpaper-tablet-dark.webp`, `assets/action-reply.png`, `assets/action-bots.png`, `assets/action-bot-manage.png`, `assets/action-session-create.png`, and `assets/preview.png`. ImageMagick was used only for final size and format conversion.
 
-## Native control additions (2026-10-10)
+The 19 original functional glyphs in `assets/icon-*.png` were retained from this theme's preceding repository-authored upgrade. They are locally authored template glyphs, not generated character art. Their source is this theme directory's Git history.
 
-`assets/icon-create.png`, `assets/icon-scan.png`, `assets/icon-settings.png`, and `assets/icon-arrow.png` are original geometric glyph drawings by Muqun Theme Collection, created for this theme, under the theme license. They use transparent alpha for native tinting. The arrow source points up-right. `assets/preview.png` is a source UI composition using this theme's preserved artwork and palette, not a device screenshot.
+`empty.artwork` reuses the companion action illustration; it is not claimed as a separate original.
 
-## Parameter control update
-
-`assets/icon-parameters.png`: Adapted from Pine and Parchment’s original three-slider glyph by Muqun theme author, under CC-BY-4.0. Transparent raster resize matches this theme’s line weight; source: the collection’s `pine-and-parchment/assets/icon-parameters.png`. The alpha shape supplies the glyph; native template tint supports both light and dark modes. Settings and parameters remain independent controls.
-
-## Continuity update
-
-- `assets/gallery-continuity.png`: original OpenAI built-in image generation for Muqun Theme Collection, 2026-10-13, under this theme's declared license.
-- `assets/composer-continuity.png`: original OpenAI built-in image generation for Muqun Theme Collection, 2026-10-13, under this theme's declared license.
-
-No third-party reference images or marks were used. See CONTINUITY-PROMPTS.md for constraints and source-review limits.
+License: All rights reserved, matching the manifest.
