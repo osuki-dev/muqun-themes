@@ -6,7 +6,7 @@
   "version": "1.2.1",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
-  "description": "A side-profile anime traveler walks a wooden boardwalk across a mint geothermal valley of steaming springs, with separate phone and wide cloud-shadowed day and blue-hour night compositions.",
+  "description": "A geothermal valley in chalk daylight and blue-hour night. Phone layouts open onto steam and mineral pools; the traveler and boardwalk remain in the wide scene.",
   "tags": [
     "iceland",
     "geothermal",
@@ -135,11 +135,11 @@
     },
     "scene-light-compact": {
       "path": "assets/home-scene-light-compact.jpg",
-      "sha256": "1703c150a1cfe162893655926a8815e3c89a388eaf38baa175c27f0cceebbe8e"
+      "sha256": "5fbe9b7e95f2ed40e2d1f5d6a29a5ba0511d7de839b771f7fa9f99db63994ad9"
     },
     "scene-dark-compact": {
       "path": "assets/home-scene-dark-compact.jpg",
-      "sha256": "704b6e8671123819c725dae18dd4257cb44f9144ec2c096add38ddd585f99205"
+      "sha256": "cc259d786897b71bacee185394115500bae43d86aa83f324ef28e90bafe25a18"
     },
     "icon-back": {
       "path": "assets/icon-back.png",
