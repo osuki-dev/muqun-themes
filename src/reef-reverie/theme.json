@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "reef-reverie",
   "name": "Reef Reverie",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "Independent Artists",
   "license": "CC0-1.0",
   "description": "A translucent soft-vinyl coral octopus offers a pearly scallop shell to a turquoise glass-finned fish that looks back, among sculpted coral shelves, caustic light and local bioluminescence, with separate phone and wide day/night compositions.",
@@ -140,11 +140,11 @@
     },
     "scene-light-compact": {
       "path": "assets/scene-light-compact.webp",
-      "sha256": "78eb02f6765977a2c219db8636ad733a462e7e27e850551a8ff5cceeee5d7ba3"
+      "sha256": "c2123d9c69e19367f4ea413296674a85b75540f59066d4e260708f0f20c02ac7"
     },
     "scene-dark-compact": {
       "path": "assets/scene-dark-compact.webp",
-      "sha256": "c954eb1bd82d6f22926e467c3be5a762728fb3ca5010d8c6cc7d846ef8aff657"
+      "sha256": "2898a8fa9c1a81b860817d5a9d8ccce93e5488a07269f71ee0e7a2e026626696"
     },
     "icon-back": {
       "path": "assets/icon-back.png",
@@ -240,7 +240,7 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "b30cfd548f6136da98148fb5a28d7d30dd76f217cf85382aff9b55bd84154f69"
+      "sha256": "5431746b65357ed91bc1e4a5ceeb490259ee336e22733a8e1c1fbdc061d8180a"
     }
   },
   "decoration": {
@@ -372,7 +372,7 @@
         "compact": {
           "asset": "scene-light-compact",
           "fit": "cover",
-          "opacity": 0.94,
+          "opacity": 1,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5
@@ -429,7 +429,7 @@
         "compact": {
           "asset": "scene-dark-compact",
           "fit": "cover",
-          "opacity": 0.96,
+          "opacity": 1,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5

@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "brasswing-skies",
   "name": "Brasswing Skies",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "Muqun",
   "license": "CC0-1.0",
   "description": "A collectible brushed-brass, stitched-leather and enamel miniature airfield: a raccoon aviator and a small maintenance drone look at each other on a riveted brass ledge, with glowing runway edge lights, layered cirrus clouds and separate phone and wide day/night compositions.",
@@ -138,11 +138,11 @@
     },
     "scene-light-compact": {
       "path": "assets/scene-light-compact.webp",
-      "sha256": "5bd264c085876f20f7f14959b18e61050a970e2b2e261e088c975c62fd145924"
+      "sha256": "4819fcf2abd825128a2419f434715d403ea5e56fe93ae58b5590982013b10216"
     },
     "scene-dark-compact": {
       "path": "assets/scene-dark-compact.webp",
-      "sha256": "c75e0146f71922f6948ab4525107784c1fceecdbabdc9193b006ab4c49d23e0d"
+      "sha256": "e86b05dfd91983bcfd775ea6899ea7f5614a5041aca60fb71f2a07b32bef9c8b"
     },
     "icon-back": {
       "path": "assets/icon-back.png",
@@ -238,7 +238,7 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "95c56d865d4e382de7b7a0fb93efdb4e1329d5df0a83d478653160e3fb8d4e6f"
+      "sha256": "0e91cfed24aec3fa07487dc96a42a79543470c8c03e99ebb61552969a13074c4"
     }
   },
   "decoration": {
@@ -370,7 +370,7 @@
         "compact": {
           "asset": "scene-light-compact",
           "fit": "cover",
-          "opacity": 0.94,
+          "opacity": 1,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5
@@ -427,7 +427,7 @@
         "compact": {
           "asset": "scene-dark-compact",
           "fit": "cover",
-          "opacity": 0.96,
+          "opacity": 1,
           "focalPoint": {
             "x": 0.5,
             "y": 0.5
