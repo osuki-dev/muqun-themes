@@ -1,16 +1,60 @@
-# Artwork and asset credits
+# Maple Kite — artwork credits
 
-The four scene images and gallery preview are original commissioned artwork for this theme. No external stock art, copied character, font, or brand mark is bundled.
+All artwork currently declared in this theme is original work made for Muqun Theme
+Collection. No third-party marks, stock images, fonts or character assets are bundled.
 
-The following original collection assets are retained from the preceding theme revision (Git revision 6308985), by Muqun theme authors, under CC0-1.0. Their original bytes are preserved. Source: https://github.com/osuki-dev/muqun-themes/tree/6308985/src/maple-kite/assets . Attribution applies to source assets and does not add a logo or text to the interface.
+## 1.1.0 illustration set
 
-- `assets/icon-back.png`
-- `assets/icon-send.png`
-- `assets/icon-attach.png`
-- `assets/icon-create.png`
-- `assets/icon-scan.png`
-- `assets/icon-arrow.png`
-- `assets/icon-parameters.png`
-- `assets/composer-corner-continuity.png`
+Original illustrations generated with AI image generation (Gemini Nano Banana 3 through
+the OpenCode image tool), then trimmed, cut out with local background removal (rembg,
+ISNet general-use) and resized for this theme:
 
-Prompts and internal validation records are not user-facing theme content.
+- `assets/scene-light-phone.webp`, `assets/scene-dark-phone.webp` — calm environment
+  backdrops for phones, recomposed from the theme's own scenes: pale hazy morning sky above soft autumn hills, a faint path and a calm stream / deep indigo dusk above soft dark hills with faint warm lamp glows
+  as soft, low-contrast landscape with the landmark small and distant near the horizon,
+  so no character, hand or key prop sits behind the phone's list text.
+- `assets/scene-light-pad.webp`, `assets/scene-dark-pad.webp` — the wider tablet scene
+  behind the left foreground column and the cards.
+- `assets/hero.webp` — a red diamond kite on a taut string and a cream puppy leaping after a maple leaf, transparent cutout.
+- `assets/hero-dark.webp` — night relight of the same foreground with the same
+  silhouette, graded darker so light text stays readable over it.
+- `assets/action-bots.webp` — a fluffy cream puppy sitting with a red maple leaf on its head.
+- `assets/action-manage.webp` — two hands tying red string on a bamboo kite spool.
+- `assets/action-create.webp` — a hand launching a small red kite with a maple leaf caught in the string.
+- `assets/preview.png` — gallery cover composed from the light and dark scene with the
+  foreground above; light on the left, dark on the right, no interface or text baked in.
+
+## Template glyphs
+
+`assets/icon-*.png` are nineteen original geometric glyphs drawn for this theme from
+vector sources and rasterized to 96×96 transparent PNG (soft rounded strokes; the bot glyph carries a maple-leaf antenna). Every role has its own
+drawing: `home.bot-manage` is an open-jaw wrench, `home.sessions` is a pair of stacked
+bubbles and `home.disclosure` is a down chevron, all distinct from the bot head, the
+conversation bubble and the diagonal `home.arrow`. They render with `render: "template"`,
+so the app tints one drawing with the theme colour in both modes. Directions as drawn:
+`chrome.back` left, `chrome.send` up-right, `home.arrow` up-right, `home.disclosure`
+down (the app rotates it to the requested up/down direction).
+
+## Older app versions
+
+The palette, surfaces, materials and identity choices are unchanged from the previous
+release. Fields added for this revision are ignored by older apps without failing the
+pack: unknown icon names keep the built-in glyphs, `iconDirections` is ignored,
+`homeActionSizes` and `homeComposition` fall back to the app's own bounds and layout,
+and the four `home.*.artwork` slots simply draw nothing. No minimum app version is
+claimed here; no released-version compatibility beyond the repository schema and CLI
+checks was tested.
+
+## License
+
+All artwork declared here is original work for Muqun Theme Collection and is released under CC0-1.0, matching the theme license.
+
+## Codex illustration revision
+
+`assets/action-reply.webp` is a new original illustration created with the built-in
+OpenAI image generation tool under Codex direction, replacing the former reply
+asset. An adult in cream knitwear receives the red kite string returned by a cream dog; the whole kite lies beside them. It is not a crop of the foreground or another action.
+Only proportional downsampling and WebP encoding followed generation; transparency
+was supplied by the image tool. No third-party reference or private reference was
+uploaded. The existing theme hero was used solely as character reference for Atlas
+and Thu Bon. License remains CC BY-SA 4.0.
