@@ -1,0 +1,25 @@
+{
+  "id": "tetromino-atelier",
+  "name": "Tetromino Atelier",
+  "version": "1.2.1",
+  "author": "Muqun Theme Collection",
+  "license": "Unofficial fan art; underlying rights reserved",
+  "description": "An unofficial Tetris-inspired geometric study in cobalt, tangerine and lemon. Translucent acrylic tetromino blocks assemble mid-air above an anime workshop, with landing light, shadows and a complete themed kit.",
+  "tags": [
+    "tetris-inspired",
+    "unofficial-fan-art",
+    "geometry",
+    "blocks",
+    "cobalt",
+    "anime",
+    "light-cyberpunk"
+  ],
+  "package": "dist/versions/tetromino-atelier/1.2.1/theme.muqun-theme",
+  "bytes": 940674,
+  "sha256": "026033eae7aab5f3b0761f0519e8bcd38d725a9309babd656a3910eaf5dfe02e",
+  "assets": 30,
+  "preview": "dist/versions/tetromino-atelier/1.2.1/preview.webp",
+  "sourceDigest": "eb9e2884763205a7fefa37262465cbef84f21064d494f3c78a574af28364f966",
+  "publishedAt": "2026-09-14T10:47:39+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

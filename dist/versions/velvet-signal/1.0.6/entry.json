@@ -1,0 +1,25 @@
+{
+  "id": "velvet-signal",
+  "name": "Velvet Signal",
+  "version": "1.0.6",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "An adult radio host in wine velvet and copper jewelry meets the viewer with a relaxed gaze. Her complete seated silhouette creates a broad low composition, paired with warm paper and midnight plum.",
+  "tags": [
+    "anime",
+    "velvet",
+    "radio",
+    "art-deco",
+    "plum",
+    "borderless"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/velvet-signal/1.0.6/theme.muqun-theme",
+  "bytes": 444440,
+  "sha256": "5a954cd29730cc5cbfe5659d349c8bcb173c6462ae5eb6a93f66d1de99669c0d",
+  "assets": 22,
+  "preview": "dist/versions/velvet-signal/1.0.6/preview.webp",
+  "sourceDigest": "470da3b85b7c2e48540e9c210444393af9d4f116d36968687e364e6a61394bc7",
+  "publishedAt": "2026-09-26T17:46:01+08:00",
+  "updatedAt": "2026-12-29T18:01:21+08:00"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ocarina-of-dawn",
+  "name": "Ocarina of Dawn",
+  "version": "1.1.8",
+  "author": "Muqun Theme Collection",
+  "license": "Unofficial fan art; underlying IP belongs to Nintendo",
+  "description": "Original anime fantasy traveler playing an ocarina in a pale-gold dawn meadow, forest green and sky-blue story art on quiet native surfaces.",
+  "tags": [
+    "anime",
+    "editorial",
+    "slice-of-life",
+    "illustrated",
+    "light",
+    "dark"
+  ],
+  "package": "dist/versions/ocarina-of-dawn/1.1.8/theme.muqun-theme",
+  "bytes": 4032671,
+  "sha256": "75cc0dbef283b5ddae5be808b43e1c5bff7f17363fff8d2dc6fa7d056b834e59",
+  "assets": 17,
+  "preview": "dist/versions/ocarina-of-dawn/1.1.8/preview.webp",
+  "sourceDigest": "327d69cba84b39a80a2d9da3bc2c0a1e24993caf5ee8801738bb02229132d998",
+  "publishedAt": "2026-09-14T10:48:02+08:00"
+}

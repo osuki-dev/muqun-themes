@@ -1,0 +1,23 @@
+{
+  "id": "sulfur-and-silence",
+  "name": "Sulfur and Silence",
+  "version": "1.1.7",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "A youthful hiker explores a turquoise geothermal valley in contemporary drawn anime scenery. Slate rock planes, aqua steam and ivory surfaces replace the old crater miniature; startup is an independent hiker silhouette.",
+  "tags": [
+    "iceland",
+    "geothermal",
+    "basalt",
+    "mineral",
+    "monotype",
+    "sulfur"
+  ],
+  "package": "dist/versions/sulfur-and-silence/1.1.7/theme.muqun-theme",
+  "bytes": 1731504,
+  "sha256": "26614d1f9f683c106c20e978435cfad68ad91bd775f8d30c965860da06fe0dd4",
+  "assets": 16,
+  "preview": "dist/versions/sulfur-and-silence/1.1.7/preview.webp",
+  "sourceDigest": "7b484bb2a88fb97e8d8fe0973056f27fe8d13289837ac1dbc083fa4c3fc82cff",
+  "publishedAt": "2026-09-14T01:10:48+08:00"
+}

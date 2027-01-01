@@ -1,0 +1,23 @@
+{
+  "id": "amber-relay",
+  "name": "Amber Relay",
+  "version": "1.2.0",
+  "author": "Theme Collection",
+  "license": "All rights reserved",
+  "description": "Two original musicians exchange a vinyl record across a listening counter, amber lamps against cool teal shelves. Warm afternoon and night record-shop scenes, custom glyphs and four story Home actions.",
+  "tags": [
+    "anime",
+    "music",
+    "record-shop",
+    "amber",
+    "cyberpunk"
+  ],
+  "package": "dist/versions/amber-relay/1.2.0/theme.muqun-theme",
+  "bytes": 1160064,
+  "sha256": "a554de14a174d605128a7dc7451a634f3641684b5a92c83622fbb9c4431636c3",
+  "assets": 32,
+  "preview": "dist/versions/amber-relay/1.2.0/preview.webp",
+  "sourceDigest": "5b0b386cfe420ef0aaf3c430bb350b8d1f4b1a4c5a13629dcd75fe20dedc9cf2",
+  "publishedAt": "2026-09-14T08:56:38+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "moon-jar-courtyard",
+  "name": "Moon Jar Courtyard",
+  "version": "1.1.13",
+  "author": "Theme Collection",
+  "license": "All rights reserved",
+  "description": "Sweet-cool Korean fashion artwork pairs an ice-blue racing jacket and playful pink bag charm with a pastel storefront, in daylight and warm evening scenes.",
+  "tags": [
+    "webtoon",
+    "fashion",
+    "ice-blue",
+    "pink",
+    "streetwear"
+  ],
+  "package": "dist/versions/moon-jar-courtyard/1.1.13/theme.muqun-theme",
+  "bytes": 3889144,
+  "sha256": "4d09597ca00916e73ba5c5f990f7d0af27c00527bae38a92990b0505111fb819",
+  "assets": 17,
+  "preview": "dist/versions/moon-jar-courtyard/1.1.13/preview.webp",
+  "sourceDigest": "6d66f4d3620c5508a5945a9c1c7882aeedc925a5f215ba1e164727b264c0283a",
+  "publishedAt": "2026-09-14T00:10:11+08:00"
+}

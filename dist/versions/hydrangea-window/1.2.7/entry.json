@@ -1,0 +1,21 @@
+{
+  "id": "hydrangea-window",
+  "name": "紫陽花の窓辺",
+  "version": "1.2.7",
+  "author": "Theme Collection",
+  "license": "CC-BY-4.0",
+  "description": "A braided adult woman waters periwinkle hydrangeas while an orange cat peers through the leaves in a luminous romantic webtoon.",
+  "tags": [
+    "webtoon",
+    "flowers",
+    "cat",
+    "periwinkle"
+  ],
+  "package": "dist/versions/hydrangea-window/1.2.7/theme.muqun-theme",
+  "bytes": 10127009,
+  "sha256": "1f40ff8d796783ae9b5aa06fdbc1b39b1adca30eb53716deaeba6531882a178a",
+  "assets": 24,
+  "preview": "dist/versions/hydrangea-window/1.2.7/preview.webp",
+  "sourceDigest": "53cf2940601282a8080af9505e7a0d8d3133bf8a8a8de676b7480282ab6551e7",
+  "publishedAt": "2026-09-21T02:27:21+08:00"
+}

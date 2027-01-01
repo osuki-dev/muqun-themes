@@ -1,0 +1,22 @@
+{
+  "id": "ink-over-jiangnan",
+  "name": "Ink over Jiangnan",
+  "version": "1.1.10",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "A modern canal walk follows an adult traveler beneath a poppy-red umbrella. Ink-gray and jade planes, confident cel linework, and independent traveler startup art.",
+  "tags": [
+    "china",
+    "jiangnan",
+    "ink-wash",
+    "cinnabar",
+    "illustrated"
+  ],
+  "package": "dist/versions/ink-over-jiangnan/1.1.10/theme.muqun-theme",
+  "bytes": 1484443,
+  "sha256": "2bacf094f3be17ca2a446f2326cfed00df31d2b8e95f68b866e4a5a2d99fb00b",
+  "assets": 13,
+  "preview": "dist/versions/ink-over-jiangnan/1.1.10/preview.webp",
+  "sourceDigest": "946c3613a12f5046008e8febe6a9b345a83cfe1966239feae23302e50e573699",
+  "publishedAt": "2026-09-13T23:50:47+08:00"
+}

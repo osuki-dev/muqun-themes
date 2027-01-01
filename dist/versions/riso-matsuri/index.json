@@ -1,0 +1,74 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "riso-matsuri",
+      "name": "Riso Matsuri",
+      "version": "1.1.1",
+      "author": "Muqun",
+      "license": "CC-BY-4.0",
+      "description": "A risograph summer festival in vermilion and ultramarine or night blue and lantern gold: two yukata companions pass a paper fan under a pennant cord and a small wind chime, with misregistered print edges and paper grain.",
+      "tags": [
+        "risograph",
+        "festival",
+        "yukata",
+        "summer",
+        "print",
+        "night"
+      ],
+      "package": "dist/versions/riso-matsuri/1.1.1/theme.muqun-theme",
+      "bytes": 1530129,
+      "sha256": "5b882e67bbc21b07ad439a72d3ae88357ddf7c22d5d94c0b8aa70fd3fba127b0",
+      "assets": 28,
+      "preview": "dist/versions/riso-matsuri/1.1.1/preview.webp",
+      "sourceDigest": "cc7da3e75646b2f3ca185192f6e65a5a0923aefa7e163ab2be6602c5c968c3bc",
+      "publishedAt": "2026-09-21T02:27:21+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "riso-matsuri",
+      "name": "Riso Matsuri",
+      "version": "1.1.0",
+      "author": "Muqun",
+      "license": "CC-BY-4.0",
+      "description": "A risograph summer festival in vermilion and ultramarine or night blue and lantern gold: two yukata companions pass a paper fan under a pennant cord and a small wind chime, with misregistered print edges and paper grain.",
+      "tags": [
+        "risograph",
+        "festival",
+        "yukata",
+        "summer",
+        "print",
+        "night"
+      ],
+      "package": "dist/versions/riso-matsuri/1.1.0/theme.muqun-theme",
+      "bytes": 1204389,
+      "sha256": "eeca1c10f0a102900d29ac1e3ef6321ff18e88a8964d3519c187d20d8945f512",
+      "assets": 28,
+      "preview": "dist/versions/riso-matsuri/1.1.0/preview.webp",
+      "sourceDigest": "e39c1727eda8e0b1b6145f643d0e893ebcf2b683ca59f655a0031e9270f71e9d",
+      "publishedAt": "2026-09-21T02:27:21+08:00",
+      "updatedAt": "2027-01-01T19:28:37+08:00"
+    },
+    {
+      "id": "riso-matsuri",
+      "name": "リソグラフの夏祭り",
+      "version": "1.0.8",
+      "author": "Muqun",
+      "license": "CC-BY-4.0",
+      "description": "朱、群青、生成りの版ずれで夏祭りの熱気を描くリソグラフテーマ。",
+      "tags": [
+        "japan",
+        "youth",
+        "illustration",
+        "riso-matsuri"
+      ],
+      "package": "dist/versions/riso-matsuri/1.0.8/theme.muqun-theme",
+      "bytes": 3485314,
+      "sha256": "3ce25044ccbfff638dc49336f933731ea215bd44b8df3d850c41695e90a66694",
+      "assets": 14,
+      "preview": "dist/versions/riso-matsuri/1.0.8/preview.webp",
+      "sourceDigest": "ed1ff6f29b57ece0ae7a31e18ca1c40f6b93b2ceecad8f0f9d180f48529c51dd",
+      "publishedAt": "2026-09-21T02:27:21+08:00"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "pine-and-parchment",
+      "name": "Pine & Parchment",
+      "version": "1.0.9",
+      "author": "Theme contributors",
+      "license": "CC-BY-4.0",
+      "description": "A red panda and tiny squirrel share a leaf-filled notebook beneath a pine branch. Rounded cartoon shapes, rust fur and forest greens create a cozy daytime and moonlit woodland retreat.",
+      "tags": [
+        "illustration",
+        "mascots",
+        "cute",
+        "forest",
+        "friends"
+      ],
+      "package": "dist/versions/pine-and-parchment/1.0.9/theme.muqun-theme",
+      "bytes": 3152590,
+      "sha256": "1f2047f58e9366ae2ed01d54a21cd073aa32e3d1655f00be61fb997cc372f661",
+      "assets": 24,
+      "preview": "dist/versions/pine-and-parchment/1.0.9/preview.webp",
+      "sourceDigest": "d560428fda3081bfc5493cebab97748a91279406e50dd7f52bc9deccef826c1d",
+      "publishedAt": "2026-10-10T21:32:00+08:00"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "echoes-of-hallownest",
+      "name": "Echoes of Hallownest",
+      "version": "1.1.8",
+      "author": "Muqun Theme Collection",
+      "license": "Unofficial fan art; underlying game rights reserved",
+      "description": "Unofficial Hollow Knight fan art. A tiny Knight crosses silver mist and ink-dark caverns, with a transparent character scene composed for Classic and Editorial Home.",
+      "tags": [
+        "hollow-knight",
+        "fan-art",
+        "gothic",
+        "ink",
+        "cavern",
+        "silver",
+        "editorial"
+      ],
+      "package": "dist/versions/echoes-of-hallownest/1.1.8/theme.muqun-theme",
+      "bytes": 1501914,
+      "sha256": "6a4c4a857e2ecf866541a4ae24a595962355c789fec534f3279a9e7968701403",
+      "assets": 16,
+      "preview": "dist/versions/echoes-of-hallownest/1.1.8/preview.webp",
+      "sourceDigest": "f0397feca2c8df1012092d33b4a2bf2b561e757ef15910ad204c65ab694bf26e",
+      "publishedAt": "2026-09-14T10:48:07+08:00"
+    }
+  ]
+}

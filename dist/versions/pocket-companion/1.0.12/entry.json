@@ -1,0 +1,23 @@
+{
+  "id": "pocket-companion",
+  "name": "Pocket Companion",
+  "version": "1.0.12",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "An original little otter companion in oat, cocoa and apricot. Responsive Home artwork, tactile paper illustrations and soft rounded glyphs make a quiet place for everyday conversations.",
+  "tags": [
+    "otter",
+    "cozy",
+    "oat",
+    "apricot",
+    "illustrated",
+    "companion"
+  ],
+  "package": "dist/versions/pocket-companion/1.0.12/theme.muqun-theme",
+  "bytes": 2217476,
+  "sha256": "ad8adad65a02e3b440571cd3f6ebddf7a29500c0e59fd39dfd65cacab7f19140",
+  "assets": 20,
+  "preview": "dist/versions/pocket-companion/1.0.12/preview.webp",
+  "sourceDigest": "d036d22d2ed7bb4852ab3aa5f8f5881bd7989e6e59300909a557fe035f0a96e6",
+  "publishedAt": "2026-09-14T08:07:14+08:00"
+}

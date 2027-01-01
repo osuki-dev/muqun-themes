@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "last-inning",
+      "name": "Last Inning",
+      "version": "1.0.3",
+      "author": "Muqun",
+      "license": "CC0-1.0",
+      "description": "An original anime pitcher under immense stadium skies. Emerald, terracotta and ivory daylight becomes charcoal green beneath warm floodlights. Independent transparent portrait and full-length launch art, with diamond-inspired icons.",
+      "tags": [
+        "anime",
+        "baseball",
+        "sports",
+        "stadium",
+        "cinematic"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/last-inning/1.0.3/theme.muqun-theme",
+      "bytes": 1191209,
+      "sha256": "7f65a5c0fbedd9fbe62c3360d5f0daef64f919ff6e7ec8f64d2c5345fafd61d2",
+      "assets": 16,
+      "preview": "dist/versions/last-inning/1.0.3/preview.webp",
+      "sourceDigest": "1b85269c6e51840413ddc1c71da0758bab29633079f257240ec53e0727b8c5b4",
+      "publishedAt": "2026-09-26T16:18:57+08:00"
+    }
+  ]
+}

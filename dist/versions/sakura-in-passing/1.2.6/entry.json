@@ -1,0 +1,23 @@
+{
+  "id": "sakura-in-passing",
+  "name": "Sakura, in Passing",
+  "version": "1.2.6",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "Spring ink: preserve the cycling character, blush paper and falling petals; separate the figure from the riverside scenery. Borderless Home composition shared by phone and desktop.",
+  "tags": [
+    "anime",
+    "editorial",
+    "travel",
+    "light",
+    "dark",
+    "borderless"
+  ],
+  "package": "dist/versions/sakura-in-passing/1.2.6/theme.muqun-theme",
+  "bytes": 3905224,
+  "sha256": "0dde4f38430ea82fc180e66e3ba6480591ed9957f344b4424a6aa6561a4c2989",
+  "assets": 25,
+  "preview": "dist/versions/sakura-in-passing/1.2.6/preview.webp",
+  "sourceDigest": "8e5670fb88946c9ce8ccd5b79797e5f459598631e10697ce03afc72fe1a78a44",
+  "publishedAt": "2026-09-14T00:10:17+08:00"
+}

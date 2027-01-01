@@ -1,0 +1,74 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "pocket-companion",
+      "name": "Pocket Companion",
+      "version": "1.1.1",
+      "author": "Muqun Theme Collection",
+      "license": "All rights reserved",
+      "description": "An original little river otter sorts a tiny travel pouch on a quiet riverbank, warm morning light and lantern-lit evening water behind it. Custom rounded glyphs, four story Home actions and complete light/dark art.",
+      "tags": [
+        "anime",
+        "otter",
+        "cozy",
+        "river",
+        "illustrated"
+      ],
+      "package": "dist/versions/pocket-companion/1.1.1/theme.muqun-theme",
+      "bytes": 1623425,
+      "sha256": "f894a18c58c4bfa22ea09496052c2f916e8dfd3c6f714747a418d766ec61898c",
+      "assets": 32,
+      "preview": "dist/versions/pocket-companion/1.1.1/preview.webp",
+      "sourceDigest": "f4c55423df712a8569b159d2394b0c8e8e920756efe6d9c711dc7286999829a7",
+      "publishedAt": "2026-09-14T08:07:14+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "pocket-companion",
+      "name": "Pocket Companion",
+      "version": "1.1.0",
+      "author": "Muqun Theme Collection",
+      "license": "All rights reserved",
+      "description": "An original little river otter sorts a tiny travel pouch on a quiet riverbank, warm morning light and lantern-lit evening water behind it. Custom rounded glyphs, four story Home actions and complete light/dark art.",
+      "tags": [
+        "anime",
+        "otter",
+        "cozy",
+        "river",
+        "illustrated"
+      ],
+      "package": "dist/versions/pocket-companion/1.1.0/theme.muqun-theme",
+      "bytes": 1131899,
+      "sha256": "b51ae540edd763bd37432efe9caab264c1046fc037a460e1ec5348034ec1d5b5",
+      "assets": 32,
+      "preview": "dist/versions/pocket-companion/1.1.0/preview.webp",
+      "sourceDigest": "597211faeecac857736bf72694829de9262167282e9672062ec66eea339faf6b",
+      "publishedAt": "2026-09-14T08:07:14+08:00",
+      "updatedAt": "2027-01-01T19:28:37+08:00"
+    },
+    {
+      "id": "pocket-companion",
+      "name": "Pocket Companion",
+      "version": "1.0.12",
+      "author": "Muqun Theme Collection",
+      "license": "All rights reserved",
+      "description": "An original little otter companion in oat, cocoa and apricot. Responsive Home artwork, tactile paper illustrations and soft rounded glyphs make a quiet place for everyday conversations.",
+      "tags": [
+        "otter",
+        "cozy",
+        "oat",
+        "apricot",
+        "illustrated",
+        "companion"
+      ],
+      "package": "dist/versions/pocket-companion/1.0.12/theme.muqun-theme",
+      "bytes": 2217476,
+      "sha256": "ad8adad65a02e3b440571cd3f6ebddf7a29500c0e59fd39dfd65cacab7f19140",
+      "assets": 20,
+      "preview": "dist/versions/pocket-companion/1.0.12/preview.webp",
+      "sourceDigest": "d036d22d2ed7bb4852ab3aa5f8f5881bd7989e6e59300909a557fe035f0a96e6",
+      "publishedAt": "2026-09-14T08:07:14+08:00"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "harbor-nocturne",
+      "name": "Harbor Nocturne",
+      "version": "1.0.9",
+      "author": "Theme Collection",
+      "license": "CC0-1.0",
+      "description": "An elegant adult woman in a burgundy evening dress and navy blazer enjoys a quiet harbor cafe in warm editorial illustration.",
+      "tags": [
+        "fashion",
+        "harbor",
+        "burgundy",
+        "illustration"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/harbor-nocturne/1.0.9/theme.muqun-theme",
+      "bytes": 10292945,
+      "sha256": "ac9c19aa0308328e969fdb9dfa1b22a5d5feb84cf47b5cac7c637e4c05f1e5c6",
+      "assets": 15,
+      "preview": "dist/versions/harbor-nocturne/1.0.9/preview.webp",
+      "sourceDigest": "619a6c03c3da34edbda48583537e1fa07973cefdbcf975582cc72cb93aabea46",
+      "publishedAt": "2026-09-26T12:23:00+08:00"
+    }
+  ]
+}

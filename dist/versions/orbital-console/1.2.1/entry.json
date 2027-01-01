@@ -1,0 +1,24 @@
+{
+  "id": "orbital-console",
+  "name": "Orbital Console",
+  "version": "1.2.1",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "An orbital maintenance bay in ceramic white, midnight blue and safety orange: a near-large curved docking ring and a small distant ring frame an EVA repair mech and floating assistant working at one glowing orange interface, with guide lights on the hull corners.",
+  "tags": [
+    "space",
+    "orbital",
+    "mechanical",
+    "ceramic",
+    "navy",
+    "orange"
+  ],
+  "package": "dist/versions/orbital-console/1.2.1/theme.muqun-theme",
+  "bytes": 1026185,
+  "sha256": "687d1f68b7e04d1800042f959ab3a97ee9fdee265881d3c2a6f1df6a4afc78f1",
+  "assets": 28,
+  "preview": "dist/versions/orbital-console/1.2.1/preview.webp",
+  "sourceDigest": "0344f8d94e5f191e3dfc17c588eb73286e733065c89cb7deeda59c67e01905a4",
+  "publishedAt": "2026-09-14T08:07:07+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

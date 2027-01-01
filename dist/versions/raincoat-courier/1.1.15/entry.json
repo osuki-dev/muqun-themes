@@ -1,0 +1,23 @@
+{
+  "id": "raincoat-courier",
+  "name": "レインコート・クーリエ",
+  "version": "1.1.15",
+  "author": "Theme contributors",
+  "license": "CC-BY-4.0",
+  "description": "Rain delivery: yellow shell and silver hair stay dominant, with rain-blue negative space instead of a competing full scene. Borderless Home composition shared by phone and desktop.",
+  "tags": [
+    "anime",
+    "fashion",
+    "rain",
+    "yellow",
+    "courier",
+    "borderless"
+  ],
+  "package": "dist/versions/raincoat-courier/1.1.15/theme.muqun-theme",
+  "bytes": 3330875,
+  "sha256": "979c3b58b1ec3ff7cf3f2cdc83e6912f4ca6004df9f353caa6fb8199e3378f83",
+  "assets": 18,
+  "preview": "dist/versions/raincoat-courier/1.1.15/preview.webp",
+  "sourceDigest": "d7c7c70cc6109d4e3e3980769ce22fb7ce16ffc507a6fd538c83c1084e3e2ce7",
+  "publishedAt": "2026-09-21T02:27:21+08:00"
+}

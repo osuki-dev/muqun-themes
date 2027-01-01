@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "tidal-observatory",
+      "name": "Tidal Observatory",
+      "version": "1.0.5",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "description": "Two researchers share a telescope above the ocean. Western adventure illustration in evergreen, midnight and peach, shifting from coastal daylight to moonlight.",
+      "tags": [
+        "illustration",
+        "science",
+        "friends",
+        "ocean"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/tidal-observatory/1.0.5/theme.muqun-theme",
+      "bytes": 1996272,
+      "sha256": "beb1cdaf303c8e0de81bc59a34c012dd5dae3146131dd19ffb34a45925f610cd",
+      "assets": 16,
+      "preview": "dist/versions/tidal-observatory/1.0.5/preview.webp",
+      "sourceDigest": "a2f9577dbef79d20232188c1cc7bc60b55a10377bc5e3be7c5c93b46d78b1ed3",
+      "publishedAt": "2026-09-26T12:23:00+08:00"
+    }
+  ]
+}

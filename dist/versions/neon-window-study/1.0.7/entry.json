@@ -1,0 +1,21 @@
+{
+  "id": "neon-window-study",
+  "name": "Neon Window Study",
+  "version": "1.0.7",
+  "author": "Theme Collection",
+  "license": "All rights reserved",
+  "description": "Two adult roommates listen to records on floor cushions with a sleepy dog in a dreamy blue and lilac lifestyle webtoon.",
+  "tags": [
+    "webtoon",
+    "friends",
+    "dog",
+    "music"
+  ],
+  "package": "dist/versions/neon-window-study/1.0.7/theme.muqun-theme",
+  "bytes": 9888178,
+  "sha256": "876601ff53d5b39fe81bae63e4e71f081c2f3b150781380accf6eb2500aa697b",
+  "assets": 16,
+  "preview": "dist/versions/neon-window-study/1.0.7/preview.webp",
+  "sourceDigest": "ba50e5e9972ca3f6f45d191e3d799d9675e29f9bc6450cedad952902b2fda191",
+  "publishedAt": "2026-10-12T00:45:48+08:00"
+}

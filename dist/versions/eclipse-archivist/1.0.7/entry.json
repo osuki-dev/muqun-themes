@@ -1,0 +1,22 @@
+{
+  "id": "eclipse-archivist",
+  "name": "Eclipse Archivist",
+  "version": "1.0.7",
+  "author": "Independent Artists",
+  "license": "CC0-1.0",
+  "description": "A long-braided archivist studies a star chart in a rose-framed observatory. Silver morning light and midnight lamps illuminate burgundy romantic fantasy.",
+  "tags": [
+    "anime",
+    "fantasy",
+    "romantic",
+    "burgundy",
+    "astronomy"
+  ],
+  "package": "dist/versions/eclipse-archivist/1.0.7/theme.muqun-theme",
+  "bytes": 2556215,
+  "sha256": "4eb935b77648903470209063375d8079ab699e5e18ade4311384bf6663dabf72",
+  "assets": 16,
+  "preview": "dist/versions/eclipse-archivist/1.0.7/preview.webp",
+  "sourceDigest": "4a447c931b29d358e54cd1bd92bee7fe9d90f224fe4d6951e59a621d01b6e4ba",
+  "publishedAt": "2026-09-26T11:18:27+08:00"
+}

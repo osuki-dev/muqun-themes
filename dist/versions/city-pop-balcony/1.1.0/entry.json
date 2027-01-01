@@ -1,0 +1,24 @@
+{
+  "id": "city-pop-balcony",
+  "name": "City Pop Balcony",
+  "version": "1.1.0",
+  "author": "Theme Collection",
+  "license": "CC-BY-4.0",
+  "description": "A harbor duet in apricot daylight and indigo night: an adult keyboardist and bassist trade glances and rhythm on a balcony above sea-green water, with a striped awning, distant harbor lights and restrained retro-cyber cable details.",
+  "tags": [
+    "city-pop",
+    "harbor",
+    "music",
+    "retro",
+    "apricot",
+    "indigo"
+  ],
+  "package": "dist/versions/city-pop-balcony/1.1.0/theme.muqun-theme",
+  "bytes": 938604,
+  "sha256": "3e911524c3777eb71c3fef54ff7d640aee39bcd59556333f7231ac3e50ba092e",
+  "assets": 28,
+  "preview": "dist/versions/city-pop-balcony/1.1.0/preview.webp",
+  "sourceDigest": "49e379b13d0c4fbcf7cd58a3c7116154a721746e4882c7469247c91ad2344146",
+  "publishedAt": "2026-09-21T02:27:21+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

@@ -1,0 +1,74 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "amber-relay",
+      "name": "Amber Relay",
+      "version": "1.2.1",
+      "author": "Theme Collection",
+      "license": "All rights reserved",
+      "description": "Two original musicians exchange a vinyl record across a listening counter, amber lamps against cool teal shelves. Warm afternoon and night record-shop scenes, custom glyphs and four story Home actions.",
+      "tags": [
+        "anime",
+        "music",
+        "record-shop",
+        "amber",
+        "cyberpunk"
+      ],
+      "package": "dist/versions/amber-relay/1.2.1/theme.muqun-theme",
+      "bytes": 1380562,
+      "sha256": "346d85bae84a98446eb44bbe862ab0076424891ad19ca901eda73dc7f0f3aa60",
+      "assets": 32,
+      "preview": "dist/versions/amber-relay/1.2.1/preview.webp",
+      "sourceDigest": "ee04591a9346966c42004da255e37f63613cc5d747cc5477691d6498b201218f",
+      "publishedAt": "2026-09-14T08:56:38+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "amber-relay",
+      "name": "Amber Relay",
+      "version": "1.2.0",
+      "author": "Theme Collection",
+      "license": "All rights reserved",
+      "description": "Two original musicians exchange a vinyl record across a listening counter, amber lamps against cool teal shelves. Warm afternoon and night record-shop scenes, custom glyphs and four story Home actions.",
+      "tags": [
+        "anime",
+        "music",
+        "record-shop",
+        "amber",
+        "cyberpunk"
+      ],
+      "package": "dist/versions/amber-relay/1.2.0/theme.muqun-theme",
+      "bytes": 1160064,
+      "sha256": "a554de14a174d605128a7dc7451a634f3641684b5a92c83622fbb9c4431636c3",
+      "assets": 32,
+      "preview": "dist/versions/amber-relay/1.2.0/preview.webp",
+      "sourceDigest": "5b0b386cfe420ef0aaf3c430bb350b8d1f4b1a4c5a13629dcd75fe20dedc9cf2",
+      "publishedAt": "2026-09-14T08:56:38+08:00",
+      "updatedAt": "2027-01-01T19:28:37+08:00"
+    },
+    {
+      "id": "amber-relay",
+      "name": "Amber Relay",
+      "version": "1.1.12",
+      "author": "Theme Collection",
+      "license": "All rights reserved",
+      "description": "Two musicians compare records in a warm listening booth, captured in natural retro photography with amber lamps, burgundy upholstery and denim.",
+      "tags": [
+        "photography",
+        "music",
+        "friends",
+        "amber",
+        "burgundy",
+        "denim"
+      ],
+      "package": "dist/versions/amber-relay/1.1.12/theme.muqun-theme",
+      "bytes": 3683924,
+      "sha256": "fe28bd6ce040274ed4ca5c86db62750f7036245aed9611ee19340cf55734e8d2",
+      "assets": 22,
+      "preview": "dist/versions/amber-relay/1.1.12/preview.webp",
+      "sourceDigest": "7d30f2373b6afc6e9b4d08fda92a214378d59ee13a9039ada61be5160d2cb22d",
+      "publishedAt": "2026-09-14T08:56:38+08:00"
+    }
+  ]
+}

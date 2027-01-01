@@ -1,0 +1,78 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "soft-machines",
+      "name": "Soft Machines",
+      "version": "1.2.1",
+      "author": "Muqun Theme Collection",
+      "license": "All rights reserved",
+      "description": "Pearl-white translucent resin and smoky violet. An original anime assembly mecha with floating shell plates, glowing core and champagne-gold latches, with light and dark studio backgrounds and a complete theme kit.",
+      "tags": [
+        "soft",
+        "pastel",
+        "mint",
+        "lilac",
+        "mecha",
+        "anime",
+        "sculpture"
+      ],
+      "package": "dist/versions/soft-machines/1.2.1/theme.muqun-theme",
+      "bytes": 976044,
+      "sha256": "aef13ceaa3ca1f362968d5e3d3de1914d3390fbc3d1d43877c9de4430258cece",
+      "assets": 29,
+      "preview": "dist/versions/soft-machines/1.2.1/preview.webp",
+      "sourceDigest": "63b3166c502f8372b12b747ad5f34e68318caafff926825051e49f583a31a8a2",
+      "publishedAt": "2026-09-14T08:07:10+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "soft-machines",
+      "name": "Soft Machines",
+      "version": "1.2.0",
+      "author": "Muqun Theme Collection",
+      "license": "All rights reserved",
+      "description": "Pearl-white translucent resin and smoky violet. An original anime assembly mecha with floating shell plates, glowing core and champagne-gold latches, with light and dark studio backgrounds and a complete theme kit.",
+      "tags": [
+        "soft",
+        "pastel",
+        "mint",
+        "lilac",
+        "mecha",
+        "anime",
+        "sculpture"
+      ],
+      "package": "dist/versions/soft-machines/1.2.0/theme.muqun-theme",
+      "bytes": 574548,
+      "sha256": "1f75e68afe72521106535e054add17870d8c6632bb0bd4b803c64aa5bb02a81c",
+      "assets": 29,
+      "preview": "dist/versions/soft-machines/1.2.0/preview.webp",
+      "sourceDigest": "0dae12df4ca2fa2e8891aba2d57e43c89a40db0087e9a6625d01ebff66545f9d",
+      "publishedAt": "2026-09-14T08:07:10+08:00",
+      "updatedAt": "2027-01-01T19:28:37+08:00"
+    },
+    {
+      "id": "soft-machines",
+      "name": "Soft Machines",
+      "version": "1.1.7",
+      "author": "Muqun Theme Collection",
+      "license": "All rights reserved",
+      "description": "Pearl resin, mint silicone and smoky lilac glass form a quiet world of rounded frosted mechanisms. Original soft 2.5D sculptures, pearl light and violet dusk palettes, and smooth capsule-shaped control glyphs.",
+      "tags": [
+        "soft",
+        "pastel",
+        "mint",
+        "lilac",
+        "sculpture",
+        "frosted"
+      ],
+      "package": "dist/versions/soft-machines/1.1.7/theme.muqun-theme",
+      "bytes": 637146,
+      "sha256": "9a9a4cdb2e54dcc28840d3b932d2e4dc23532353df3f8a9419379e785bf16dda",
+      "assets": 14,
+      "preview": "dist/versions/soft-machines/1.1.7/preview.webp",
+      "sourceDigest": "3d3fd86a89ae51b03101397ea97c165adf135b972bccffd9df0f0b9ca241560e",
+      "publishedAt": "2026-09-14T08:07:10+08:00"
+    }
+  ]
+}

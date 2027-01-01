@@ -1,0 +1,26 @@
+{
+  "id": "reef-reverie",
+  "name": "Reef Reverie",
+  "version": "1.1.0",
+  "author": "Independent Artists",
+  "license": "CC0-1.0",
+  "description": "A translucent soft-vinyl coral octopus offers a pearly scallop shell to a turquoise glass-finned fish that looks back, among sculpted coral shelves, caustic light and local bioluminescence, with separate phone and wide day/night compositions.",
+  "tags": [
+    "reef",
+    "coral",
+    "octopus",
+    "soft-vinyl",
+    "water-glass",
+    "aqua",
+    "collectible"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/reef-reverie/1.1.0/theme.muqun-theme",
+  "bytes": 717461,
+  "sha256": "770c86bedb783602226ef3879eb1d388202769ccae0d6e9858029a8ee1e2d5d3",
+  "assets": 28,
+  "preview": "dist/versions/reef-reverie/1.1.0/preview.webp",
+  "sourceDigest": "7fba7f4dfd7fda1406522b7fcc9a2af425d029a4e1a9aba255d6f4c7c14f406a",
+  "publishedAt": "2026-09-26T16:18:57+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

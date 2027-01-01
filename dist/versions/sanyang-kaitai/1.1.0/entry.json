@@ -1,0 +1,26 @@
+{
+  "id": "sanyang-kaitai",
+  "name": "Lucky Little Lamb",
+  "version": "1.1.0",
+  "author": "Muqun Theme Collection",
+  "license": "CC0-1.0",
+  "description": "A little cloud of wool, a lucky red envelope and a golden bell. Celebrate the Year of the Sheep with scarlet lanterns, milk-white mornings and rich crimson nights.",
+  "tags": [
+    "lunar-new-year",
+    "spring-festival",
+    "lamb",
+    "cute",
+    "red",
+    "gold",
+    "festive",
+    "cozy"
+  ],
+  "package": "dist/versions/sanyang-kaitai/1.1.0/theme.muqun-theme",
+  "bytes": 429942,
+  "sha256": "050c71d56e676c457a305ef8f5b28b8bfc402e4014b8b37e56606d122708b4fd",
+  "assets": 28,
+  "preview": "dist/versions/sanyang-kaitai/1.1.0/preview.webp",
+  "sourceDigest": "189acc52f67a332c54a7770b9e0cf6ae3e2cfa95d10c0e7191a205e6d0e1bdec",
+  "publishedAt": "2027-01-01T14:52:39+08:00",
+  "updatedAt": "2027-01-01T16:10:36+08:00"
+}

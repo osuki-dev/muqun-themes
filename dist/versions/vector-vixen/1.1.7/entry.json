@@ -1,0 +1,24 @@
+{
+  "id": "vector-vixen",
+  "name": "Vector Vixen",
+  "version": "1.1.7",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "Vector dispatch: acid-lime racing accents, titanium courier and companion; keep crisp silhouettes without panel decorations. Borderless Home composition shared by phone and desktop.",
+  "tags": [
+    "anime",
+    "cyber-kawaii",
+    "mecha",
+    "racing",
+    "lime",
+    "courier",
+    "borderless"
+  ],
+  "package": "dist/versions/vector-vixen/1.1.7/theme.muqun-theme",
+  "bytes": 845651,
+  "sha256": "98c10eed4b1ec365a0bec80cc3cab0f0b2d1e9e212c1298c13c85466e93647a5",
+  "assets": 13,
+  "preview": "dist/versions/vector-vixen/1.1.7/preview.webp",
+  "sourceDigest": "f9bd19bb084503d1a4f5c0b36f7049c7be3e6d096de2512d7645bcaf70e9fefe",
+  "publishedAt": "2026-09-14T08:56:31+08:00"
+}

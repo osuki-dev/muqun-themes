@@ -1,0 +1,24 @@
+{
+  "id": "ink-over-jiangnan",
+  "name": "Ink over Jiangnan",
+  "version": "1.2.2",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "Quiet Jiangnan canal water, pale village walls and willow in morning and ink-green night. Phone layouts leave open reading space; the vermilion-umbrella traveler remains in the wide scene.",
+  "tags": [
+    "china",
+    "jiangnan",
+    "anime",
+    "ink-wash",
+    "cinnabar",
+    "illustrated"
+  ],
+  "package": "dist/versions/ink-over-jiangnan/1.2.2/theme.muqun-theme",
+  "bytes": 1167524,
+  "sha256": "f4877be737fc898ec61722d5ebccf4e1eb05db2cf22883042bf1c991b5c689aa",
+  "assets": 28,
+  "preview": "dist/versions/ink-over-jiangnan/1.2.2/preview.webp",
+  "sourceDigest": "9d0569348a8780f8b8320dda65f509f9352e482112842171a316e49974059e06",
+  "publishedAt": "2026-09-13T23:50:47+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

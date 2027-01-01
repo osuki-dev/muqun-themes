@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "one-piece-grand-voyage",
+      "name": "One Piece — Grand Voyage",
+      "version": "1.2.5",
+      "author": "Muqun custom theme · fan art",
+      "license": "Unofficial fan art, no rights granted -- see CREDITS.md",
+      "description": "Unofficial One Piece ocean-adventure fan art: turquoise seas, moonlit navy and straw-hat gold, with a contained Luffy Home illustration and nautical rope-and-sail glyphs.",
+      "tags": [
+        "one-piece",
+        "anime",
+        "fan-art",
+        "ocean",
+        "illustrated",
+        "translucent"
+      ],
+      "package": "dist/versions/one-piece-grand-voyage/1.2.5/theme.muqun-theme",
+      "bytes": 1734699,
+      "sha256": "ec81cd1ec37b9830504dd397eed5f5a815386ddc7e5d8a308e91e4b79be13ef8",
+      "assets": 18,
+      "preview": "dist/versions/one-piece-grand-voyage/1.2.5/preview.webp",
+      "sourceDigest": "2c998cc77c16cb69a8964f067d24251368dc108d931c57955788e5bcbf98a5ad",
+      "publishedAt": "2026-09-13T16:02:38+08:00"
+    }
+  ]
+}

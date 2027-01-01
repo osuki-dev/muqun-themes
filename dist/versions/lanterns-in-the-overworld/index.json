@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "lanterns-in-the-overworld",
+      "name": "Lanterns in the Overworld",
+      "version": "1.0.8",
+      "author": "Muqun Theme Collection",
+      "license": "Unofficial fan art; underlying Minecraft rights reserved",
+      "description": "Unofficial Minecraft fan art. A mossy voxel forest and lantern-lit timber shelter, with warm clay, amber and smoky woodland palettes. Steve and a friendly wolf welcome you home.",
+      "tags": [
+        "minecraft",
+        "fan-art",
+        "voxel",
+        "forest",
+        "lantern"
+      ],
+      "package": "dist/versions/lanterns-in-the-overworld/1.0.8/theme.muqun-theme",
+      "bytes": 1297076,
+      "sha256": "cb7f543e5ad12af11efd0bda1266d56865c4f76420f798c00bd8310d127f254e",
+      "assets": 16,
+      "preview": "dist/versions/lanterns-in-the-overworld/1.0.8/preview.webp",
+      "sourceDigest": "8a4e47194c18516ce68cf31548f4f65f79bd479abd5c76052a474cc201b3b667",
+      "publishedAt": "2026-09-14T10:48:04+08:00"
+    }
+  ]
+}

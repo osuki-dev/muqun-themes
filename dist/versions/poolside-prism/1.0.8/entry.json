@@ -1,0 +1,21 @@
+{
+  "id": "poolside-prism",
+  "name": "Poolside Prism",
+  "version": "1.0.8",
+  "author": "Community",
+  "license": "CC0-1.0",
+  "description": "Two tennis friends share a poolside laugh after a match. Fresh summer photography in cyan, lime and navy, with a warm evening counterpart.",
+  "tags": [
+    "photography",
+    "sport",
+    "friends",
+    "summer"
+  ],
+  "package": "dist/versions/poolside-prism/1.0.8/theme.muqun-theme",
+  "bytes": 2094845,
+  "sha256": "e043546e2b0deb0732b5cdc1ab4adcc20845d6c8a148c95b227acfb57b4e5789",
+  "assets": 22,
+  "preview": "dist/versions/poolside-prism/1.0.8/preview.webp",
+  "sourceDigest": "b3326674c5ba3c923c5982f48fe6d8da2a29e6c2674c279a555fbdae2c3c7316",
+  "publishedAt": "2026-10-10T21:32:00+08:00"
+}

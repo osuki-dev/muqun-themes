@@ -1,0 +1,25 @@
+{
+  "id": "quiet-terminal",
+  "name": "Quiet Terminal",
+  "version": "1.2.0",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "Low-saturation fog blue, graphite and soft white. A quiet light corridor with an ivory portal, a pale stone sphere and one thin cyan seam, with anime backgrounds, complete theme glyphs and Home action illustrations.",
+  "tags": [
+    "minimal",
+    "terminal",
+    "graphite",
+    "fog-blue",
+    "quiet",
+    "anime",
+    "light-cyberpunk"
+  ],
+  "package": "dist/versions/quiet-terminal/1.2.0/theme.muqun-theme",
+  "bytes": 338724,
+  "sha256": "4b9a0801b64f83342bbab4587639e914f4175a391aa53cb1f01fccdefd10b142",
+  "assets": 30,
+  "preview": "dist/versions/quiet-terminal/1.2.0/preview.webp",
+  "sourceDigest": "d554b88bd88e01cd812a259a755e9b68491725d49b88a08641dd1c23966d820b",
+  "publishedAt": "2026-09-14T08:07:04+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

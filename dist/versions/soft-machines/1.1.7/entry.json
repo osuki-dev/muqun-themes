@@ -1,0 +1,23 @@
+{
+  "id": "soft-machines",
+  "name": "Soft Machines",
+  "version": "1.1.7",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "Pearl resin, mint silicone and smoky lilac glass form a quiet world of rounded frosted mechanisms. Original soft 2.5D sculptures, pearl light and violet dusk palettes, and smooth capsule-shaped control glyphs.",
+  "tags": [
+    "soft",
+    "pastel",
+    "mint",
+    "lilac",
+    "sculpture",
+    "frosted"
+  ],
+  "package": "dist/versions/soft-machines/1.1.7/theme.muqun-theme",
+  "bytes": 637146,
+  "sha256": "9a9a4cdb2e54dcc28840d3b932d2e4dc23532353df3f8a9419379e785bf16dda",
+  "assets": 14,
+  "preview": "dist/versions/soft-machines/1.1.7/preview.webp",
+  "sourceDigest": "3d3fd86a89ae51b03101397ea97c165adf135b972bccffd9df0f0b9ca241560e",
+  "publishedAt": "2026-09-14T08:07:10+08:00"
+}

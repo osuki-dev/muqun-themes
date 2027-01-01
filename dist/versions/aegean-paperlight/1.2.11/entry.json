@@ -1,0 +1,25 @@
+{
+  "id": "aegean-paperlight",
+  "name": "Aegean Paperlight",
+  "version": "1.2.11",
+  "author": "Theme Collection",
+  "license": "All rights reserved",
+  "description": "Two friends share headphones above a coastal city in crisp Japanese editorial anime, with mint rails, vermilion outerwear and paired daylight and twilight scenes.",
+  "tags": [
+    "anime",
+    "friends",
+    "sweet-cool",
+    "coastal",
+    "mint",
+    "vermilion",
+    "daylight",
+    "twilight"
+  ],
+  "package": "dist/versions/aegean-paperlight/1.2.11/theme.muqun-theme",
+  "bytes": 5968463,
+  "sha256": "25d7c2b578465530011306a0918fcc769ea55d2aca3e15d0459b3d91ce802f72",
+  "assets": 23,
+  "preview": "dist/versions/aegean-paperlight/1.2.11/preview.webp",
+  "sourceDigest": "43416087ad9c146e0c45d4a0eae4885162bdccac9f1d8935c8098796f7c8ce12",
+  "publishedAt": "2026-09-14T01:10:57+08:00"
+}

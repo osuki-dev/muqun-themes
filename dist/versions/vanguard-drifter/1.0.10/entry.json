@@ -1,0 +1,21 @@
+{
+  "id": "vanguard-drifter",
+  "name": "Vanguard Drifter",
+  "version": "1.0.10",
+  "author": "Community",
+  "license": "CC0-1.0",
+  "description": "A copper-curled skater adjusts a board beside a violet concrete ledge. Angular Western streetwear comic art in violet, slate and orange.",
+  "tags": [
+    "comic",
+    "skate",
+    "streetwear",
+    "violet"
+  ],
+  "package": "dist/versions/vanguard-drifter/1.0.10/theme.muqun-theme",
+  "bytes": 2049469,
+  "sha256": "03c222a4210afa06928aac86455720c86d9637724082f11f8617105a58e70676",
+  "assets": 17,
+  "preview": "dist/versions/vanguard-drifter/1.0.10/preview.webp",
+  "sourceDigest": "16bfca8125e1c05418189a79531f23f2bc3d2b8d50f33dff14e1322e6e28895f",
+  "publishedAt": "2026-09-22T19:19:05+08:00"
+}

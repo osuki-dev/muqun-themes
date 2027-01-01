@@ -1,0 +1,21 @@
+{
+  "id": "paris-after-rain",
+  "name": "Paris, After the Rain",
+  "version": "1.2.12",
+  "author": "Theme Collection",
+  "license": "All rights reserved",
+  "description": "Two adult friends in camel and navy coats share a cherry umbrella on a wet Paris street in candid fashion photography.",
+  "tags": [
+    "photography",
+    "friends",
+    "paris",
+    "rain"
+  ],
+  "package": "dist/versions/paris-after-rain/1.2.12/theme.muqun-theme",
+  "bytes": 11404587,
+  "sha256": "8884f13bac85cec8d2351523b273156b9d33d491aea06a6f959e2a8af49a03a3",
+  "assets": 16,
+  "preview": "dist/versions/paris-after-rain/1.2.12/preview.webp",
+  "sourceDigest": "f636113fe8906912f0e05d2670ef8c28dba0c2fa380ad26626694c2a7dc7e55b",
+  "publishedAt": "2026-09-13T23:50:41+08:00"
+}

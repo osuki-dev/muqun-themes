@@ -1,0 +1,23 @@
+{
+  "id": "christmas-snow-post",
+  "name": "Christmas Snow Post",
+  "version": "1.0.2",
+  "author": "Muqun Theme Collection",
+  "license": "CC-BY-4.0",
+  "description": "A grand anime Christmas snow village with illuminated firs, alpine mountains and gentle native snowfall, plus an independent tree-and-chalet launch vignette.",
+  "tags": [
+    "christmas",
+    "anime",
+    "holiday",
+    "light",
+    "dark"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/christmas-snow-post/1.0.2/theme.muqun-theme",
+  "bytes": 3998064,
+  "sha256": "6ca476fe7b2586292e92d3d9d3ebe1482c499e985eae37fee7a09f625589fd34",
+  "assets": 16,
+  "preview": "dist/versions/christmas-snow-post/1.0.2/preview.webp",
+  "sourceDigest": "c7ac0628024ef05ad01ed2b052900bfd96df8c59dc57297c9baf5f6d167246db",
+  "publishedAt": "2026-10-17T11:56:10+08:00"
+}

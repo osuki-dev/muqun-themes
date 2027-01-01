@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "saffron-under-the-atlas",
+      "name": "Saffron under the Atlas",
+      "version": "1.1.11",
+      "author": "Independent Artists",
+      "license": "All rights reserved",
+      "description": "Two friends in saffron and cobalt linen talk over mint tea in a clay courtyard. Candid fashion photography pairs dappled sun with intimate lantern light.",
+      "tags": [
+        "photography",
+        "fashion",
+        "saffron",
+        "courtyard",
+        "friends"
+      ],
+      "package": "dist/versions/saffron-under-the-atlas/1.1.11/theme.muqun-theme",
+      "bytes": 3671002,
+      "sha256": "29771758054dc37e2f191050174a06f82a55c2132a85a291469cbf630c87cbb9",
+      "assets": 17,
+      "preview": "dist/versions/saffron-under-the-atlas/1.1.11/preview.webp",
+      "sourceDigest": "4f6be99c4630c7a466c60026241578c979207391606392ace7ecd66880913edc",
+      "publishedAt": "2026-09-14T01:11:00+08:00"
+    }
+  ]
+}

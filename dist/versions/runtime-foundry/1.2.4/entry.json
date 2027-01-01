@@ -1,0 +1,22 @@
+{
+  "id": "runtime-foundry",
+  "name": "Night Drive",
+  "version": "1.2.4",
+  "author": "Muqun Community",
+  "license": "CC-BY-4.0",
+  "description": "A coastal night run with an original anime driver and copper-orange performance coupe, layered cyan road light and quiet ink-blue skies.",
+  "tags": [
+    "anime",
+    "coastal",
+    "night-drive",
+    "orange",
+    "cyan"
+  ],
+  "package": "dist/versions/runtime-foundry/1.2.4/theme.muqun-theme",
+  "bytes": 1677058,
+  "sha256": "51c6a5459f52d1e2d968aa974ab720f4a971962b888025c3005e0b4fd126b02a",
+  "assets": 20,
+  "preview": "dist/versions/runtime-foundry/1.2.4/preview.webp",
+  "sourceDigest": "b3905a411ea5a92401cd0ef1bb628805db6ec20c2634b6cc45a38b19b4ef8cf2",
+  "publishedAt": "2026-09-14T10:48:36+08:00"
+}

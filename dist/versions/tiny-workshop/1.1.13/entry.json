@@ -1,0 +1,22 @@
+{
+  "id": "tiny-workshop",
+  "name": "Tiny Workshop",
+  "version": "1.1.13",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "A confident cycle-studio creator customizing a coral commuter bicycle in a clean contemporary space, with ivory and slate-blue surfaces.",
+  "tags": [
+    "anime",
+    "editorial",
+    "youthful",
+    "light",
+    "dark"
+  ],
+  "package": "dist/versions/tiny-workshop/1.1.13/theme.muqun-theme",
+  "bytes": 1723070,
+  "sha256": "00d6dacff3743071b86d101c29dfaa557c0af22d37a91ab301834b1a99b11b72",
+  "assets": 20,
+  "preview": "dist/versions/tiny-workshop/1.1.13/preview.webp",
+  "sourceDigest": "7cdfb329065c881d411441acfa815a9917a247cba1aba7cb6dab90cb08de4ee9",
+  "publishedAt": "2026-09-14T08:07:17+08:00"
+}

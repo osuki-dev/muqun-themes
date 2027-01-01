@@ -1,0 +1,24 @@
+{
+  "id": "thu-bon-lanterns",
+  "name": "Lanterns on the Thu Bon",
+  "version": "1.4.0",
+  "author": "Theme contributors",
+  "license": "All rights reserved",
+  "description": "A woman in a conical hat arranges a fresh bouquet beside her flower-basket bicycle on a lantern-lit riverside quay. Peach and indigo carry daylight into golden lantern reflections on the water.",
+  "tags": [
+    "anime",
+    "lantern",
+    "river",
+    "flowers",
+    "bicycle",
+    "evening"
+  ],
+  "package": "dist/versions/thu-bon-lanterns/1.4.0/theme.muqun-theme",
+  "bytes": 2339634,
+  "sha256": "e1fef80b34ce30ac840121a2104cfb20dcf6a3222cf2c6c593907099d5770557",
+  "assets": 30,
+  "preview": "dist/versions/thu-bon-lanterns/1.4.0/preview.webp",
+  "sourceDigest": "f6580ea8b7a192629f441c0496b97abd68f599cfcd737a1bedfe806270f4c8c9",
+  "publishedAt": "2026-09-13T23:50:44+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

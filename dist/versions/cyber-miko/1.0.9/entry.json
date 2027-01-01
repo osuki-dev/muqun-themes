@@ -1,0 +1,24 @@
+{
+  "id": "cyber-miko",
+  "name": "Cyber Miko",
+  "version": "1.0.9",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "Shrine signal: ivory and vermilion with subtle midnight architecture; the attendant is the only foreground subject. Borderless Home composition shared by phone and desktop.",
+  "tags": [
+    "anime",
+    "cyberpunk",
+    "miko",
+    "torii",
+    "shrine",
+    "neo-tokyo",
+    "borderless"
+  ],
+  "package": "dist/versions/cyber-miko/1.0.9/theme.muqun-theme",
+  "bytes": 1867577,
+  "sha256": "180904e41527060d5a71b321fd2ad51e50747d57f0c5d4f10f45658bee4edd04",
+  "assets": 15,
+  "preview": "dist/versions/cyber-miko/1.0.9/preview.webp",
+  "sourceDigest": "9f21e046832c3fbc5a97a394a45834eee946065952333bb8c1f1c0a1d90de59e",
+  "publishedAt": "2026-09-22T19:19:05+08:00"
+}

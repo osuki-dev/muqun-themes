@@ -1,0 +1,22 @@
+{
+  "id": "urban-sentinel",
+  "name": "Urban Sentinel",
+  "version": "1.0.12",
+  "author": "Community",
+  "license": "CC0-1.0",
+  "description": "Rooftop studio: retain the sage and citron technical-fashion silhouette on a quiet studio canvas, including wide screens. Borderless Home composition shared by phone and desktop.",
+  "tags": [
+    "photography",
+    "fashion",
+    "urban",
+    "sage",
+    "borderless"
+  ],
+  "package": "dist/versions/urban-sentinel/1.0.12/theme.muqun-theme",
+  "bytes": 1241282,
+  "sha256": "24ae5e8a8f76e41eee019aedf7b671c3804dd1aa2963a79dee3ee81f5563c75a",
+  "assets": 17,
+  "preview": "dist/versions/urban-sentinel/1.0.12/preview.webp",
+  "sourceDigest": "bce81516c8bbd3aeead401d4f682573fc43fffe2ed66a650472ea4d262d07513",
+  "publishedAt": "2026-09-22T19:19:05+08:00"
+}

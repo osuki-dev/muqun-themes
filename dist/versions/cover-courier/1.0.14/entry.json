@@ -1,0 +1,23 @@
+{
+  "id": "cover-courier",
+  "name": "Cover Courier",
+  "version": "1.0.14",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "An orange-jacketed courier with a copper undercut, bold messenger bag and a lively backward glance. A diagonal full-body silhouette brings motion to open editorial surfaces.",
+  "tags": [
+    "anime",
+    "courier",
+    "orange",
+    "editorial",
+    "borderless"
+  ],
+  "package": "dist/versions/cover-courier/1.0.14/theme.muqun-theme",
+  "bytes": 580100,
+  "sha256": "353c19efb86b2f8ece5465c92d67f0a883ff97f41811226131d88a374ef6d2ee",
+  "assets": 22,
+  "preview": "dist/versions/cover-courier/1.0.14/preview.webp",
+  "sourceDigest": "33dbcbe90bc9419d38bc5c8375c9930d6a8ea0dec4afccb275a52f2f2c356763",
+  "publishedAt": "2026-09-22T13:58:23+08:00",
+  "updatedAt": "2026-12-29T17:57:23+08:00"
+}

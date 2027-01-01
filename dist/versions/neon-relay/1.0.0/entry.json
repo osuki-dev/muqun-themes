@@ -1,0 +1,23 @@
+{
+  "id": "neon-relay",
+  "name": "Neon Relay",
+  "version": "1.0.0",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "Original punk courier illustration with borderless editorial ink, paired light and dark palettes, and shared mobile/desktop artwork.",
+  "tags": [
+    "anime",
+    "punk",
+    "courier",
+    "borderless",
+    "light",
+    "dark"
+  ],
+  "package": "dist/versions/neon-relay/1.0.0/theme.muqun-theme",
+  "bytes": 726690,
+  "sha256": "a8c5c59ded032584a482686968bc16fa838d8f9a249821dc7b435e92025a81df",
+  "assets": 3,
+  "preview": "dist/versions/neon-relay/1.0.0/preview.webp",
+  "sourceDigest": "67d79daced6f7693052e533c40521f8761364da4a847ecdc3eed3c76fcc82bdc",
+  "publishedAt": "2026-12-29T13:20:27+08:00"
+}

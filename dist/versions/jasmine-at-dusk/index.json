@@ -1,0 +1,26 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "jasmine-at-dusk",
+      "name": "Jasmine at Dusk",
+      "version": "1.0.17",
+      "author": "Theme Collection",
+      "license": "All rights reserved",
+      "description": "A laughing adult woman in cream linen and a coral scarf relaxes on a jasmine rooftop, captured in natural lifestyle photography.",
+      "tags": [
+        "photography",
+        "jasmine",
+        "coral",
+        "summer"
+      ],
+      "package": "dist/versions/jasmine-at-dusk/1.0.17/theme.muqun-theme",
+      "bytes": 9285656,
+      "sha256": "82d62d7aaf7ee9df97b4033537e800fda7ce2621ef7357f7e30283af9c92a0c5",
+      "assets": 16,
+      "preview": "dist/versions/jasmine-at-dusk/1.0.17/preview.webp",
+      "sourceDigest": "33afbfe57e6c2368bd4098db29a5a25b60993e585a982f203923b5470e067a94",
+      "publishedAt": "2026-09-14T00:33:53+08:00"
+    }
+  ]
+}

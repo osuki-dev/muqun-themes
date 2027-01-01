@@ -1,0 +1,28 @@
+{
+  "id": "sanyang-kaitai",
+  "name": "三阳开泰",
+  "version": "1.0.0",
+  "author": "Muqun Theme Collection",
+  "license": "CC0-1.0",
+  "description": "原创剪纸拼贴风格的羊年春节主题：奶油纸白与暖墨暗红之间，一只盘角小羊带着朱红灯笼、金箔祥云与梅枝，送上「三阳开泰」的新春祝福。",
+  "tags": [
+    "new-year",
+    "lunar-new-year",
+    "year-of-the-sheep",
+    "paper-cut",
+    "collage",
+    "folk-art",
+    "vermilion",
+    "gold",
+    "festive",
+    "warm"
+  ],
+  "package": "dist/versions/sanyang-kaitai/1.0.0/theme.muqun-theme",
+  "bytes": 1393843,
+  "sha256": "7609ef1cf56e12ac581e462ac32e9bdbd03f2909d615152ad48a8d4cffda9d82",
+  "assets": 4,
+  "preview": "dist/versions/sanyang-kaitai/1.0.0/preview.webp",
+  "sourceDigest": "a459054bb14de8188f5c090f12b3ef64244a621e02e880aae5a99e512838741f",
+  "publishedAt": "2027-01-01T14:52:39+08:00",
+  "updatedAt": "2027-01-01T14:52:39+08:00"
+}

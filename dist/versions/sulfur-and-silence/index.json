@@ -1,0 +1,76 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "sulfur-and-silence",
+      "name": "Sulfur and Silence",
+      "version": "1.2.2",
+      "author": "Muqun Theme Collection",
+      "license": "All rights reserved",
+      "description": "A geothermal valley in chalk daylight and blue-hour night. Phone layouts open onto steam and mineral pools; the traveler and boardwalk remain in the wide scene.",
+      "tags": [
+        "iceland",
+        "geothermal",
+        "anime",
+        "mint",
+        "traveler",
+        "scenic"
+      ],
+      "package": "dist/versions/sulfur-and-silence/1.2.2/theme.muqun-theme",
+      "bytes": 829492,
+      "sha256": "e997c07875a7eb9c22571f37398a0e3cc0557600d2293ceb659995c9406b8be9",
+      "assets": 28,
+      "preview": "dist/versions/sulfur-and-silence/1.2.2/preview.webp",
+      "sourceDigest": "2363f5e519e12547053112519412ebe4e5f2bb155bda56d814d4b6e8ef81afa0",
+      "publishedAt": "2026-09-14T01:10:48+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "sulfur-and-silence",
+      "name": "Sulfur and Silence",
+      "version": "1.2.1",
+      "author": "Muqun Theme Collection",
+      "license": "All rights reserved",
+      "description": "A geothermal valley in chalk daylight and blue-hour night. Phone layouts open onto steam and mineral pools; the traveler and boardwalk remain in the wide scene.",
+      "tags": [
+        "iceland",
+        "geothermal",
+        "anime",
+        "mint",
+        "traveler",
+        "scenic"
+      ],
+      "package": "dist/versions/sulfur-and-silence/1.2.1/theme.muqun-theme",
+      "bytes": 418222,
+      "sha256": "b997889a530e8e49284aaa212dd02f75db2223f17c7b4f7c74d4cc83da264bea",
+      "assets": 28,
+      "preview": "dist/versions/sulfur-and-silence/1.2.1/preview.webp",
+      "sourceDigest": "9bb7e0693a7bcfd48f9970a714d0872709580742d0f50241c217128727b8dbe7",
+      "publishedAt": "2026-09-14T01:10:48+08:00",
+      "updatedAt": "2027-01-01T19:28:37+08:00"
+    },
+    {
+      "id": "sulfur-and-silence",
+      "name": "Sulfur and Silence",
+      "version": "1.1.7",
+      "author": "Muqun Theme Collection",
+      "license": "All rights reserved",
+      "description": "A youthful hiker explores a turquoise geothermal valley in contemporary drawn anime scenery. Slate rock planes, aqua steam and ivory surfaces replace the old crater miniature; startup is an independent hiker silhouette.",
+      "tags": [
+        "iceland",
+        "geothermal",
+        "basalt",
+        "mineral",
+        "monotype",
+        "sulfur"
+      ],
+      "package": "dist/versions/sulfur-and-silence/1.1.7/theme.muqun-theme",
+      "bytes": 1731504,
+      "sha256": "26614d1f9f683c106c20e978435cfad68ad91bd775f8d30c965860da06fe0dd4",
+      "assets": 16,
+      "preview": "dist/versions/sulfur-and-silence/1.1.7/preview.webp",
+      "sourceDigest": "7b484bb2a88fb97e8d8fe0973056f27fe8d13289837ac1dbc083fa4c3fc82cff",
+      "publishedAt": "2026-09-14T01:10:48+08:00"
+    }
+  ]
+}

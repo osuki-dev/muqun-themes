@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "musashi-book-of-void",
+      "name": "宮本武蔵｜空の巻",
+      "version": "1.1.9",
+      "author": "Muqun",
+      "license": "CC-BY-4.0",
+      "description": "『五輪書』と二天一流をモチーフに、和紙、松煙墨、錆朱、夜藍で静かな緊張と余白を描く宮本武蔵テーマ。",
+      "tags": [
+        "musashi",
+        "samurai",
+        "niten-ichiryu",
+        "wabi-sabi",
+        "ink",
+        "japan"
+      ],
+      "package": "dist/versions/musashi-book-of-void/1.1.9/theme.muqun-theme",
+      "bytes": 1067361,
+      "sha256": "c1cacd86038da3c79767522c56f9f5f1f87575198bb301ae3b05a8464a987dd7",
+      "assets": 16,
+      "preview": "dist/versions/musashi-book-of-void/1.1.9/preview.webp",
+      "sourceDigest": "7dd5eb7810c659584e9a205f9676eb4e9e32852c5cd8ba33e47490bf2fde4f2e",
+      "publishedAt": "2026-09-22T13:58:23+08:00"
+    }
+  ]
+}

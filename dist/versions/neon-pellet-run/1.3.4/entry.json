@@ -1,0 +1,22 @@
+{
+  "id": "neon-pellet-run",
+  "name": "After Hours",
+  "version": "1.3.4",
+  "author": "Muqun Community",
+  "license": "CC-BY-4.0",
+  "description": "A lively anime rollerskater glides through an evening arcade district, with coral streetwear, lemon skates, cyan lights and layered wet-street reflections.",
+  "tags": [
+    "anime",
+    "skating",
+    "neon",
+    "city",
+    "coral"
+  ],
+  "package": "dist/versions/neon-pellet-run/1.3.4/theme.muqun-theme",
+  "bytes": 1826139,
+  "sha256": "0f16361c5a3b6a17560edfa6bd0b89bbc61976aad75c430559da614c70fdfd9b",
+  "assets": 19,
+  "preview": "dist/versions/neon-pellet-run/1.3.4/preview.webp",
+  "sourceDigest": "cbfab476d2f945395e9739b889ce77d92250215074a06096669a55d9a6c8be4f",
+  "publishedAt": "2026-09-14T10:47:40+08:00"
+}

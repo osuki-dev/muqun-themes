@@ -1,0 +1,23 @@
+{
+  "id": "harvest-and-starlight",
+  "name": "Harvest & Starlight",
+  "version": "1.1.7",
+  "author": "Muqun Theme Collection (fan art)",
+  "license": "Unofficial fan art; underlying game rights reserved",
+  "description": "Unofficial Stardew Valley fan art. Honey-lit crops, cornflower skies and a cozy chicken-and-Junimo farm vignette in crafted 2D pixel art. Plum starlight, quiet reading surfaces and harvest-inspired glyphs.",
+  "tags": [
+    "stardew-valley",
+    "fan-art",
+    "pixel-art",
+    "farm",
+    "honey",
+    "starlight"
+  ],
+  "package": "dist/versions/harvest-and-starlight/1.1.7/theme.muqun-theme",
+  "bytes": 1994859,
+  "sha256": "58911665007d523c3d3dac0bb6c5ed10bed0ad8979d5001b1b174fd49ee782c0",
+  "assets": 16,
+  "preview": "dist/versions/harvest-and-starlight/1.1.7/preview.webp",
+  "sourceDigest": "b6dfe5bbbe0524b56576295a38c729b63d02ec4b4dae3264b59849167029f8c4",
+  "publishedAt": "2026-09-14T10:48:34+08:00"
+}

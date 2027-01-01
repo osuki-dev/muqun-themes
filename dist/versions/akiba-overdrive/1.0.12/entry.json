@@ -1,0 +1,24 @@
+{
+  "id": "akiba-overdrive",
+  "name": "Akiba Overdrive",
+  "version": "1.0.12",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "Violet wolf-cut synth performer with acid-lime streetwear and direct eye contact. A complete standing silhouette on an open electric canvas, with distinct phone, editorial and desktop compositions.",
+  "tags": [
+    "anime",
+    "punk",
+    "music",
+    "violet",
+    "lime",
+    "borderless"
+  ],
+  "package": "dist/versions/akiba-overdrive/1.0.12/theme.muqun-theme",
+  "bytes": 408001,
+  "sha256": "a37900b1c264b4829ca9e0a83621f1251d88afb48b8561c97089a3c6dff699a2",
+  "assets": 23,
+  "preview": "dist/versions/akiba-overdrive/1.0.12/preview.webp",
+  "sourceDigest": "98d0ea1c2df998fdbbab34208cb6f9de19ea4f2b74a172523bd514ccae341ad9",
+  "publishedAt": "2026-09-22T19:19:05+08:00",
+  "updatedAt": "2026-12-29T17:57:39+08:00"
+}

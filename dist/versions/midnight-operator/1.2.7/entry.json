@@ -1,0 +1,23 @@
+{
+  "id": "midnight-operator",
+  "name": "Midnight Operator",
+  "version": "1.2.7",
+  "author": "Muqun Theme Collection",
+  "license": "CC-BY-4.0",
+  "description": "A silver-haired operator sits on a glass stool, looking into the open reading field. Cyan receiver lights and tailored charcoal clothing define a cool, unhurried midnight composition.",
+  "tags": [
+    "anime",
+    "operator",
+    "cyan",
+    "midnight",
+    "borderless"
+  ],
+  "package": "dist/versions/midnight-operator/1.2.7/theme.muqun-theme",
+  "bytes": 365273,
+  "sha256": "49fed551e9549ceb640bb15390e97ab8e7922d41e4208eb811fcf029137b47ca",
+  "assets": 22,
+  "preview": "dist/versions/midnight-operator/1.2.7/preview.webp",
+  "sourceDigest": "59c267a08f09dfafe2b76e1cf8ddd89de697781fc47bc52759991c065fb5a4d7",
+  "publishedAt": "2026-09-14T08:07:40+08:00",
+  "updatedAt": "2026-12-29T17:57:31+08:00"
+}

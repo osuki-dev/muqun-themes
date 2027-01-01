@@ -1,0 +1,25 @@
+{
+  "id": "deployment-atlas",
+  "name": "Deployment Atlas",
+  "version": "1.2.0",
+  "author": "Muqun Theme Collection",
+  "license": "CC BY-SA 4.0",
+  "source": "https://github.com/osuki-dev/muqun-themes/blob/main/src/deployment-atlas/CREDITS.md",
+  "description": "A heavy glacier survey mecha kneels on blue ice unfolding an accordion contour map. Matte white and slate armor with orange beacons meet pale morning ink-wash ridges and an aurora-lit polar night.",
+  "tags": [
+    "anime",
+    "mecha",
+    "glacier",
+    "survey",
+    "map",
+    "illustration"
+  ],
+  "package": "dist/versions/deployment-atlas/1.2.0/theme.muqun-theme",
+  "bytes": 1046310,
+  "sha256": "6adf7cbcaf5bc60e0ff81bf9561509e7dc8c5fbda6057a57e310d0498967f45a",
+  "assets": 30,
+  "preview": "dist/versions/deployment-atlas/1.2.0/preview.webp",
+  "sourceDigest": "1697ba25c379fd5721e0483afdd64c86ce6191c52b9fc3691cb37649227ed187",
+  "publishedAt": "2026-09-14T10:48:58+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

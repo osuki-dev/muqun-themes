@@ -1,0 +1,22 @@
+{
+  "id": "deployment-atlas",
+  "name": "Deployment Atlas",
+  "version": "1.1.5",
+  "author": "Muqun Theme Collection",
+  "license": "CC BY-SA 4.0",
+  "source": "https://github.com/osuki-dev/muqun-themes/blob/main/src/deployment-atlas/CREDITS.md",
+  "description": "Layered ink and ice deployment cartography with quiet native surfaces.",
+  "tags": [
+    "editorial",
+    "blue",
+    "light",
+    "dark"
+  ],
+  "package": "dist/versions/deployment-atlas/1.1.5/theme.muqun-theme",
+  "bytes": 1360516,
+  "sha256": "759adc7b56fa273e8cd2bcefe7a76a2f4a0283280fae666ea04f82fe1656ffde",
+  "assets": 20,
+  "preview": "dist/versions/deployment-atlas/1.1.5/preview.webp",
+  "sourceDigest": "b93c55e0f19239403e5a48c8d2e0fd2b55cb9d9e7140e0ca916f30c7ed3c484b",
+  "publishedAt": "2026-09-14T10:48:58+08:00"
+}

@@ -1,0 +1,51 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "sugar-circuit",
+      "name": "Sugar Circuit",
+      "version": "1.1.12",
+      "author": "Community",
+      "license": "All rights reserved",
+      "description": "A mint-haired mechanic meets your gaze while tuning a tiny rabbit robot. Rose, cream and plum pair with rounded workshop symbols and a complete kneeling silhouette, individually composed for Classic, Editorial and desktop.",
+      "tags": [
+        "anime",
+        "cyberpunk",
+        "mechanic",
+        "mint",
+        "pink",
+        "borderless"
+      ],
+      "package": "dist/versions/sugar-circuit/1.1.12/theme.muqun-theme",
+      "bytes": 568314,
+      "sha256": "4eefd4b155ebd109645352a55da659d91bdf27b0ee94efd244398a8ca5456a2e",
+      "assets": 23,
+      "preview": "dist/versions/sugar-circuit/1.1.12/preview.webp",
+      "sourceDigest": "9741d4c96453ed6d928c081489f5e3a69b2c2c86ca1b360b5ecab25405bf5685",
+      "publishedAt": "2026-09-14T08:56:27+08:00",
+      "updatedAt": "2026-12-29T18:01:31+08:00"
+    },
+    {
+      "id": "sugar-circuit",
+      "name": "Sugar Circuit",
+      "version": "1.1.10",
+      "author": "Community",
+      "license": "All rights reserved",
+      "description": "Soda circuit: retain the coral service robot and courier dog on an open cream canvas; remove the duplicate scene characters. Borderless Home composition shared by phone and desktop.",
+      "tags": [
+        "mascot",
+        "robot",
+        "dog",
+        "future",
+        "borderless"
+      ],
+      "package": "dist/versions/sugar-circuit/1.1.10/theme.muqun-theme",
+      "bytes": 1506786,
+      "sha256": "2261c6490f1f0b17ce91286eb338903529375604b270faf04476fe1005eab403",
+      "assets": 23,
+      "preview": "dist/versions/sugar-circuit/1.1.10/preview.webp",
+      "sourceDigest": "cf76ada8459d204500f645e8541a5d3a9b65acd9030d17d47dda903e0ae6b4f8",
+      "publishedAt": "2026-09-14T08:56:27+08:00"
+    }
+  ]
+}

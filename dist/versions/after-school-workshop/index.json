@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "after-school-workshop",
+      "name": "After School Workshop",
+      "version": "1.1.13",
+      "author": "Muqun Project",
+      "license": "All rights reserved",
+      "description": "A young adult sketches in a sunlit courtyard after class, with a poppy city bicycle, quiet cobalt accents and clean ivory surfaces.",
+      "tags": [
+        "anime",
+        "editorial",
+        "youthful",
+        "light",
+        "dark"
+      ],
+      "package": "dist/versions/after-school-workshop/1.1.13/theme.muqun-theme",
+      "bytes": 2734808,
+      "sha256": "eebbf585a2b1d0192b4b88e7d5975850f7dc905b8e2e5a21a9ad0d3beae4fdab",
+      "assets": 19,
+      "preview": "dist/versions/after-school-workshop/1.1.13/preview.webp",
+      "sourceDigest": "e25cb5390ed32ab715ffd68b2cf9551889c089e23da5ce30f1f69656a521974b",
+      "publishedAt": "2026-09-22T13:58:23+08:00"
+    }
+  ]
+}

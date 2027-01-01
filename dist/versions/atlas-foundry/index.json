@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "atlas-foundry",
+      "name": "Atlas Foundry",
+      "version": "1.0.3",
+      "author": "Muqun",
+      "license": "CC0-1.0",
+      "description": "An original industrial comic engineer beneath monumental iron arches. Ochre canvas, forest green and copper daylight meet graphite workwear and amber furnaces at night. Independent transparent portraits, complete launch figures and forged-line icons.",
+      "tags": [
+        "comic",
+        "industrial",
+        "engineer",
+        "copper",
+        "cinematic"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/atlas-foundry/1.0.3/theme.muqun-theme",
+      "bytes": 1397462,
+      "sha256": "16c175142a5af56a7a20e28d67a4428c8dcde24b64c9c7179506c0d65f492fb2",
+      "assets": 16,
+      "preview": "dist/versions/atlas-foundry/1.0.3/preview.webp",
+      "sourceDigest": "4b8cb591739a07489ed07e8a605a3d3f8453af2a8dd4e23a47f3394c20f90081",
+      "publishedAt": "2026-09-26T17:46:01+08:00"
+    }
+  ]
+}

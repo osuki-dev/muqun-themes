@@ -1,0 +1,77 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "deployment-atlas",
+      "name": "Deployment Atlas",
+      "version": "1.3.0",
+      "author": "Muqun Theme Collection",
+      "license": "CC BY-SA 4.0",
+      "source": "https://github.com/osuki-dev/muqun-themes/blob/main/src/deployment-atlas/CREDITS.md",
+      "description": "A heavy glacier survey mecha kneels on blue ice unfolding an accordion contour map. Matte white and slate armor with orange beacons meet pale morning ink-wash ridges and an aurora-lit polar night.",
+      "tags": [
+        "anime",
+        "mecha",
+        "glacier",
+        "survey",
+        "map",
+        "illustration"
+      ],
+      "package": "dist/versions/deployment-atlas/1.3.0/theme.muqun-theme",
+      "bytes": 1634722,
+      "sha256": "aca6edf006e3192765a3458b0cc7e8be2d6d687bb33f3f7ac8032b3a2baf4ba0",
+      "assets": 30,
+      "preview": "dist/versions/deployment-atlas/1.3.0/preview.webp",
+      "sourceDigest": "301ecdb50883a52b1f5d1113e786227e21cd42aafd97edc382cc4e88261b1817",
+      "publishedAt": "2026-09-14T10:48:58+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "deployment-atlas",
+      "name": "Deployment Atlas",
+      "version": "1.2.0",
+      "author": "Muqun Theme Collection",
+      "license": "CC BY-SA 4.0",
+      "source": "https://github.com/osuki-dev/muqun-themes/blob/main/src/deployment-atlas/CREDITS.md",
+      "description": "A heavy glacier survey mecha kneels on blue ice unfolding an accordion contour map. Matte white and slate armor with orange beacons meet pale morning ink-wash ridges and an aurora-lit polar night.",
+      "tags": [
+        "anime",
+        "mecha",
+        "glacier",
+        "survey",
+        "map",
+        "illustration"
+      ],
+      "package": "dist/versions/deployment-atlas/1.2.0/theme.muqun-theme",
+      "bytes": 1046310,
+      "sha256": "6adf7cbcaf5bc60e0ff81bf9561509e7dc8c5fbda6057a57e310d0498967f45a",
+      "assets": 30,
+      "preview": "dist/versions/deployment-atlas/1.2.0/preview.webp",
+      "sourceDigest": "1697ba25c379fd5721e0483afdd64c86ce6191c52b9fc3691cb37649227ed187",
+      "publishedAt": "2026-09-14T10:48:58+08:00",
+      "updatedAt": "2027-01-01T19:28:37+08:00"
+    },
+    {
+      "id": "deployment-atlas",
+      "name": "Deployment Atlas",
+      "version": "1.1.5",
+      "author": "Muqun Theme Collection",
+      "license": "CC BY-SA 4.0",
+      "source": "https://github.com/osuki-dev/muqun-themes/blob/main/src/deployment-atlas/CREDITS.md",
+      "description": "Layered ink and ice deployment cartography with quiet native surfaces.",
+      "tags": [
+        "editorial",
+        "blue",
+        "light",
+        "dark"
+      ],
+      "package": "dist/versions/deployment-atlas/1.1.5/theme.muqun-theme",
+      "bytes": 1360516,
+      "sha256": "759adc7b56fa273e8cd2bcefe7a76a2f4a0283280fae666ea04f82fe1656ffde",
+      "assets": 20,
+      "preview": "dist/versions/deployment-atlas/1.1.5/preview.webp",
+      "sourceDigest": "b93c55e0f19239403e5a48c8d2e0fd2b55cb9d9e7140e0ca916f30c7ed3c484b",
+      "publishedAt": "2026-09-14T10:48:58+08:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "alpine-dispatch",
+  "name": "Alpine Dispatch",
+  "version": "1.0.7",
+  "author": "Theme contributors",
+  "license": "CC0-1.0",
+  "description": "A glacier-blue hiker adjusts his trekking strap above layered alpine peaks. Crisp outdoor fashion anime pairs daylight with moonlit scenery, framed for phone and tablet.",
+  "tags": [
+    "anime",
+    "outdoor",
+    "fashion",
+    "glacier",
+    "blue"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/alpine-dispatch/1.0.7/theme.muqun-theme",
+  "bytes": 3723377,
+  "sha256": "a2980329cb8a0617f3f466ab4ab684f2dcd4d0bf55392c90b7c0eab569e5f395",
+  "assets": 17,
+  "preview": "dist/versions/alpine-dispatch/1.0.7/preview.webp",
+  "sourceDigest": "99634e5594e7512498a124e44d853f6804683ff316171ca3665582a349d2493e",
+  "publishedAt": "2026-09-26T16:18:57+08:00"
+}

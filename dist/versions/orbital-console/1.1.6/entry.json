@@ -1,0 +1,23 @@
+{
+  "id": "orbital-console",
+  "name": "Orbital Console",
+  "version": "1.1.6",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "Aerospace white, midnight navy and safety orange frame sculptural orbital hardware. Ceramic modules, docking rings and solar wings leave a clear center, with spacecraft-inspired template icons and a complete terminal palette.",
+  "tags": [
+    "space",
+    "orbital",
+    "aerospace",
+    "industrial",
+    "navy",
+    "orange"
+  ],
+  "package": "dist/versions/orbital-console/1.1.6/theme.muqun-theme",
+  "bytes": 892861,
+  "sha256": "3e15a2133e9b578f9b34824c4b61236ab9a3843766e358529fdc4d2cc6caa85b",
+  "assets": 15,
+  "preview": "dist/versions/orbital-console/1.1.6/preview.webp",
+  "sourceDigest": "054bddea24cd120e314c4845c0c63abdb071b6e2c452740c63e970eccdce7b58",
+  "publishedAt": "2026-09-14T08:07:07+08:00"
+}

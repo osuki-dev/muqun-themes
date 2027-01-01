@@ -1,0 +1,24 @@
+{
+  "id": "akiba-overdrive",
+  "name": "Akiba Overdrive",
+  "version": "1.0.11",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "Electric avenue: purple streetwear and cyan headphone accents; the electronics district recedes behind readable native content. Borderless Home composition shared by phone and desktop.",
+  "tags": [
+    "anime",
+    "cyberpunk",
+    "akihabara",
+    "neon",
+    "hacker",
+    "japan",
+    "borderless"
+  ],
+  "package": "dist/versions/akiba-overdrive/1.0.11/theme.muqun-theme",
+  "bytes": 1645411,
+  "sha256": "0536ce35dadd6758b9a324fb56468b84dc6b723af8f4d573b6a31daf2f3f0c42",
+  "assets": 17,
+  "preview": "dist/versions/akiba-overdrive/1.0.11/preview.webp",
+  "sourceDigest": "ccfa678a1003244d5c41786cf6d010bbdbcd2302da8c1bc8888d04aefc5f4f93",
+  "publishedAt": "2026-09-22T19:19:05+08:00"
+}

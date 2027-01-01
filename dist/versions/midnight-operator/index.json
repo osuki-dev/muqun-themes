@@ -1,0 +1,49 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "midnight-operator",
+      "name": "Midnight Operator",
+      "version": "1.2.7",
+      "author": "Muqun Theme Collection",
+      "license": "CC-BY-4.0",
+      "description": "A silver-haired operator sits on a glass stool, looking into the open reading field. Cyan receiver lights and tailored charcoal clothing define a cool, unhurried midnight composition.",
+      "tags": [
+        "anime",
+        "operator",
+        "cyan",
+        "midnight",
+        "borderless"
+      ],
+      "package": "dist/versions/midnight-operator/1.2.7/theme.muqun-theme",
+      "bytes": 365273,
+      "sha256": "49fed551e9549ceb640bb15390e97ab8e7922d41e4208eb811fcf029137b47ca",
+      "assets": 22,
+      "preview": "dist/versions/midnight-operator/1.2.7/preview.webp",
+      "sourceDigest": "59c267a08f09dfafe2b76e1cf8ddd89de697781fc47bc52759991c065fb5a4d7",
+      "publishedAt": "2026-09-14T08:07:40+08:00",
+      "updatedAt": "2026-12-29T17:57:31+08:00"
+    },
+    {
+      "id": "midnight-operator",
+      "name": "Midnight Operator",
+      "version": "1.2.6",
+      "author": "Muqun Theme Collection",
+      "license": "CC-BY-4.0",
+      "description": "Night frequency: charcoal field operator, lime details and a low-contrast city ground; retain the seated radio silhouette. Borderless Home composition shared by phone and desktop.",
+      "tags": [
+        "editorial",
+        "illustration",
+        "urban",
+        "borderless"
+      ],
+      "package": "dist/versions/midnight-operator/1.2.6/theme.muqun-theme",
+      "bytes": 764934,
+      "sha256": "1e8f733d7b55c2f95edf3c95013f2203c7fa41c722f09018d8beb6aba8351bf8",
+      "assets": 20,
+      "preview": "dist/versions/midnight-operator/1.2.6/preview.webp",
+      "sourceDigest": "6cedd697bb32e3e9c0b5d0b2ee54433c565af6e2609f9d80144c0365b059adcb",
+      "publishedAt": "2026-09-14T08:07:40+08:00"
+    }
+  ]
+}

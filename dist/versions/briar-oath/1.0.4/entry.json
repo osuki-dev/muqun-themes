@@ -1,0 +1,23 @@
+{
+  "id": "briar-oath",
+  "name": "Briar Oath",
+  "version": "1.0.4",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "A resolute auburn-haired knight in European comic ink, silver-sage plate and plum wool. Ancient briar forests and ruined stone arches unfold in forest gold and midnight plum.",
+  "tags": [
+    "comic",
+    "fantasy",
+    "knight",
+    "forest",
+    "briar"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/briar-oath/1.0.4/theme.muqun-theme",
+  "bytes": 1973890,
+  "sha256": "c60e1081fcbfe0a69217102cd4989b10e6698d43c22e0b1d59eafd672e404462",
+  "assets": 16,
+  "preview": "dist/versions/briar-oath/1.0.4/preview.webp",
+  "sourceDigest": "7c62c0af7c07953e343dc3eb527bc31bc29ad761b44aae5b20d2bcf17eb5e919",
+  "publishedAt": "2026-09-26T17:46:01+08:00"
+}

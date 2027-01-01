@@ -1,0 +1,78 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "maple-kite",
+      "name": "Maple Kite",
+      "version": "1.2.0",
+      "author": "Theme contributors",
+      "license": "CC0-1.0",
+      "description": "A red diamond kite pulls a diagonal across an autumn maple riverside path while a cream puppy leaps after a falling leaf. Warm afternoon turns into lamp-lit dusk with glowing lanterns.",
+      "tags": [
+        "anime",
+        "autumn",
+        "maple",
+        "kite",
+        "dog",
+        "street"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/maple-kite/1.2.0/theme.muqun-theme",
+      "bytes": 1906793,
+      "sha256": "dc8ec0530a690b83733c0b8a2b293f22dfe0c63b7c210a90702ed317b9467235",
+      "assets": 30,
+      "preview": "dist/versions/maple-kite/1.2.0/preview.webp",
+      "sourceDigest": "9a15c62acb2bc3ba5aac38692cb21ae81bb4fa5d3cd8cdac78f780921e5a08c0",
+      "publishedAt": "2026-09-26T16:18:57+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "maple-kite",
+      "name": "Maple Kite",
+      "version": "1.1.0",
+      "author": "Theme contributors",
+      "license": "CC0-1.0",
+      "description": "A red diamond kite pulls a diagonal across an autumn maple riverside path while a cream puppy leaps after a falling leaf. Warm afternoon turns into lamp-lit dusk with glowing lanterns.",
+      "tags": [
+        "anime",
+        "autumn",
+        "maple",
+        "kite",
+        "dog",
+        "street"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/maple-kite/1.1.0/theme.muqun-theme",
+      "bytes": 906115,
+      "sha256": "cd4b5acbf30286f1c8f6b2d11a33ffd00a702923c0ee95e2186156755dbbb8a5",
+      "assets": 30,
+      "preview": "dist/versions/maple-kite/1.1.0/preview.webp",
+      "sourceDigest": "a16df927a25a054771fb4c081cdedaa6aa26415abd39fc0ef75a370e044192e4",
+      "publishedAt": "2026-09-26T16:18:57+08:00",
+      "updatedAt": "2027-01-01T19:28:37+08:00"
+    },
+    {
+      "id": "maple-kite",
+      "name": "Maple Kite",
+      "version": "1.0.7",
+      "author": "Theme contributors",
+      "license": "CC0-1.0",
+      "description": "Two friends untangle a red kite while an excited dog joins the fun. Orange and blue varsity jackets, maple leaves and lively anime gestures carry the scene from afternoon into lantern-lit evening.",
+      "tags": [
+        "anime",
+        "friends",
+        "dog",
+        "autumn",
+        "playful"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/maple-kite/1.0.7/theme.muqun-theme",
+      "bytes": 3630128,
+      "sha256": "d647ef38c646f30b0e2184584fd3aca7a30de9818a274f74594e11f681edd748",
+      "assets": 16,
+      "preview": "dist/versions/maple-kite/1.0.7/preview.webp",
+      "sourceDigest": "9690f2f9143675ac9d143b9aa629a8d84d231ac324bd74a1d01fa12e06ff59f6",
+      "publishedAt": "2026-09-26T16:18:57+08:00"
+    }
+  ]
+}

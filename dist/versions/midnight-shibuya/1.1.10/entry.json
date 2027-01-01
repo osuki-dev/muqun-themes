@@ -1,0 +1,21 @@
+{
+  "id": "midnight-shibuya",
+  "name": "渋谷、午前零時",
+  "version": "1.1.10",
+  "author": "Theme Collection",
+  "license": "CC-BY-4.0",
+  "description": "A confident adult woman with a blunt bob, red jacket and silver accessories brings bold night-fashion illustration to a violet city.",
+  "tags": [
+    "fashion",
+    "graphic",
+    "red",
+    "night"
+  ],
+  "package": "dist/versions/midnight-shibuya/1.1.10/theme.muqun-theme",
+  "bytes": 8932915,
+  "sha256": "ec29cd16096ae68905508be1242741b0b18e2149559624c909905da6bd9e516a",
+  "assets": 14,
+  "preview": "dist/versions/midnight-shibuya/1.1.10/preview.webp",
+  "sourceDigest": "a17a54296e955297858097627699ed8e33a859cd146c6c3e9fa173400f3eae75",
+  "publishedAt": "2026-09-21T02:27:21+08:00"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "solar-cathedral",
+  "name": "Solar Cathedral",
+  "version": "1.0.5",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "An original celestial knight above a monumental sunlit cathedral. Ivory and antique gold by day, charcoal and eclipse gold by night. Independent launch art and transparent Home foreground.",
+  "tags": [
+    "anime",
+    "fantasy",
+    "gold",
+    "cathedral",
+    "epic"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/solar-cathedral/1.0.5/theme.muqun-theme",
+  "bytes": 2497977,
+  "sha256": "1733d8d63bfb68efbe57c6ea3e41130b185bc7ac30900fd6a2a7f803af98d00b",
+  "assets": 14,
+  "preview": "dist/versions/solar-cathedral/1.0.5/preview.webp",
+  "sourceDigest": "c6e1e2ee500375377b34f15ff7273333cd6e9972796e265f3f4359659e6afb8a",
+  "publishedAt": "2026-09-26T11:18:27+08:00"
+}

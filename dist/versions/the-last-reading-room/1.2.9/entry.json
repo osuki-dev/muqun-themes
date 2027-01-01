@@ -1,0 +1,23 @@
+{
+  "id": "the-last-reading-room",
+  "name": "The Last Reading Room",
+  "version": "1.2.9",
+  "author": "Theme Collection",
+  "license": "CC-BY-4.0",
+  "description": "A curly-haired reader shares a quiet book with a cat beside the window, in warm Korean webtoon artwork with sage, oatmeal and wine accents.",
+  "tags": [
+    "webtoon",
+    "cozy",
+    "reading",
+    "cat",
+    "sage",
+    "oatmeal"
+  ],
+  "package": "dist/versions/the-last-reading-room/1.2.9/theme.muqun-theme",
+  "bytes": 4150396,
+  "sha256": "e35142e403caa091c6d572f3ca3ba50c242ee1c3fef8fd9c72bf22d3388687df",
+  "assets": 25,
+  "preview": "dist/versions/the-last-reading-room/1.2.9/preview.webp",
+  "sourceDigest": "86ed3f5b90e82ba950d70b7614803346c68c97a0c3bbc8a7277b93e321395d67",
+  "publishedAt": "2026-09-13T23:50:53+08:00"
+}

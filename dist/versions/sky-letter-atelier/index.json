@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "sky-letter-atelier",
+      "name": "Sky Letter Atelier",
+      "version": "1.0.7",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "description": "A pink-haired courier races through a sky station in cream and orange flight gear. Optimistic retro-future anime with daylight and lamplit twilight.",
+      "tags": [
+        "anime",
+        "courier",
+        "sky",
+        "retro"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/sky-letter-atelier/1.0.7/theme.muqun-theme",
+      "bytes": 2141515,
+      "sha256": "ec7693b84bac74a723f7d450856ec7cffa54964a0e629d5b0877acc41e23cbaa",
+      "assets": 22,
+      "preview": "dist/versions/sky-letter-atelier/1.0.7/preview.webp",
+      "sourceDigest": "5c39ee098966d4c5cdf1dcddb2a5f27682d5f448bf02cd2950158f49894dc0f2",
+      "publishedAt": "2026-10-10T21:32:00+08:00"
+    }
+  ]
+}

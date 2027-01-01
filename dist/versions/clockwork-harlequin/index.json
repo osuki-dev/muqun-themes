@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "clockwork-harlequin",
+      "name": "Clockwork Harlequin",
+      "version": "1.0.16",
+      "author": "Independent Artists",
+      "license": "All rights reserved",
+      "description": "Two exuberant street performers exchange a ribbon baton. Checkerboard, stripes and tomato ribbons bring theatrical energy to lilac daylight and plum evening.",
+      "tags": [
+        "pop",
+        "theater",
+        "lilac",
+        "playful",
+        "friends"
+      ],
+      "package": "dist/versions/clockwork-harlequin/1.0.16/theme.muqun-theme",
+      "bytes": 2581219,
+      "sha256": "b949f612b9f6fb0640e558de101c5ef00d59fedf11f596b6dbcb7985f29e5496",
+      "assets": 16,
+      "preview": "dist/versions/clockwork-harlequin/1.0.16/preview.webp",
+      "sourceDigest": "0dcc2b13118b30e21de1619f5f1b639cb0d62d7f342a7efc8859055d5c330ea1",
+      "publishedAt": "2026-09-14T09:08:45+08:00"
+    }
+  ]
+}

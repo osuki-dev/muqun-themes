@@ -1,0 +1,24 @@
+{
+  "id": "cloud-post-office",
+  "name": "Cloud Post Office",
+  "version": "1.3.1",
+  "author": "Community",
+  "license": "All rights reserved",
+  "description": "A soft clay cloud post office: a courier bird dives to deliver a peach envelope across a diagonal cloud bridge while a cloud cat reaches up to receive it, in sunny powder blue and peach days and moonlit warm-window nights.",
+  "tags": [
+    "cloud",
+    "post-office",
+    "clay",
+    "anime",
+    "pastel",
+    "postal"
+  ],
+  "package": "dist/versions/cloud-post-office/1.3.1/theme.muqun-theme",
+  "bytes": 804285,
+  "sha256": "c109ce5879618c2aa5d0e0f4a2f58ddc69ecb030502115a1045a87c9e9147f86",
+  "assets": 28,
+  "preview": "dist/versions/cloud-post-office/1.3.1/preview.webp",
+  "sourceDigest": "e55e42e0c9a2b2c957fdf0d70913b3ebda1fd274aaf4a16a9f0b82fb9fc13add",
+  "publishedAt": "2026-09-13T23:50:38+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

@@ -1,0 +1,75 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "mushroom-daybreak",
+      "name": "Mushroom Daybreak",
+      "version": "1.2.1",
+      "author": "Muqun Community",
+      "license": "CC-BY-4.0",
+      "description": "An anime explorer walks into sunrise light through a giant amber mushroom forest; night paths glow with bioluminescent caps and fireflies. Complete themed glyphs, backgrounds and Home action illustrations.",
+      "tags": [
+        "anime",
+        "fantasy",
+        "forest",
+        "mushrooms",
+        "sunrise",
+        "firefly"
+      ],
+      "package": "dist/versions/mushroom-daybreak/1.2.1/theme.muqun-theme",
+      "bytes": 1558500,
+      "sha256": "b2ff50de2a6b515357856f062c51db8188d5663e512887ec5bb188aebd78a128",
+      "assets": 29,
+      "preview": "dist/versions/mushroom-daybreak/1.2.1/preview.webp",
+      "sourceDigest": "dda0120e8ef6e23299ad1e8ff6e84120c26e0544984d1dfa6ce69fde4f7751f8",
+      "publishedAt": "2026-09-14T10:47:37+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "mushroom-daybreak",
+      "name": "Mushroom Daybreak",
+      "version": "1.2.0",
+      "author": "Muqun Community",
+      "license": "CC-BY-4.0",
+      "description": "An anime explorer walks into sunrise light through a giant amber mushroom forest; night paths glow with bioluminescent caps and fireflies. Complete themed glyphs, backgrounds and Home action illustrations.",
+      "tags": [
+        "anime",
+        "fantasy",
+        "forest",
+        "mushrooms",
+        "sunrise",
+        "firefly"
+      ],
+      "package": "dist/versions/mushroom-daybreak/1.2.0/theme.muqun-theme",
+      "bytes": 1068254,
+      "sha256": "d70a1db1f46cfdf6ef1000293f64178070cdd8da48c0efb09460f357c6bccc90",
+      "assets": 29,
+      "preview": "dist/versions/mushroom-daybreak/1.2.0/preview.webp",
+      "sourceDigest": "bc6acfae5448511435c4da708a346f26893b7156ad02218878ae5a4e7210cf33",
+      "publishedAt": "2026-09-14T10:47:37+08:00",
+      "updatedAt": "2027-01-01T19:28:37+08:00"
+    },
+    {
+      "id": "mushroom-daybreak",
+      "name": "Mushroom Daybreak",
+      "version": "1.1.3",
+      "author": "Muqun Community",
+      "license": "CC-BY-4.0",
+      "description": "An optimistic anime adventurer explores a sunrise mushroom forest, with mossy roots, amber caps, cream traveling clothes and layered golden woodland light.",
+      "tags": [
+        "anime",
+        "fantasy",
+        "forest",
+        "mushrooms",
+        "sunrise"
+      ],
+      "package": "dist/versions/mushroom-daybreak/1.1.3/theme.muqun-theme",
+      "bytes": 2228469,
+      "sha256": "099bbbfc0fb60d0ae3afcbefeb85fd89f8ed029846a98b5fe4c6ea5c066de883",
+      "assets": 17,
+      "preview": "dist/versions/mushroom-daybreak/1.1.3/preview.webp",
+      "sourceDigest": "d1f88bf7fc3f0c6563392198ffb2a24a35795a218175ec309cd00698b9622fdd",
+      "publishedAt": "2026-09-14T10:47:37+08:00"
+    }
+  ]
+}

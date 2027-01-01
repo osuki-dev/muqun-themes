@@ -1,0 +1,23 @@
+{
+  "id": "cypress-hour",
+  "name": "Cypress Hour",
+  "version": "1.1.10",
+  "author": "Theme Collection",
+  "license": "All rights reserved",
+  "description": "A sunlit olive-garden fashion moment in natural ivory, olive and bronze, with an original adult model and matching blue-hour terrace photography.",
+  "tags": [
+    "photography",
+    "fashion",
+    "summer",
+    "ivory",
+    "olive",
+    "terrace"
+  ],
+  "package": "dist/versions/cypress-hour/1.1.10/theme.muqun-theme",
+  "bytes": 5039518,
+  "sha256": "415d5fdea7bd6a7c4949d2c7ec1d97201184a47f0a31df6451679fb67ce01dc4",
+  "assets": 23,
+  "preview": "dist/versions/cypress-hour/1.1.10/preview.webp",
+  "sourceDigest": "ad02f84d873518ffdb2aede79d800ff21b7a259aa1246715468bd867544b93a1",
+  "publishedAt": "2026-09-14T01:10:54+08:00"
+}

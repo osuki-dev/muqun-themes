@@ -1,0 +1,23 @@
+{
+  "id": "quiet-terminal",
+  "name": "Quiet Terminal",
+  "version": "1.1.9",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "Graphite, fog blue and soft white. A restrained terminal-inspired palette with precise return, prompt and bracket-paperclip glyphs, and a small folded-metal still life for empty states.",
+  "tags": [
+    "minimal",
+    "terminal",
+    "graphite",
+    "fog-blue",
+    "quiet",
+    "industrial"
+  ],
+  "package": "dist/versions/quiet-terminal/1.1.9/theme.muqun-theme",
+  "bytes": 787486,
+  "sha256": "f2ed08d9d766766719f8f0c099e422c906e0ea5f32d49b657ac070b2fac82c1b",
+  "assets": 19,
+  "preview": "dist/versions/quiet-terminal/1.1.9/preview.webp",
+  "sourceDigest": "941d5c579d51d7786ddb81b3b656dbcd081891df2935dda4d2cfff408dbefe87",
+  "publishedAt": "2026-09-14T08:07:04+08:00"
+}

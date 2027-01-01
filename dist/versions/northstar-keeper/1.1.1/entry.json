@@ -1,0 +1,24 @@
+{
+  "id": "northstar-keeper",
+  "name": "Northstar Keeper",
+  "version": "1.1.1",
+  "author": "Independent Artists",
+  "license": "CC0-1.0",
+  "description": "Stargazing partners beneath rose dusk and ink-blue night: a fox astronomer adjusts a brass telescope while a little owl perches beside it, thin star trails sweep the upper-left sky and a faint line links their gaze to Polaris.",
+  "tags": [
+    "stargazing",
+    "fox",
+    "owl",
+    "brass",
+    "dusk",
+    "night"
+  ],
+  "package": "dist/versions/northstar-keeper/1.1.1/theme.muqun-theme",
+  "bytes": 1447834,
+  "sha256": "8d534eb79e36458e6d8f0056de4cb9b0ca4507a9cdf2ee54bb452c9dbdb6f9db",
+  "assets": 28,
+  "preview": "dist/versions/northstar-keeper/1.1.1/preview.webp",
+  "sourceDigest": "dea3dfeeb3b3fed46f98f4737af21f7df7d366c094e0897a4541c4fe8c813d72",
+  "publishedAt": "2026-09-26T17:46:01+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "maple-kite",
+  "name": "Maple Kite",
+  "version": "1.0.7",
+  "author": "Theme contributors",
+  "license": "CC0-1.0",
+  "description": "Two friends untangle a red kite while an excited dog joins the fun. Orange and blue varsity jackets, maple leaves and lively anime gestures carry the scene from afternoon into lantern-lit evening.",
+  "tags": [
+    "anime",
+    "friends",
+    "dog",
+    "autumn",
+    "playful"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/maple-kite/1.0.7/theme.muqun-theme",
+  "bytes": 3630128,
+  "sha256": "d647ef38c646f30b0e2184584fd3aca7a30de9818a274f74594e11f681edd748",
+  "assets": 16,
+  "preview": "dist/versions/maple-kite/1.0.7/preview.webp",
+  "sourceDigest": "9690f2f9143675ac9d143b9aa629a8d84d231ac324bd74a1d01fa12e06ff59f6",
+  "publishedAt": "2026-09-26T16:18:57+08:00"
+}

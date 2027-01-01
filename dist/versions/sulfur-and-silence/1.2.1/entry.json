@@ -1,0 +1,24 @@
+{
+  "id": "sulfur-and-silence",
+  "name": "Sulfur and Silence",
+  "version": "1.2.1",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "A geothermal valley in chalk daylight and blue-hour night. Phone layouts open onto steam and mineral pools; the traveler and boardwalk remain in the wide scene.",
+  "tags": [
+    "iceland",
+    "geothermal",
+    "anime",
+    "mint",
+    "traveler",
+    "scenic"
+  ],
+  "package": "dist/versions/sulfur-and-silence/1.2.1/theme.muqun-theme",
+  "bytes": 418222,
+  "sha256": "b997889a530e8e49284aaa212dd02f75db2223f17c7b4f7c74d4cc83da264bea",
+  "assets": 28,
+  "preview": "dist/versions/sulfur-and-silence/1.2.1/preview.webp",
+  "sourceDigest": "9bb7e0693a7bcfd48f9970a714d0872709580742d0f50241c217128727b8dbe7",
+  "publishedAt": "2026-09-14T01:10:48+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

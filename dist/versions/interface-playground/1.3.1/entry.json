@@ -1,0 +1,24 @@
+{
+  "id": "interface-playground",
+  "name": "Interface Playground",
+  "version": "1.3.1",
+  "author": "Muqun Theme Collection",
+  "license": "CC-BY-4.0",
+  "description": "An ivory origami crane and coral folded paper on a translucent atelier surface, with quiet phone paper textures and a larger light-table composition on wide screens.",
+  "tags": [
+    "anime",
+    "origami",
+    "paper",
+    "workshop",
+    "ultramarine",
+    "light-cyberpunk"
+  ],
+  "package": "dist/versions/interface-playground/1.3.1/theme.muqun-theme",
+  "bytes": 352507,
+  "sha256": "4df5e63c7f5b6f3f87bb68150d26221478d7257fdf58bd048f8b7901770dd70e",
+  "assets": 28,
+  "preview": "dist/versions/interface-playground/1.3.1/preview.webp",
+  "sourceDigest": "745ec7eb231197bbadc254d68afa50560f58cbe4b4be83be7b929196dfa34bb7",
+  "publishedAt": "2026-09-14T10:48:15+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

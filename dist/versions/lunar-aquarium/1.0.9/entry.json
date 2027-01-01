@@ -1,0 +1,22 @@
+{
+  "id": "lunar-aquarium",
+  "name": "Lunar Aquarium",
+  "version": "1.0.9",
+  "author": "Community",
+  "license": "CC0-1.0",
+  "description": "Two aquarists share the wonder of a luminous jellyfish in a violet and aqua observatory, illustrated with cinematic Korean webtoon detail.",
+  "tags": [
+    "webtoon",
+    "aquarium",
+    "friends",
+    "violet",
+    "aqua"
+  ],
+  "package": "dist/versions/lunar-aquarium/1.0.9/theme.muqun-theme",
+  "bytes": 2409007,
+  "sha256": "238ec78b94b6a2b7749706b45c2fd4fe79440abf8898a7fba0b0f2c0e43b8138",
+  "assets": 24,
+  "preview": "dist/versions/lunar-aquarium/1.0.9/preview.webp",
+  "sourceDigest": "899a32169b5bdc9344c98ad594beadc37d0b2f3a1f7ca7dd4ecb731595b8e5bd",
+  "publishedAt": "2026-10-10T21:32:00+08:00"
+}

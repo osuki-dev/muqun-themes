@@ -1,0 +1,26 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "kissaten-after-rain",
+      "name": "雨上がりの喫茶店",
+      "version": "1.1.8",
+      "author": "Theme Collection",
+      "license": "CC-BY-4.0",
+      "description": "An adult barista hands coffee to a raincoat customer in a warm Japanese cafe illustration, with moss and coffee tones.",
+      "tags": [
+        "anime",
+        "cafe",
+        "friends",
+        "rain"
+      ],
+      "package": "dist/versions/kissaten-after-rain/1.1.8/theme.muqun-theme",
+      "bytes": 9758092,
+      "sha256": "acb73f1cc4d1dab1299789f755414c0514b3a28081a376c56729b17551c486ba",
+      "assets": 23,
+      "preview": "dist/versions/kissaten-after-rain/1.1.8/preview.webp",
+      "sourceDigest": "8bd74ae1163f2689d16ff6969de0fc8b2140c9e25f4f2debd9b0afa1a9715f6b",
+      "publishedAt": "2026-09-21T02:27:21+08:00"
+    }
+  ]
+}

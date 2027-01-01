@@ -1,0 +1,22 @@
+{
+  "id": "new-year-first-light",
+  "name": "New Year First Light",
+  "version": "1.0.2",
+  "author": "Muqun Theme Collection",
+  "license": "CC-BY-4.0",
+  "description": "Golden New Year fireworks over an anime city waterfront, in glowing twilight and midnight blue.",
+  "tags": [
+    "new-year",
+    "anime",
+    "holiday",
+    "light",
+    "dark"
+  ],
+  "package": "dist/versions/new-year-first-light/1.0.2/theme.muqun-theme",
+  "bytes": 4443004,
+  "sha256": "306157f52da8d1944518797af4ac2690c8386c3a5725899431476d2a9d61cca2",
+  "assets": 16,
+  "preview": "dist/versions/new-year-first-light/1.0.2/preview.webp",
+  "sourceDigest": "642c04fc939cb062cc1ec41cee9b3fd44394854dce43cd4b8e856d3d27027440",
+  "publishedAt": "2026-10-17T11:57:57+08:00"
+}

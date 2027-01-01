@@ -1,0 +1,23 @@
+{
+  "id": "cyber-miko",
+  "name": "Cyber Miko",
+  "version": "1.0.10",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "A jade-accented shrine technician carries a warm lantern in layered vermilion and ivory. A tall right-side silhouette pairs with quiet parchment and ink-red nights.",
+  "tags": [
+    "anime",
+    "cyberpunk",
+    "jade",
+    "shrine",
+    "borderless"
+  ],
+  "package": "dist/versions/cyber-miko/1.0.10/theme.muqun-theme",
+  "bytes": 490387,
+  "sha256": "8c754de7a0e6518e2307b8211245d7029d4a59339098ba3e038a7bc78c3d1ac3",
+  "assets": 23,
+  "preview": "dist/versions/cyber-miko/1.0.10/preview.webp",
+  "sourceDigest": "ea1927fe92526026cad9029a176e8675045854ce7488e29990395a695f101104",
+  "publishedAt": "2026-09-22T19:19:05+08:00",
+  "updatedAt": "2026-12-29T17:57:15+08:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "interface-playground",
+  "name": "Interface Playground",
+  "version": "1.2.3",
+  "author": "Muqun Theme Collection",
+  "license": "CC-BY-4.0",
+  "description": "A playful tactile design workshop in warm paper, ink, muted ultramarine and coral.",
+  "tags": [
+    "editorial",
+    "illustration",
+    "workshop"
+  ],
+  "package": "dist/versions/interface-playground/1.2.3/theme.muqun-theme",
+  "bytes": 616095,
+  "sha256": "4698fb5e5813b8df493e34e44ec2fa051d4036b4be9547c58e95835f8fa1fe38",
+  "assets": 24,
+  "preview": "dist/versions/interface-playground/1.2.3/preview.webp",
+  "sourceDigest": "2664401c800d2efccd9e40e1bd21b75d222f652cc2aa1622828220a91c6bae60",
+  "publishedAt": "2026-09-14T10:48:15+08:00"
+}

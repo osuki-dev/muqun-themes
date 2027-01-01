@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "jade-tempest",
+      "name": "Jade Tempest",
+      "version": "1.0.5",
+      "author": "Muqun",
+      "license": "CC0-1.0",
+      "description": "A storm summoner and jade dragon above a monumental mountain kingdom. Ivory, bronze and emerald by day; luminous jade over pine charcoal at night.",
+      "tags": [
+        "anime",
+        "fantasy",
+        "jade",
+        "dragon",
+        "editorial"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/jade-tempest/1.0.5/theme.muqun-theme",
+      "bytes": 3713451,
+      "sha256": "2033aa4e55064da7376ae0240353eb00f9fc229c97c679acc28df75800317c11",
+      "assets": 16,
+      "preview": "dist/versions/jade-tempest/1.0.5/preview.webp",
+      "sourceDigest": "840c4076f10b9a95070d097234912cc7ef9016d491d70908589e89caab70f38d",
+      "publishedAt": "2026-09-26T11:18:27+08:00"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "scene-voyager",
+      "name": "Scene Voyager",
+      "version": "1.0.8",
+      "author": "Muqun",
+      "license": "CC0-1.0",
+      "description": "Vermilion city streets and indigo orbit. Large manga Home artwork, complete bicycle and astronaut launch compositions, cream work surfaces, and familiar semantic controls.",
+      "tags": [
+        "manga",
+        "city",
+        "space",
+        "vermilion",
+        "indigo",
+        "editorial"
+      ],
+      "package": "dist/versions/scene-voyager/1.0.8/theme.muqun-theme",
+      "bytes": 3753674,
+      "sha256": "c0e4d5fed9747bd6f3ef932c56e22d20c7f8940b9fddb0c4156566c2b91881f8",
+      "assets": 17,
+      "preview": "dist/versions/scene-voyager/1.0.8/preview.webp",
+      "sourceDigest": "8140968df24588b76167776f363ec82cdb0542aa248df439bbf19d33f98f59d9",
+      "publishedAt": "2026-09-22T18:08:51+08:00"
+    }
+  ]
+}

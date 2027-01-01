@@ -1,0 +1,26 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "graphite-daydream",
+      "name": "Graphite Daydream",
+      "version": "1.0.9",
+      "author": "Theme Collection",
+      "license": "All rights reserved",
+      "description": "A curly-haired adult art student sketches unbranded sneakers in a sunlit studio, in monochrome editorial drawing with a cobalt accent.",
+      "tags": [
+        "drawing",
+        "monochrome",
+        "art",
+        "cobalt"
+      ],
+      "package": "dist/versions/graphite-daydream/1.0.9/theme.muqun-theme",
+      "bytes": 10824037,
+      "sha256": "d7d280ad12db2e57861e0032f7438ee8f39e9b85e52eeda3c80a3caeb87f952c",
+      "assets": 24,
+      "preview": "dist/versions/graphite-daydream/1.0.9/preview.webp",
+      "sourceDigest": "35efa634cc6c3fb8f52b802eeeb3f1580400d653634fa6c838b2de85bda7034b",
+      "publishedAt": "2026-10-10T21:32:00+08:00"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "last-light-in-lofoten",
+  "name": "Last Light in Lofoten",
+  "version": "1.2.0",
+  "author": "Theme contributors",
+  "license": "All rights reserved",
+  "description": "A steel-blue Lofoten coast at dusk, where a beacon tower with a thin cyan signal ring lights the wet rocks beside red cabins. A hand holds a steaming thermos against the sea and the warm windows of the shore.",
+  "tags": [
+    "anime",
+    "lofoten",
+    "coast",
+    "beacon",
+    "light-cyber",
+    "thermos"
+  ],
+  "package": "dist/versions/last-light-in-lofoten/1.2.0/theme.muqun-theme",
+  "bytes": 1379334,
+  "sha256": "7dffdd47d5b848e755342f86d281802f7e632877d6bb934e21f6f109b9b4afd5",
+  "assets": 30,
+  "preview": "dist/versions/last-light-in-lofoten/1.2.0/preview.webp",
+  "sourceDigest": "77aae7c0606264cd3de1925024a3be7406f7a5447b2c08c6db55afb331997f9c",
+  "publishedAt": "2026-09-14T01:10:51+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

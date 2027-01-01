@@ -1,0 +1,23 @@
+{
+  "id": "pocket-companion",
+  "name": "Pocket Companion",
+  "version": "1.1.0",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "An original little river otter sorts a tiny travel pouch on a quiet riverbank, warm morning light and lantern-lit evening water behind it. Custom rounded glyphs, four story Home actions and complete light/dark art.",
+  "tags": [
+    "anime",
+    "otter",
+    "cozy",
+    "river",
+    "illustrated"
+  ],
+  "package": "dist/versions/pocket-companion/1.1.0/theme.muqun-theme",
+  "bytes": 1131899,
+  "sha256": "b51ae540edd763bd37432efe9caab264c1046fc037a460e1ec5348034ec1d5b5",
+  "assets": 32,
+  "preview": "dist/versions/pocket-companion/1.1.0/preview.webp",
+  "sourceDigest": "597211faeecac857736bf72694829de9262167282e9672062ec66eea339faf6b",
+  "publishedAt": "2026-09-14T08:07:14+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

@@ -1,0 +1,78 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "brasswing-skies",
+      "name": "Brasswing Skies",
+      "version": "1.1.1",
+      "author": "Muqun",
+      "license": "CC0-1.0",
+      "description": "A collectible brushed-brass, stitched-leather and enamel miniature airfield: a raccoon aviator and a small maintenance drone look at each other on a riveted brass ledge, with glowing runway edge lights, layered cirrus clouds and separate phone and wide day/night compositions.",
+      "tags": [
+        "brass",
+        "aviation",
+        "raccoon",
+        "miniature",
+        "collectible",
+        "steampunk"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/brasswing-skies/1.1.1/theme.muqun-theme",
+      "bytes": 1129633,
+      "sha256": "547b7955c23e01bcd81b13168d62ccc2616a5fc9a7976150031a34b35e798a69",
+      "assets": 28,
+      "preview": "dist/versions/brasswing-skies/1.1.1/preview.webp",
+      "sourceDigest": "328bf76eb974eb0dc4de50b748a3f245503ea042c6fbfd5e9171fe2d89a1d8c3",
+      "publishedAt": "2026-09-26T17:46:01+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "brasswing-skies",
+      "name": "Brasswing Skies",
+      "version": "1.1.0",
+      "author": "Muqun",
+      "license": "CC0-1.0",
+      "description": "A collectible brushed-brass, stitched-leather and enamel miniature airfield: a raccoon aviator and a small maintenance drone look at each other on a riveted brass ledge, with glowing runway edge lights, layered cirrus clouds and separate phone and wide day/night compositions.",
+      "tags": [
+        "brass",
+        "aviation",
+        "raccoon",
+        "miniature",
+        "collectible",
+        "steampunk"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/brasswing-skies/1.1.0/theme.muqun-theme",
+      "bytes": 568025,
+      "sha256": "cc7431bd7307cf50fc621e03c7d69049161a4f7e4597da471ed13f685529cadc",
+      "assets": 28,
+      "preview": "dist/versions/brasswing-skies/1.1.0/preview.webp",
+      "sourceDigest": "43b3a442ea17ca6578d72f0e94f875ddaee9e23f2cc3701fce7d1a92616b224a",
+      "publishedAt": "2026-09-26T17:46:01+08:00",
+      "updatedAt": "2027-01-01T19:28:37+08:00"
+    },
+    {
+      "id": "brasswing-skies",
+      "name": "Brasswing Skies",
+      "version": "1.0.3",
+      "author": "Muqun",
+      "license": "CC0-1.0",
+      "description": "A confident raccoon aviator and monumental brass airship harbor, illustrated in an original Western hand-drawn animation style. Warm daylight and lantern-lit charcoal, independent transparent launch vignettes, and seven bespoke airframe glyphs.",
+      "tags": [
+        "animation",
+        "raccoon",
+        "aviation",
+        "brass",
+        "cinematic"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/brasswing-skies/1.0.3/theme.muqun-theme",
+      "bytes": 1198050,
+      "sha256": "b41fbcc8a4ab4c174abb0180b02e9ba95efa2403d8780369e6e5dee1f2080dae",
+      "assets": 16,
+      "preview": "dist/versions/brasswing-skies/1.0.3/preview.webp",
+      "sourceDigest": "2f91b597498f8447bde100f18b11859abed2ba23a7922953bf3f9f4413152e7c",
+      "publishedAt": "2026-09-26T17:46:01+08:00"
+    }
+  ]
+}

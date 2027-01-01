@@ -1,0 +1,23 @@
+{
+  "id": "rainline-district",
+  "name": "Rainline District",
+  "version": "1.0.12",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "A young adult commuter waits under an electric-blue umbrella beside a city train in neon rain. Graphic navy and coral planes with independent character startup art.",
+  "tags": [
+    "cyber-noir",
+    "rain",
+    "city",
+    "brutalist",
+    "petrol",
+    "cinematic"
+  ],
+  "package": "dist/versions/rainline-district/1.0.12/theme.muqun-theme",
+  "bytes": 1187006,
+  "sha256": "823d6110256eda05b8bff76b48a564cdc933b4e5bbfc0ab6e27bc83249eadd85",
+  "assets": 14,
+  "preview": "dist/versions/rainline-district/1.0.12/preview.webp",
+  "sourceDigest": "4274642a44680f6cc64a54529090bb0ddb6712a407cc4c74fae3b9199776581c",
+  "publishedAt": "2026-09-14T08:56:34+08:00"
+}

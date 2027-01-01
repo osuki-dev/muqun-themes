@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "silver-on-the-neva",
+      "name": "Silver on the Neva",
+      "version": "1.1.11",
+      "author": "Independent Artists",
+      "license": "All rights reserved",
+      "description": "An ash-blonde dancer stretches beside the river rail in a slate cardigan and flowing ivory skirt. Cool ballet-fashion illustration pairs peach dawn with silver blue-hour light.",
+      "tags": [
+        "fashion",
+        "ballet",
+        "illustration",
+        "slate",
+        "river"
+      ],
+      "package": "dist/versions/silver-on-the-neva/1.1.11/theme.muqun-theme",
+      "bytes": 2180398,
+      "sha256": "4e08b10d4a2efb95bf7706efd885ab9b2cb1b72e852e20bf0df7684e7ee3aadc",
+      "assets": 15,
+      "preview": "dist/versions/silver-on-the-neva/1.1.11/preview.webp",
+      "sourceDigest": "aead62cd040c001cd2080ff6c80ad8c8ad9c514a2e4220fc15dbd5530c9ac278",
+      "publishedAt": "2026-09-13T23:50:50+08:00"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "halloween-lantern-walk",
+      "name": "Halloween Lantern Walk",
+      "version": "1.0.2",
+      "author": "Muqun Theme Collection",
+      "license": "CC-BY-4.0",
+      "description": "An anime witch riding her broom with a black cat and pumpkin lantern, autumn day and moonlit woods.",
+      "tags": [
+        "halloween",
+        "anime",
+        "holiday",
+        "light",
+        "dark"
+      ],
+      "package": "dist/versions/halloween-lantern-walk/1.0.2/theme.muqun-theme",
+      "bytes": 1857049,
+      "sha256": "923836a12785f2de43cab9dfdafb07bf6d5d02fcd4d8298d0f310f1b7f79c46d",
+      "assets": 13,
+      "preview": "dist/versions/halloween-lantern-walk/1.0.2/preview.webp",
+      "sourceDigest": "e346f7dda4bfd65e60ce741056cea8cdc38e6ac41bb38b3cb5f845d478e4414b",
+      "publishedAt": "2026-10-17T11:54:13+08:00"
+    }
+  ]
+}

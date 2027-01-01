@@ -1,0 +1,24 @@
+{
+  "id": "obsidian-titan",
+  "name": "Obsidian Titan",
+  "version": "1.0.4",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "An original silver-haired pilot and colossal volcanic guardian. Basalt armor, vivid caldera landscapes, ember accents and complete angular controls.",
+  "tags": [
+    "anime",
+    "mecha",
+    "volcanic",
+    "cinematic",
+    "obsidian",
+    "editorial"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/obsidian-titan/1.0.4/theme.muqun-theme",
+  "bytes": 1731330,
+  "sha256": "3318de10d9a5be21a511b78c2ed931f67cfe8a19f431966b487cfa9cba63fa3b",
+  "assets": 14,
+  "preview": "dist/versions/obsidian-titan/1.0.4/preview.webp",
+  "sourceDigest": "335dac9961480caa511dae51cd4b85ec006e87cb3518b56932be712ecd75624f",
+  "publishedAt": "2026-09-26T11:18:27+08:00"
+}

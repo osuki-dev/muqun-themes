@@ -1,0 +1,73 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "interface-playground",
+      "name": "Interface Playground",
+      "version": "1.3.2",
+      "author": "Muqun Theme Collection",
+      "license": "CC-BY-4.0",
+      "description": "An ivory origami crane and coral folded paper on a translucent atelier surface, with quiet phone paper textures and a larger light-table composition on wide screens.",
+      "tags": [
+        "anime",
+        "origami",
+        "paper",
+        "workshop",
+        "ultramarine",
+        "light-cyberpunk"
+      ],
+      "package": "dist/versions/interface-playground/1.3.2/theme.muqun-theme",
+      "bytes": 754951,
+      "sha256": "4b7b1c5c56c36be050d76ad3e460c40507d06fdf914d3e46949c2aadf5bec073",
+      "assets": 28,
+      "preview": "dist/versions/interface-playground/1.3.2/preview.webp",
+      "sourceDigest": "3eca246814157b17cf9a13f9ad405c3cf8660cb219ced2f3db3f9e44eb453f18",
+      "publishedAt": "2026-09-14T10:48:15+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "interface-playground",
+      "name": "Interface Playground",
+      "version": "1.3.1",
+      "author": "Muqun Theme Collection",
+      "license": "CC-BY-4.0",
+      "description": "An ivory origami crane and coral folded paper on a translucent atelier surface, with quiet phone paper textures and a larger light-table composition on wide screens.",
+      "tags": [
+        "anime",
+        "origami",
+        "paper",
+        "workshop",
+        "ultramarine",
+        "light-cyberpunk"
+      ],
+      "package": "dist/versions/interface-playground/1.3.1/theme.muqun-theme",
+      "bytes": 352507,
+      "sha256": "4df5e63c7f5b6f3f87bb68150d26221478d7257fdf58bd048f8b7901770dd70e",
+      "assets": 28,
+      "preview": "dist/versions/interface-playground/1.3.1/preview.webp",
+      "sourceDigest": "745ec7eb231197bbadc254d68afa50560f58cbe4b4be83be7b929196dfa34bb7",
+      "publishedAt": "2026-09-14T10:48:15+08:00",
+      "updatedAt": "2027-01-01T19:28:37+08:00"
+    },
+    {
+      "id": "interface-playground",
+      "name": "Interface Playground",
+      "version": "1.2.3",
+      "author": "Muqun Theme Collection",
+      "license": "CC-BY-4.0",
+      "description": "A playful tactile design workshop in warm paper, ink, muted ultramarine and coral.",
+      "tags": [
+        "editorial",
+        "illustration",
+        "workshop"
+      ],
+      "package": "dist/versions/interface-playground/1.2.3/theme.muqun-theme",
+      "bytes": 616095,
+      "sha256": "4698fb5e5813b8df493e34e44ec2fa051d4036b4be9547c58e95835f8fa1fe38",
+      "assets": 24,
+      "preview": "dist/versions/interface-playground/1.2.3/preview.webp",
+      "sourceDigest": "2664401c800d2efccd9e40e1bd21b75d222f652cc2aa1622828220a91c6bae60",
+      "publishedAt": "2026-09-14T10:48:15+08:00"
+    }
+  ]
+}

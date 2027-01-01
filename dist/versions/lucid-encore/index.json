@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "lucid-encore",
+      "name": "Lucid Encore",
+      "version": "1.1.9",
+      "author": "Muqun Theme Collection",
+      "license": "All rights reserved",
+      "description": "An original star DJ conducts holographic sound ribbons through a lucid rhythm dream. Periwinkle daylight, ink-plum night and rose-gold accents frame delicate anime artwork, with ribbon, shooting-star and music-note glyphs.",
+      "tags": [
+        "anime",
+        "cyber",
+        "rhythm",
+        "periwinkle",
+        "holographic",
+        "dream"
+      ],
+      "package": "dist/versions/lucid-encore/1.1.9/theme.muqun-theme",
+      "bytes": 3555527,
+      "sha256": "f590b186696857512c18ed9c0dc4eb395a8faf283c8b108b6729f25d24bd80a8",
+      "assets": 19,
+      "preview": "dist/versions/lucid-encore/1.1.9/preview.webp",
+      "sourceDigest": "5bbf95eefa615daa77642d9918f77155699c8327cd8806cf514cf21349630710",
+      "publishedAt": "2026-09-14T09:13:52+08:00"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "terraces-of-the-sun",
+      "name": "Terraces of the Sun",
+      "version": "1.1.12",
+      "author": "Independent Artists",
+      "license": "All rights reserved",
+      "description": "An Andean photographer crouches to capture a mountain flower. Orange outdoor fashion and turquoise accents brighten sweeping green terraces in morning and blue twilight.",
+      "tags": [
+        "animation",
+        "adventure",
+        "photography",
+        "mountains",
+        "orange"
+      ],
+      "package": "dist/versions/terraces-of-the-sun/1.1.12/theme.muqun-theme",
+      "bytes": 3653303,
+      "sha256": "9776580f85bce2cc707f845d2a90753952aec0946f9043bfa56a78853eb3fc05",
+      "assets": 17,
+      "preview": "dist/versions/terraces-of-the-sun/1.1.12/preview.webp",
+      "sourceDigest": "196ae7447666c96a0930b9dea6ba43d371980b990728fc1d736d6e09dd5fb24b",
+      "publishedAt": "2026-09-14T01:11:13+08:00"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "final-round",
+      "name": "Final Round",
+      "version": "1.1.8",
+      "author": "Muqun Theme Collection · fan art",
+      "license": "Unofficial fan art; underlying rights remain with CAPCOM",
+      "description": "Street Fighter fan art in kinetic brushwork and screenprint: Ryu, vermilion ribbons, mustard ink and warm newsprint by day, oxblood after dark. The transparent fighter scene anchors Classic and Editorial Home.",
+      "tags": [
+        "game",
+        "street-fighter",
+        "fan-art",
+        "screenprint",
+        "vermilion",
+        "editorial"
+      ],
+      "package": "dist/versions/final-round/1.1.8/theme.muqun-theme",
+      "bytes": 4001628,
+      "sha256": "6a2b22871bd5799892ede6ab09071fe79562fc89c29f1d1573a049f0a33d2773",
+      "assets": 18,
+      "preview": "dist/versions/final-round/1.1.8/preview.webp",
+      "sourceDigest": "4b8f0b5512753bc61fdc07c34f9ec11c4b3c5c642961220ef407630e4a472edc",
+      "publishedAt": "2026-09-14T10:48:39+08:00"
+    }
+  ]
+}

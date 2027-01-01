@@ -1,0 +1,22 @@
+{
+  "id": "rhythm-of-dessau",
+  "name": "Rhythm of Dessau",
+  "version": "1.0.10",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "Germany / Dessau. Glass grids and architectural rhythm in concrete white, graphite, vermilion and signal yellow. Original modernist screenprints with stepped navigation, a triangular glider and tubular-steel attachment glyphs.",
+  "tags": [
+    "germany",
+    "dessau",
+    "bauhaus",
+    "modernist",
+    "geometric"
+  ],
+  "package": "dist/versions/rhythm-of-dessau/1.0.10/theme.muqun-theme",
+  "bytes": 1341179,
+  "sha256": "73cfe104d83611da1e0e0fff2027d4ba8f9eb41c0fb06d7f9f7c6b8e104ffa22",
+  "assets": 15,
+  "preview": "dist/versions/rhythm-of-dessau/1.0.10/preview.webp",
+  "sourceDigest": "46ef42a1a9be1949657e4ff8150232a3dc20b5b1b94ab570346d7ee499725c68",
+  "publishedAt": "2026-09-14T00:10:14+08:00"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "sea-glass-morning",
+  "name": "Sea Glass Morning",
+  "version": "1.1.6",
+  "author": "Theme contributors",
+  "license": "All rights reserved",
+  "description": "Two surfer friends and their sandy dog walk back from the beach, laughing with boards at their sides. Candid lifestyle photography pairs aqua and coral casualwear with morning surf and blue-hour light.",
+  "tags": [
+    "photography",
+    "surf",
+    "friends",
+    "dog",
+    "beach"
+  ],
+  "package": "dist/versions/sea-glass-morning/1.1.6/theme.muqun-theme",
+  "bytes": 3059890,
+  "sha256": "06e75f50a0bdd8af969dd9430d297dafce9614893e257eda94740f78bfb4fb0f",
+  "assets": 19,
+  "preview": "dist/versions/sea-glass-morning/1.1.6/preview.webp",
+  "sourceDigest": "e2c97c82e0f745b335acbed9fe87c7dfce28f866d3a19424d112e681e9d6af70",
+  "publishedAt": "2026-10-12T00:45:48+08:00"
+}

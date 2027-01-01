@@ -1,0 +1,24 @@
+{
+  "id": "riso-matsuri",
+  "name": "Riso Matsuri",
+  "version": "1.1.1",
+  "author": "Muqun",
+  "license": "CC-BY-4.0",
+  "description": "A risograph summer festival in vermilion and ultramarine or night blue and lantern gold: two yukata companions pass a paper fan under a pennant cord and a small wind chime, with misregistered print edges and paper grain.",
+  "tags": [
+    "risograph",
+    "festival",
+    "yukata",
+    "summer",
+    "print",
+    "night"
+  ],
+  "package": "dist/versions/riso-matsuri/1.1.1/theme.muqun-theme",
+  "bytes": 1530129,
+  "sha256": "5b882e67bbc21b07ad439a72d3ae88357ddf7c22d5d94c0b8aa70fd3fba127b0",
+  "assets": 28,
+  "preview": "dist/versions/riso-matsuri/1.1.1/preview.webp",
+  "sourceDigest": "cc7da3e75646b2f3ca185192f6e65a5a0923aefa7e163ab2be6602c5c968c3bc",
+  "publishedAt": "2026-09-21T02:27:21+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

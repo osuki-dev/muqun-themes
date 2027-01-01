@@ -1,0 +1,29 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "firefly-heron",
+      "name": "Firefly Heron",
+      "version": "1.0.4",
+      "author": "Muqun",
+      "license": "CC0-1.0",
+      "description": "A silver heron spreads luminous wings above a hand-painted Japanese wetland. Ivory and jade daylight become charcoal-green and firefly gold at night, with independent transparent launch art and seven feather-inspired icons.",
+      "tags": [
+        "anime",
+        "wildlife",
+        "heron",
+        "fireflies",
+        "cinematic",
+        "nature"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/firefly-heron/1.0.4/theme.muqun-theme",
+      "bytes": 1353574,
+      "sha256": "531d7421431aa012e409f8c7d1122108e780acf544eb2b417a1ba3b4fd84269b",
+      "assets": 14,
+      "preview": "dist/versions/firefly-heron/1.0.4/preview.webp",
+      "sourceDigest": "343bcdb68e74cffad9181cfe77f4d38807c34480e8a9c1eee65c56acdc8b64fd",
+      "publishedAt": "2026-09-26T16:18:57+08:00"
+    }
+  ]
+}

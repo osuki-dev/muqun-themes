@@ -1,0 +1,24 @@
+{
+  "id": "acacia-afterglow",
+  "name": "Acacia Afterglow",
+  "version": "1.2.11",
+  "author": "Theme Collection",
+  "license": "All rights reserved",
+  "description": "A curious fox and tiny bird consult their trail map in a rich desert adventure, with warm daylight and lantern-lit night animation.",
+  "tags": [
+    "animation",
+    "cute",
+    "fox",
+    "bird",
+    "adventure",
+    "sand",
+    "teal"
+  ],
+  "package": "dist/versions/acacia-afterglow/1.2.11/theme.muqun-theme",
+  "bytes": 5804407,
+  "sha256": "e919fbbf050a8f4b434c7c301d0fe8c6ae9afd23e5efc5db899d3f88aa7d428e",
+  "assets": 25,
+  "preview": "dist/versions/acacia-afterglow/1.2.11/preview.webp",
+  "sourceDigest": "c0c799b22f771c375f350a1c1f122641e71799ec636c3e6349fd4a8b4c8299d0",
+  "publishedAt": "2026-09-14T01:11:10+08:00"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mist-above-alishan",
+  "name": "Mist above Alishan",
+  "version": "1.2.0",
+  "author": "Theme contributors",
+  "license": "All rights reserved",
+  "description": "A red heritage train waits at a misty Alishan tea-terrace platform while a hand offers a steaming cup of green tea. Sage and terracotta carry fresh morning mist into a lamp-lit blue hour.",
+  "tags": [
+    "anime",
+    "illustration",
+    "travel",
+    "tea",
+    "train",
+    "sage"
+  ],
+  "package": "dist/versions/mist-above-alishan/1.2.0/theme.muqun-theme",
+  "bytes": 881200,
+  "sha256": "2b79d2bec563c87580f655bb86ca89f7c2b251ef4179b02e36f9e4ef0b2c76f1",
+  "assets": 30,
+  "preview": "dist/versions/mist-above-alishan/1.2.0/preview.webp",
+  "sourceDigest": "9d731bd327ee4eb0e35d15f28bf0f59fa42d54a74fd299b303b3fca0ead347da",
+  "publishedAt": "2026-09-14T00:10:08+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

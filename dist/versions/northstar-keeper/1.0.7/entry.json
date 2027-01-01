@@ -1,0 +1,23 @@
+{
+  "id": "northstar-keeper",
+  "name": "Northstar Keeper",
+  "version": "1.0.7",
+  "author": "Independent Artists",
+  "license": "CC0-1.0",
+  "description": "A fox astronomer and tiny owl assistant share a brass telescope beneath gold constellations. Dusty pink twilight gives way to a layered midnight star field.",
+  "tags": [
+    "storybook",
+    "fox",
+    "owl",
+    "celestial",
+    "cute"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/northstar-keeper/1.0.7/theme.muqun-theme",
+  "bytes": 3038331,
+  "sha256": "743059b1c31405d2684b054226ad281d87c08ebdab36fa5ad9f27091805a7c9a",
+  "assets": 15,
+  "preview": "dist/versions/northstar-keeper/1.0.7/preview.webp",
+  "sourceDigest": "32f31853274a73824122e2069023cf8ee8035d3d189601026d6b9909485765c6",
+  "publishedAt": "2026-09-26T17:46:01+08:00"
+}

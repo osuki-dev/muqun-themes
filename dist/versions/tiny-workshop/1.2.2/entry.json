@@ -1,0 +1,24 @@
+{
+  "id": "tiny-workshop",
+  "name": "Tiny Workshop",
+  "version": "1.2.2",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "A mechanic and a small repair mecha tune a coral bicycle. Phone layouts use a complete miniature header scene; wide layouts show the repair group below the title in daylight and warm evening light.",
+  "tags": [
+    "anime",
+    "mecha",
+    "workshop",
+    "coral",
+    "cycle",
+    "editorial"
+  ],
+  "package": "dist/versions/tiny-workshop/1.2.2/theme.muqun-theme",
+  "bytes": 1035797,
+  "sha256": "516edf48ddf3b422afd88dbd2d6439dbfd8a82bd350f4d497a2bb642cc8a5c3e",
+  "assets": 28,
+  "preview": "dist/versions/tiny-workshop/1.2.2/preview.webp",
+  "sourceDigest": "854996ec13e99dd34192dd2c208b9f00a0a13c20e54e7ee5e3c9e1ceeda1e6f3",
+  "publishedAt": "2026-09-14T08:07:17+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

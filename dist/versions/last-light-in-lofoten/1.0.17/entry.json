@@ -1,0 +1,22 @@
+{
+  "id": "last-light-in-lofoten",
+  "name": "Last Light in Lofoten",
+  "version": "1.0.17",
+  "author": "Theme contributors",
+  "license": "All rights reserved",
+  "description": "A quiet thermos break on a rocky Lofoten shore, captured in cinematic outdoor photography. Burgundy fleece and cream wool meet steel-blue water, sunset and cabin-lit evening.",
+  "tags": [
+    "photography",
+    "outdoor",
+    "lofoten",
+    "cozy",
+    "burgundy"
+  ],
+  "package": "dist/versions/last-light-in-lofoten/1.0.17/theme.muqun-theme",
+  "bytes": 2997984,
+  "sha256": "d37e8b2ad3fa687b86747a0488166d61c20b68d1fe5d7d9ed16b8980f9c55fbb",
+  "assets": 13,
+  "preview": "dist/versions/last-light-in-lofoten/1.0.17/preview.webp",
+  "sourceDigest": "47cf6817acb29440f15d86759487c5e0fa7f7094b03902625da8c627f716a856",
+  "publishedAt": "2026-09-14T01:10:51+08:00"
+}

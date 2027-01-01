@@ -1,0 +1,23 @@
+{
+  "id": "sakura-in-passing",
+  "name": "Sakura, in Passing",
+  "version": "1.2.7",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "A chestnut-haired city cyclist and a complete cream bicycle, with a windblown scarf, rose paper and plum nights. The wide, low composition leaves a generous reading field above.",
+  "tags": [
+    "anime",
+    "cycling",
+    "sakura",
+    "editorial",
+    "borderless"
+  ],
+  "package": "dist/versions/sakura-in-passing/1.2.7/theme.muqun-theme",
+  "bytes": 613548,
+  "sha256": "20e87173d972ba15704c88741cbc2879cd9dadfe92cbd42c88a635bcfd7b7f98",
+  "assets": 22,
+  "preview": "dist/versions/sakura-in-passing/1.2.7/preview.webp",
+  "sourceDigest": "eaec5ae223d6f9cf0bc5fddf157664e8fe1820e295f19ee04e736c0beb215a78",
+  "publishedAt": "2026-09-14T00:10:17+08:00",
+  "updatedAt": "2026-12-29T17:57:07+08:00"
+}

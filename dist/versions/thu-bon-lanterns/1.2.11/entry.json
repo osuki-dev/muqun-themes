@@ -1,0 +1,22 @@
+{
+  "id": "thu-bon-lanterns",
+  "name": "Lanterns on the Thu Bon",
+  "version": "1.2.11",
+  "author": "Theme contributors",
+  "license": "All rights reserved",
+  "description": "Two friends arrange flowers beside a riverside bicycle beneath golden lanterns. Peach and indigo summer clothes, warm editorial illustration and a lively riverside neighborhood glow from day into evening.",
+  "tags": [
+    "illustration",
+    "friends",
+    "flowers",
+    "lanterns",
+    "summer"
+  ],
+  "package": "dist/versions/thu-bon-lanterns/1.2.11/theme.muqun-theme",
+  "bytes": 3415079,
+  "sha256": "98b25bf877870bdb9a3092aff092628ab720613e487958d8a420ceb4bacf17fa",
+  "assets": 16,
+  "preview": "dist/versions/thu-bon-lanterns/1.2.11/preview.webp",
+  "sourceDigest": "b6173c036238091934dec4afee17f19b31e11639dc5fb816f8fcdeefa0a94e2e",
+  "publishedAt": "2026-09-13T23:50:44+08:00"
+}

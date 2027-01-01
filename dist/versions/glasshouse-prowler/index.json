@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "glasshouse-prowler",
+      "name": "Glasshouse Prowler",
+      "version": "1.0.8",
+      "author": "Independent Artists",
+      "license": "CC0-1.0",
+      "description": "A mischievous charcoal cat and cream rabbit tend a greenhouse sprout together. Plush animated characters, lime gardening gloves and leafy morning or lamplit evening surroundings.",
+      "tags": [
+        "cute",
+        "animation",
+        "cat",
+        "rabbit",
+        "garden"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/glasshouse-prowler/1.0.8/theme.muqun-theme",
+      "bytes": 2922697,
+      "sha256": "b51e16177069968728f942c3ce21cda31444456482ecc0e72e9d97489f6722c3",
+      "assets": 17,
+      "preview": "dist/versions/glasshouse-prowler/1.0.8/preview.webp",
+      "sourceDigest": "b7df378019d302fd146f9105e65c5ce65d1bc0489db53107a089c4fe7862b588",
+      "publishedAt": "2026-09-26T16:18:57+08:00"
+    }
+  ]
+}

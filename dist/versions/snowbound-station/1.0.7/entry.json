@@ -1,0 +1,23 @@
+{
+  "id": "snowbound-station",
+  "name": "Snowbound Station",
+  "version": "1.0.7",
+  "author": "Theme contributors",
+  "license": "CC-BY-4.0",
+  "description": "Two winter friends share a cranberry scarf beside a snowy station bench. Romantic webtoon drawing, navy and ivory coats, and warm station lights make a gentle daylight and evening pair.",
+  "tags": [
+    "webtoon",
+    "winter",
+    "friends",
+    "romance",
+    "snow"
+  ],
+  "minAppVersion": "3.1.0",
+  "package": "dist/versions/snowbound-station/1.0.7/theme.muqun-theme",
+  "bytes": 3239094,
+  "sha256": "55af5b5f3630f51dc39d55c288e255d6f1221ae89a0776bd35c976eec3a2ceef",
+  "assets": 24,
+  "preview": "dist/versions/snowbound-station/1.0.7/preview.webp",
+  "sourceDigest": "9a8c6caa1ef54a6d7e36f1c7451e3b1e74b839a7b4b1e7973d96724f1c68591d",
+  "publishedAt": "2026-10-10T21:32:00+08:00"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "brasswing-skies",
+  "name": "Brasswing Skies",
+  "version": "1.1.1",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "A collectible brushed-brass, stitched-leather and enamel miniature airfield: a raccoon aviator and a small maintenance drone look at each other on a riveted brass ledge, with glowing runway edge lights, layered cirrus clouds and separate phone and wide day/night compositions.",
+  "tags": [
+    "brass",
+    "aviation",
+    "raccoon",
+    "miniature",
+    "collectible",
+    "steampunk"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/brasswing-skies/1.1.1/theme.muqun-theme",
+  "bytes": 1129633,
+  "sha256": "547b7955c23e01bcd81b13168d62ccc2616a5fc9a7976150031a34b35e798a69",
+  "assets": 28,
+  "preview": "dist/versions/brasswing-skies/1.1.1/preview.webp",
+  "sourceDigest": "328bf76eb974eb0dc4de50b748a3f245503ea042c6fbfd5e9171fe2d89a1d8c3",
+  "publishedAt": "2026-09-26T17:46:01+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

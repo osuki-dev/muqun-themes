@@ -1,0 +1,85 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "sanyang-kaitai",
+      "name": "五羊开泰",
+      "version": "1.2.0",
+      "author": "Muqun Theme Collection",
+      "license": "CC0-1.0",
+      "description": "Five joyful little lambs celebrate among crimson silk, golden clouds and festive gifts. A close-up red-envelope lamb anchors the rich portrait scene.",
+      "tags": [
+        "lunar-new-year",
+        "spring-festival",
+        "lamb",
+        "cute",
+        "red",
+        "gold",
+        "festive",
+        "cozy"
+      ],
+      "package": "dist/versions/sanyang-kaitai/1.2.0/theme.muqun-theme",
+      "bytes": 1023923,
+      "sha256": "b1886bd363156fc5922358caa27ebf675ebb19930529989c2b4783e72a0c82c5",
+      "assets": 29,
+      "preview": "dist/versions/sanyang-kaitai/1.2.0/preview.webp",
+      "sourceDigest": "8a2f8266e66b9668565a23099c88f5a31f8312592096397ffe30ee4f9e123546",
+      "publishedAt": "2027-01-01T14:52:39+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "sanyang-kaitai",
+      "name": "Lucky Little Lamb",
+      "version": "1.1.0",
+      "author": "Muqun Theme Collection",
+      "license": "CC0-1.0",
+      "description": "A little cloud of wool, a lucky red envelope and a golden bell. Celebrate the Year of the Sheep with scarlet lanterns, milk-white mornings and rich crimson nights.",
+      "tags": [
+        "lunar-new-year",
+        "spring-festival",
+        "lamb",
+        "cute",
+        "red",
+        "gold",
+        "festive",
+        "cozy"
+      ],
+      "package": "dist/versions/sanyang-kaitai/1.1.0/theme.muqun-theme",
+      "bytes": 429942,
+      "sha256": "050c71d56e676c457a305ef8f5b28b8bfc402e4014b8b37e56606d122708b4fd",
+      "assets": 28,
+      "preview": "dist/versions/sanyang-kaitai/1.1.0/preview.webp",
+      "sourceDigest": "189acc52f67a332c54a7770b9e0cf6ae3e2cfa95d10c0e7191a205e6d0e1bdec",
+      "publishedAt": "2027-01-01T14:52:39+08:00",
+      "updatedAt": "2027-01-01T16:10:36+08:00"
+    },
+    {
+      "id": "sanyang-kaitai",
+      "name": "三阳开泰",
+      "version": "1.0.0",
+      "author": "Muqun Theme Collection",
+      "license": "CC0-1.0",
+      "description": "原创剪纸拼贴风格的羊年春节主题：奶油纸白与暖墨暗红之间，一只盘角小羊带着朱红灯笼、金箔祥云与梅枝，送上「三阳开泰」的新春祝福。",
+      "tags": [
+        "new-year",
+        "lunar-new-year",
+        "year-of-the-sheep",
+        "paper-cut",
+        "collage",
+        "folk-art",
+        "vermilion",
+        "gold",
+        "festive",
+        "warm"
+      ],
+      "package": "dist/versions/sanyang-kaitai/1.0.0/theme.muqun-theme",
+      "bytes": 1393843,
+      "sha256": "7609ef1cf56e12ac581e462ac32e9bdbd03f2909d615152ad48a8d4cffda9d82",
+      "assets": 4,
+      "preview": "dist/versions/sanyang-kaitai/1.0.0/preview.webp",
+      "sourceDigest": "a459054bb14de8188f5c090f12b3ef64244a621e02e880aae5a99e512838741f",
+      "publishedAt": "2027-01-01T14:52:39+08:00",
+      "updatedAt": "2027-01-01T14:52:39+08:00"
+    }
+  ]
+}

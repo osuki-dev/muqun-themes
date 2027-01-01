@@ -1,0 +1,24 @@
+{
+  "id": "velvet-signal",
+  "name": "Velvet Signal",
+  "version": "1.0.5",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "Noir dispatch: plum detective tailoring and copper night accents; architectural ink becomes atmosphere, not a second content layer. Borderless Home composition shared by phone and desktop.",
+  "tags": [
+    "comic",
+    "noir",
+    "art-deco",
+    "detective",
+    "plum",
+    "borderless"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/velvet-signal/1.0.5/theme.muqun-theme",
+  "bytes": 1046846,
+  "sha256": "40b947469f55618c2ca3b429f527310a1dfc1cc2e0e66668469e1722713df926",
+  "assets": 16,
+  "preview": "dist/versions/velvet-signal/1.0.5/preview.webp",
+  "sourceDigest": "a168bf36d295398316253cea086c1b2b8ef4e0f40592f06f32e82606ef8ef845",
+  "publishedAt": "2026-09-26T17:46:01+08:00"
+}

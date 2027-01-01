@@ -1,0 +1,23 @@
+{
+  "id": "spore-protocol",
+  "name": "Spore Protocol",
+  "version": "1.2.5",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "A modern botanical anime explorer on a quiet lichen path, with natural periwinkle mushrooms, restrained forest-ink surfaces and a separate transparent startup portrait.",
+  "tags": [
+    "anime",
+    "botanical",
+    "lichen",
+    "periwinkle",
+    "explorer",
+    "editorial"
+  ],
+  "package": "dist/versions/spore-protocol/1.2.5/theme.muqun-theme",
+  "bytes": 1619000,
+  "sha256": "843c41c7ceded74fe30df8afab89a986347e7b287b35bf10ff3d00fb5b694074",
+  "assets": 27,
+  "preview": "dist/versions/spore-protocol/1.2.5/preview.webp",
+  "sourceDigest": "7df8cf4005ee6c226ef0353470fb5f80d08022511a399b8cd6b404d01208e8db",
+  "publishedAt": "2026-09-14T09:31:15+08:00"
+}

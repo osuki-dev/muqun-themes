@@ -1,0 +1,27 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "fern-and-fiord",
+      "name": "Fern and Fiord",
+      "version": "1.1.13",
+      "author": "Theme contributors",
+      "license": "All rights reserved",
+      "description": "An otter parent and small companion discover a shell on a fern-lined fjord shore. Butter-yellow raincoats and expressive animated characters bring warmth to daylight and evening landscapes.",
+      "tags": [
+        "animation",
+        "otters",
+        "cute",
+        "fjord",
+        "friends"
+      ],
+      "package": "dist/versions/fern-and-fiord/1.1.13/theme.muqun-theme",
+      "bytes": 3375703,
+      "sha256": "63b9b4937c1b095637df07b8fe32091acb52959a22f8332c95e51752b4e8c1eb",
+      "assets": 19,
+      "preview": "dist/versions/fern-and-fiord/1.1.13/preview.webp",
+      "sourceDigest": "6417601b79a752d53c0e2badbed0bb672eacd4a3b1f361ce3916cf077327755d",
+      "publishedAt": "2026-09-14T01:11:03+08:00"
+    }
+  ]
+}

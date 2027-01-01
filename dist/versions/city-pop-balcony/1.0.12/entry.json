@@ -1,0 +1,22 @@
+{
+  "id": "city-pop-balcony",
+  "name": "シティポップ・バルコニー",
+  "version": "1.0.12",
+  "author": "Theme Collection",
+  "license": "CC-BY-4.0",
+  "description": "Two adult musicians trade cues across keyboard and bass on a peach and teal harbor balcony, rendered as a retro city-pop illustration.",
+  "tags": [
+    "retro",
+    "music",
+    "illustration",
+    "friends",
+    "teal"
+  ],
+  "package": "dist/versions/city-pop-balcony/1.0.12/theme.muqun-theme",
+  "bytes": 9020680,
+  "sha256": "c8e5d1972d3426161438fb68ea303cfd27eb82a3b3353f69f856d64108a7f403",
+  "assets": 14,
+  "preview": "dist/versions/city-pop-balcony/1.0.12/preview.webp",
+  "sourceDigest": "ee7e57bdbdc4186c639baf5f0fdf339dffd3297fa101943fe8d2fc0585564331",
+  "publishedAt": "2026-09-21T02:27:21+08:00"
+}

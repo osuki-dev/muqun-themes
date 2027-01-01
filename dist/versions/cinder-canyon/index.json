@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "cinder-canyon",
+      "name": "Cinder Canyon",
+      "version": "1.0.9",
+      "author": "Independent Artists",
+      "license": "CC0-1.0",
+      "description": "Two motocross friends check a helmet at a canyon stop. Bold action-comic linework, orange riding gear and warm sandstone shift into charcoal moonlight.",
+      "tags": [
+        "comic",
+        "sport",
+        "canyon",
+        "orange",
+        "friends"
+      ],
+      "minAppVersion": "3.0.0",
+      "package": "dist/versions/cinder-canyon/1.0.9/theme.muqun-theme",
+      "bytes": 4388337,
+      "sha256": "b383a773663567842af297ad05d625712822e4c9c24baddc2e89f2a756ccd730",
+      "assets": 17,
+      "preview": "dist/versions/cinder-canyon/1.0.9/preview.webp",
+      "sourceDigest": "74e0bfd449d916fb8c4bc3d3a7b17c3001dd33cb814c6fb50a6550e318336642",
+      "publishedAt": "2026-09-26T17:46:01+08:00"
+    }
+  ]
+}

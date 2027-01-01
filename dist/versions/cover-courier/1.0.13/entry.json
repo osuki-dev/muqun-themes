@@ -1,0 +1,22 @@
+{
+  "id": "cover-courier",
+  "name": "Cover Courier",
+  "version": "1.0.13",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "Railway dispatch: black ink and vermilion courier silhouette over faint railway paper, with unobstructed work controls. Borderless Home composition shared by phone and desktop.",
+  "tags": [
+    "editorial",
+    "anime",
+    "paper",
+    "night",
+    "borderless"
+  ],
+  "package": "dist/versions/cover-courier/1.0.13/theme.muqun-theme",
+  "bytes": 1934695,
+  "sha256": "2ba01e9ccf13396413b296e42c7ee3a83116f9d505554022180f5c06e66f5f8a",
+  "assets": 16,
+  "preview": "dist/versions/cover-courier/1.0.13/preview.webp",
+  "sourceDigest": "67f17194fec75b152f738c090365d8629445f0e308eee25b194190379b4e35ab",
+  "publishedAt": "2026-09-22T13:58:23+08:00"
+}

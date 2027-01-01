@@ -1,0 +1,23 @@
+{
+  "id": "brasswing-skies",
+  "name": "Brasswing Skies",
+  "version": "1.0.3",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "A confident raccoon aviator and monumental brass airship harbor, illustrated in an original Western hand-drawn animation style. Warm daylight and lantern-lit charcoal, independent transparent launch vignettes, and seven bespoke airframe glyphs.",
+  "tags": [
+    "animation",
+    "raccoon",
+    "aviation",
+    "brass",
+    "cinematic"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/brasswing-skies/1.0.3/theme.muqun-theme",
+  "bytes": 1198050,
+  "sha256": "b41fbcc8a4ab4c174abb0180b02e9ba95efa2403d8780369e6e5dee1f2080dae",
+  "assets": 16,
+  "preview": "dist/versions/brasswing-skies/1.0.3/preview.webp",
+  "sourceDigest": "2f91b597498f8447bde100f18b11859abed2ba23a7922953bf3f9f4413152e7c",
+  "publishedAt": "2026-09-26T17:46:01+08:00"
+}

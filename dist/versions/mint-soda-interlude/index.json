@@ -1,0 +1,26 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "mint-soda-interlude",
+      "name": "Mint Soda Interlude",
+      "version": "1.0.8",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "description": "Two friends share soda at a mint cafe table. Bubbly Korean pop illustration with lemon, pink and cozy evening lamps.",
+      "tags": [
+        "illustration",
+        "cafe",
+        "friends",
+        "pop"
+      ],
+      "package": "dist/versions/mint-soda-interlude/1.0.8/theme.muqun-theme",
+      "bytes": 2010648,
+      "sha256": "a3875a7a91a6a09daed7cfb5d6689a2728086aaf6a4873bc216340202abbee39",
+      "assets": 26,
+      "preview": "dist/versions/mint-soda-interlude/1.0.8/preview.webp",
+      "sourceDigest": "12ecec5ebd2cee22d6630cd18628be63c355670d360084f4b9fdc752bb2384bb",
+      "publishedAt": "2026-10-10T21:32:00+08:00"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "reef-reverie",
+  "name": "Reef Reverie",
+  "version": "1.0.6",
+  "author": "Independent Artists",
+  "license": "CC0-1.0",
+  "description": "A coral octopus offers a pearly shell to a turquoise fish. Rounded aquatic pop shapes flow from sunlit aqua water into luminous deep teal.",
+  "tags": [
+    "pop",
+    "cute",
+    "reef",
+    "aqua",
+    "mascot"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/reef-reverie/1.0.6/theme.muqun-theme",
+  "bytes": 1747248,
+  "sha256": "881ad7162bd6a52df236840de02dfce890798f284b9d986aba0503f07ac05a76",
+  "assets": 15,
+  "preview": "dist/versions/reef-reverie/1.0.6/preview.webp",
+  "sourceDigest": "63971e63c670bf60a3d60651cec265291472edb8606a8422847daeb314800272",
+  "publishedAt": "2026-09-26T16:18:57+08:00"
+}

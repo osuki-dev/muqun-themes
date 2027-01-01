@@ -1,0 +1,25 @@
+{
+  "id": "soft-machines",
+  "name": "Soft Machines",
+  "version": "1.2.1",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "Pearl-white translucent resin and smoky violet. An original anime assembly mecha with floating shell plates, glowing core and champagne-gold latches, with light and dark studio backgrounds and a complete theme kit.",
+  "tags": [
+    "soft",
+    "pastel",
+    "mint",
+    "lilac",
+    "mecha",
+    "anime",
+    "sculpture"
+  ],
+  "package": "dist/versions/soft-machines/1.2.1/theme.muqun-theme",
+  "bytes": 976044,
+  "sha256": "aef13ceaa3ca1f362968d5e3d3de1914d3390fbc3d1d43877c9de4430258cece",
+  "assets": 29,
+  "preview": "dist/versions/soft-machines/1.2.1/preview.webp",
+  "sourceDigest": "63b3166c502f8372b12b747ad5f34e68318caafff926825051e49f583a31a8a2",
+  "publishedAt": "2026-09-14T08:07:10+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

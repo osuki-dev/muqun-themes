@@ -1,0 +1,26 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "aperture-afterhours",
+      "name": "Aperture Afterhours",
+      "version": "1.1.10",
+      "author": "Theme Collection",
+      "license": "All rights reserved",
+      "description": "A cinematic fashion portrait of an adult woman in a charcoal suit, seated in a rain-lit studio with silver and amber light.",
+      "tags": [
+        "fashion",
+        "photography",
+        "graphite",
+        "rain"
+      ],
+      "package": "dist/versions/aperture-afterhours/1.1.10/theme.muqun-theme",
+      "bytes": 8858960,
+      "sha256": "5cc3013a4b10eab01b5c480e7479e0dcefa52c6b6d0175b7db4638dc9b4af883",
+      "assets": 16,
+      "preview": "dist/versions/aperture-afterhours/1.1.10/preview.webp",
+      "sourceDigest": "6e0822f879f12be54440268a2dc54ff760af8364d71b851fb892d05d2bf02da4",
+      "publishedAt": "2026-09-14T10:48:05+08:00"
+    }
+  ]
+}

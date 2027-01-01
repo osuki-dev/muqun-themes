@@ -1,0 +1,24 @@
+{
+  "id": "rhythm-of-dessau",
+  "name": "Rhythm of Dessau",
+  "version": "1.1.0",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "A Bauhaus architectural maquette in warm white paper, frosted glass and steel tube: cantilevered blocks with crisp cast shadows, a frosted window grid with warm inner glow, stepped paper terraces and one glossy vermilion ball, in separate phone and wide day/night compositions.",
+  "tags": [
+    "bauhaus",
+    "architecture",
+    "paper",
+    "frosted-glass",
+    "minimal",
+    "vermilion"
+  ],
+  "package": "dist/versions/rhythm-of-dessau/1.1.0/theme.muqun-theme",
+  "bytes": 485138,
+  "sha256": "8ec15f918e1ab5f02095496e4d7fd0f951593268d43beca77ba9034950e44c65",
+  "assets": 28,
+  "preview": "dist/versions/rhythm-of-dessau/1.1.0/preview.webp",
+  "sourceDigest": "257cff1ecca887ec1a21bfaaa7f7d319413281b86879ec6140f530f4ba2c3fe3",
+  "publishedAt": "2026-09-14T00:10:14+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

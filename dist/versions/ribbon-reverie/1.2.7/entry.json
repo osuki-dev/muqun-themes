@@ -1,0 +1,21 @@
+{
+  "id": "ribbon-reverie",
+  "name": "Ribbon Reverie",
+  "version": "1.2.7",
+  "author": "Community",
+  "license": "CC-BY-4.0",
+  "description": "A copper-bobbed woman glances back as her cream skirt catches the breeze. Romantic fashion anime with a rose bomber and floral station platform.",
+  "tags": [
+    "anime",
+    "romance",
+    "fashion",
+    "spring"
+  ],
+  "package": "dist/versions/ribbon-reverie/1.2.7/theme.muqun-theme",
+  "bytes": 2325750,
+  "sha256": "0637a72f4c555ebb6228dae962dd696d62ddd7f54ac201c05cbd89fa9c062e43",
+  "assets": 24,
+  "preview": "dist/versions/ribbon-reverie/1.2.7/preview.webp",
+  "sourceDigest": "f31e4c30b5744aa16e4ecbf42b4b913588e5267b3f7194c0741334c0305c1458",
+  "publishedAt": "2026-09-14T09:06:30+08:00"
+}

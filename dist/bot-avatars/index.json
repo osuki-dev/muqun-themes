@@ -1,0 +1,226 @@
+{
+  "format": "muqun-bot-avatar-index",
+  "schemaVersion": 1,
+  "avatars": [
+    {
+      "id": "home",
+      "name": "Night Cat",
+      "version": "1.0.0",
+      "path": "home/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 140826,
+      "sha256": "aa78ace3011a0b8d7d36658144548c8476c7fe841985bd4c749a5cd9b7d8d06b",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "work",
+      "name": "Courier",
+      "version": "1.0.0",
+      "path": "work/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 251228,
+      "sha256": "316d33fa234e0f0602fa9b72637ef501a429b540e4e55ce1e8b9ebfeb078e127",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "docs",
+      "name": "Paper Crane",
+      "version": "1.0.0",
+      "path": "docs/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 182724,
+      "sha256": "417ca23083d8baad03b077b12eb2fbd8f30d73f77487d5818fbf5b42150030cf",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "reviewer",
+      "name": "Mirror",
+      "version": "1.0.0",
+      "path": "reviewer/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 199442,
+      "sha256": "0880a6c96d634cfbdfa57165329a385227262123f7f35ff555c25a486cde587d",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "tester",
+      "name": "Capsule",
+      "version": "1.0.0",
+      "path": "tester/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 142340,
+      "sha256": "b192859271b49281718092e4760a6abeca293a15a95de4a75fee90b87c4a7577",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "tape-fox",
+      "name": "Tape Fox",
+      "version": "1.0.0",
+      "path": "tape-fox/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 300396,
+      "sha256": "7435752ee9042481ed12d3bccd7ec7d5d22f8a969ce23a97cdff12f869f7018d",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "jelly",
+      "name": "Jelly",
+      "version": "1.0.0",
+      "path": "jelly/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 318390,
+      "sha256": "9c79c44896f2d3f3237a9e7afbcd4c791404a559956e3b84f2e5648619a0facf",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "raven",
+      "name": "Raven",
+      "version": "1.0.0",
+      "path": "raven/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 249966,
+      "sha256": "1ca1a91765c769c28119c40ea24cd14fcf170435fc560198ed16739e0d38fd33",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "version": "1.0.0",
+      "path": "ghost/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 269174,
+      "sha256": "2e2300760a204797ee3314be2cf702c80a7ca630d1e0465f3eab1c6b4ae1af78",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "satellite-rabbit",
+      "name": "Satellite Rabbit",
+      "version": "1.0.0",
+      "path": "satellite-rabbit/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 267790,
+      "sha256": "87e8ee62cd6ff7027b335d3116d9d4c31f299d534d982353de2a6375b8933e5e",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "ceramic-dragon",
+      "name": "Ceramic Dragon",
+      "version": "1.0.0",
+      "path": "ceramic-dragon/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 241872,
+      "sha256": "58f00e16d97081cce5582792e2f79fbb87730f5728ea7430a8b44f077571fcd3",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "brass-octopus",
+      "name": "Brass Octopus",
+      "version": "1.0.0",
+      "path": "brass-octopus/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 247538,
+      "sha256": "aa700e57919cf8bff7fbc33230f0eebef950e0ae4891fa43015a0355e5e87d19",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "quartz-beetle",
+      "name": "Quartz Beetle",
+      "version": "1.0.0",
+      "path": "quartz-beetle/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 225286,
+      "sha256": "c2656b2985fccc91f6e9535bc2706b770afd564c700e87a5298fa7ed958e54e8",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "cyan-pilot",
+      "name": "Cyan Pilot",
+      "version": "1.0.0",
+      "path": "cyan-pilot/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 240402,
+      "sha256": "974f1fd52fa03baecbed411fb724760e3bc2bc8319eeb6eb9ba7c844939d9afe",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "ember-engineer",
+      "name": "Ember Engineer",
+      "version": "1.0.0",
+      "path": "ember-engineer/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 227144,
+      "sha256": "5243e9b09e53264d10446de1359c86f0bd56686590fb4280141b3cd0127b61a8",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "red-panda-dj",
+      "name": "Red Panda DJ",
+      "version": "1.0.0",
+      "path": "red-panda-dj/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 228220,
+      "sha256": "a31a2ab276f93b6c875586adcd84ca515a0975e6d577b5714cd00552f2db30dd",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "clockwork-moth",
+      "name": "Clockwork Moth",
+      "version": "1.0.0",
+      "path": "clockwork-moth/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 258746,
+      "sha256": "d842eed8581520c367a5a9bf2ba37f1a808fa7e05c87ea5f575b249e6aab50be",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "koi-courier",
+      "name": "Koi Courier",
+      "version": "1.0.0",
+      "path": "koi-courier/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 250930,
+      "sha256": "40f21b49abab8afd38948e1ff5b0ad02ce955a90407f40297cb4c5fb5b28a50c",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "cassette-knight",
+      "name": "Cassette Knight",
+      "version": "1.0.0",
+      "path": "cassette-knight/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 185078,
+      "sha256": "bb3be507f6cdc40e069baf9d2cfbdfc196ab72f1ae51d0bc69749836e67ed416",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "orchid-oracle",
+      "name": "Orchid Oracle",
+      "version": "1.0.0",
+      "path": "orchid-oracle/1.0.0.webp",
+      "mime": "image/webp",
+      "bytes": 234348,
+      "sha256": "9e439b9dfc355240d255fc364bd99a175c60bcd27989efd2993a09da2ad5a8ed",
+      "width": 512,
+      "height": 512
+    }
+  ]
+}

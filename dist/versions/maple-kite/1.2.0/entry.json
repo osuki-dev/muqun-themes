@@ -1,0 +1,25 @@
+{
+  "id": "maple-kite",
+  "name": "Maple Kite",
+  "version": "1.2.0",
+  "author": "Theme contributors",
+  "license": "CC0-1.0",
+  "description": "A red diamond kite pulls a diagonal across an autumn maple riverside path while a cream puppy leaps after a falling leaf. Warm afternoon turns into lamp-lit dusk with glowing lanterns.",
+  "tags": [
+    "anime",
+    "autumn",
+    "maple",
+    "kite",
+    "dog",
+    "street"
+  ],
+  "minAppVersion": "3.0.0",
+  "package": "dist/versions/maple-kite/1.2.0/theme.muqun-theme",
+  "bytes": 1906793,
+  "sha256": "dc8ec0530a690b83733c0b8a2b293f22dfe0c63b7c210a90702ed317b9467235",
+  "assets": 30,
+  "preview": "dist/versions/maple-kite/1.2.0/preview.webp",
+  "sourceDigest": "9a15c62acb2bc3ba5aac38692cb21ae81bb4fa5d3cd8cdac78f780921e5a08c0",
+  "publishedAt": "2026-09-26T16:18:57+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

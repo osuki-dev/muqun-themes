@@ -1,0 +1,21 @@
+{
+  "id": "cloud-post-office",
+  "name": "Cloud Post Office",
+  "version": "1.2.11",
+  "author": "Community",
+  "license": "All rights reserved",
+  "description": "A round postal bird delivers a peach envelope to a fluffy cloud-cat. Soft 3D animation in powder blue, peach and cloud white.",
+  "tags": [
+    "mascot",
+    "cloud",
+    "cute",
+    "animation"
+  ],
+  "package": "dist/versions/cloud-post-office/1.2.11/theme.muqun-theme",
+  "bytes": 1159682,
+  "sha256": "c7b226861b4d3196cc2c24497c4cdf9c5633acc2038febb8cb8d04583ab4d75b",
+  "assets": 16,
+  "preview": "dist/versions/cloud-post-office/1.2.11/preview.webp",
+  "sourceDigest": "a40ea3f1521eeca710fa4cd104e8f7776507b99d7d60f7f419816599d428a097",
+  "publishedAt": "2026-09-13T23:50:38+08:00"
+}

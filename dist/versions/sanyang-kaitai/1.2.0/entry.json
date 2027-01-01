@@ -1,0 +1,26 @@
+{
+  "id": "sanyang-kaitai",
+  "name": "五羊开泰",
+  "version": "1.2.0",
+  "author": "Muqun Theme Collection",
+  "license": "CC0-1.0",
+  "description": "Five joyful little lambs celebrate among crimson silk, golden clouds and festive gifts. A close-up red-envelope lamb anchors the rich portrait scene.",
+  "tags": [
+    "lunar-new-year",
+    "spring-festival",
+    "lamb",
+    "cute",
+    "red",
+    "gold",
+    "festive",
+    "cozy"
+  ],
+  "package": "dist/versions/sanyang-kaitai/1.2.0/theme.muqun-theme",
+  "bytes": 1023923,
+  "sha256": "b1886bd363156fc5922358caa27ebf675ebb19930529989c2b4783e72a0c82c5",
+  "assets": 29,
+  "preview": "dist/versions/sanyang-kaitai/1.2.0/preview.webp",
+  "sourceDigest": "8a2f8266e66b9668565a23099c88f5a31f8312592096397ffe30ee4f9e123546",
+  "publishedAt": "2027-01-01T14:52:39+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

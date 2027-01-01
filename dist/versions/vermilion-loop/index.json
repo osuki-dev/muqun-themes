@@ -1,0 +1,52 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "vermilion-loop",
+      "name": "Vermilion Loop",
+      "version": "1.0.2",
+      "author": "Muqun",
+      "license": "CC0-1.0",
+      "description": "The original red-haired courier, now complete from goggles to red-trimmed boots. Vermilion racing stripes, cream paper and ink-black nights form a confident borderless editorial composition.",
+      "tags": [
+        "anime",
+        "punk",
+        "courier",
+        "borderless",
+        "light",
+        "dark"
+      ],
+      "package": "dist/versions/vermilion-loop/1.0.2/theme.muqun-theme",
+      "bytes": 680802,
+      "sha256": "8d4352f7992690db5238f181771854dac0c5c84c5d989fe0b29759d9b54b4e12",
+      "assets": 22,
+      "preview": "dist/versions/vermilion-loop/1.0.2/preview.webp",
+      "sourceDigest": "843111083b92a9179cd43831ba420aa4b2c673fb268a1f26da3d2117f04f670a",
+      "publishedAt": "2026-12-29T13:19:50+08:00",
+      "updatedAt": "2026-12-29T18:02:02+08:00"
+    },
+    {
+      "id": "vermilion-loop",
+      "name": "Vermilion Loop",
+      "version": "1.0.0",
+      "author": "Muqun",
+      "license": "CC0-1.0",
+      "description": "Original punk courier illustration with borderless editorial ink, paired light and dark palettes, and shared mobile/desktop artwork.",
+      "tags": [
+        "anime",
+        "punk",
+        "courier",
+        "borderless",
+        "light",
+        "dark"
+      ],
+      "package": "dist/versions/vermilion-loop/1.0.0/theme.muqun-theme",
+      "bytes": 907251,
+      "sha256": "f02f0c209679b196813bbdcca58488a1680283712feb3af5f4d5b76f5bbdbdc0",
+      "assets": 3,
+      "preview": "dist/versions/vermilion-loop/1.0.0/preview.webp",
+      "sourceDigest": "a1408e69a7af948d85956be22b5211043cafe0964b72ad3c3668660b9b66a251",
+      "publishedAt": "2026-12-29T13:19:50+08:00"
+    }
+  ]
+}

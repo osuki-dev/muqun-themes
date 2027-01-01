@@ -1,0 +1,24 @@
+{
+  "id": "urban-sentinel",
+  "name": "Urban Sentinel",
+  "version": "1.0.13",
+  "author": "Community",
+  "license": "CC0-1.0",
+  "description": "An ash-haired urban mechanic with olive workwear, orange utility details and a steady sideward gaze. The complete standing figure and open sage surfaces create a confident industrial composition.",
+  "tags": [
+    "anime",
+    "industrial",
+    "mechanic",
+    "olive",
+    "orange",
+    "borderless"
+  ],
+  "package": "dist/versions/urban-sentinel/1.0.13/theme.muqun-theme",
+  "bytes": 398041,
+  "sha256": "54057c93dc07e573195a48dc23f7e4219cdc634ad8da69106f3ff8eb22cd4e87",
+  "assets": 24,
+  "preview": "dist/versions/urban-sentinel/1.0.13/preview.webp",
+  "sourceDigest": "88acd322f8a7b5f99c009e9dd8f14f12a9d97f3adca4c1e3794e8133b1f136c9",
+  "publishedAt": "2026-09-22T19:19:05+08:00",
+  "updatedAt": "2026-12-29T18:01:41+08:00"
+}

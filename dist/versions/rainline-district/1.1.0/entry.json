@@ -1,0 +1,23 @@
+{
+  "id": "rainline-district",
+  "name": "Rainline District",
+  "version": "1.1.0",
+  "author": "Muqun Theme Collection",
+  "license": "All rights reserved",
+  "description": "A commuter under an electric-blue umbrella beside a blue city train, while a distant track-maintenance mecha crosses the elevated line. Rainy dawn and night scenes, custom glyphs and four story Home actions.",
+  "tags": [
+    "cyberpunk",
+    "rain",
+    "city",
+    "mecha",
+    "transit"
+  ],
+  "package": "dist/versions/rainline-district/1.1.0/theme.muqun-theme",
+  "bytes": 1572038,
+  "sha256": "a2cf8a3aefead9947946b9eb7c95613f02287269067d40e10e2176a6b91a3ce0",
+  "assets": 32,
+  "preview": "dist/versions/rainline-district/1.1.0/preview.webp",
+  "sourceDigest": "68b4a0220fe97257b6fa3235707bb6a97efeb2ed9b679302c1b77f41a3adb028",
+  "publishedAt": "2026-09-14T08:56:34+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

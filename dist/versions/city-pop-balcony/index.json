@@ -1,0 +1,75 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "city-pop-balcony",
+      "name": "City Pop Balcony",
+      "version": "1.1.1",
+      "author": "Theme Collection",
+      "license": "CC-BY-4.0",
+      "description": "A harbor duet in apricot daylight and indigo night: an adult keyboardist and bassist trade glances and rhythm on a balcony above sea-green water, with a striped awning, distant harbor lights and restrained retro-cyber cable details.",
+      "tags": [
+        "city-pop",
+        "harbor",
+        "music",
+        "retro",
+        "apricot",
+        "indigo"
+      ],
+      "package": "dist/versions/city-pop-balcony/1.1.1/theme.muqun-theme",
+      "bytes": 1306280,
+      "sha256": "4a9a18c4e42448a23ee12104218a994459b2359068f3205001b0be3963d05e62",
+      "assets": 28,
+      "preview": "dist/versions/city-pop-balcony/1.1.1/preview.webp",
+      "sourceDigest": "680ae68914909065e4b7aecdc4191a4622db443387494cea37295fa71196af1b",
+      "publishedAt": "2026-09-21T02:27:21+08:00",
+      "updatedAt": "2027-01-01T22:46:35+08:00"
+    },
+    {
+      "id": "city-pop-balcony",
+      "name": "City Pop Balcony",
+      "version": "1.1.0",
+      "author": "Theme Collection",
+      "license": "CC-BY-4.0",
+      "description": "A harbor duet in apricot daylight and indigo night: an adult keyboardist and bassist trade glances and rhythm on a balcony above sea-green water, with a striped awning, distant harbor lights and restrained retro-cyber cable details.",
+      "tags": [
+        "city-pop",
+        "harbor",
+        "music",
+        "retro",
+        "apricot",
+        "indigo"
+      ],
+      "package": "dist/versions/city-pop-balcony/1.1.0/theme.muqun-theme",
+      "bytes": 938604,
+      "sha256": "3e911524c3777eb71c3fef54ff7d640aee39bcd59556333f7231ac3e50ba092e",
+      "assets": 28,
+      "preview": "dist/versions/city-pop-balcony/1.1.0/preview.webp",
+      "sourceDigest": "49e379b13d0c4fbcf7cd58a3c7116154a721746e4882c7469247c91ad2344146",
+      "publishedAt": "2026-09-21T02:27:21+08:00",
+      "updatedAt": "2027-01-01T19:28:37+08:00"
+    },
+    {
+      "id": "city-pop-balcony",
+      "name": "シティポップ・バルコニー",
+      "version": "1.0.12",
+      "author": "Theme Collection",
+      "license": "CC-BY-4.0",
+      "description": "Two adult musicians trade cues across keyboard and bass on a peach and teal harbor balcony, rendered as a retro city-pop illustration.",
+      "tags": [
+        "retro",
+        "music",
+        "illustration",
+        "friends",
+        "teal"
+      ],
+      "package": "dist/versions/city-pop-balcony/1.0.12/theme.muqun-theme",
+      "bytes": 9020680,
+      "sha256": "c8e5d1972d3426161438fb68ea303cfd27eb82a3b3353f69f856d64108a7f403",
+      "assets": 14,
+      "preview": "dist/versions/city-pop-balcony/1.0.12/preview.webp",
+      "sourceDigest": "ee7e57bdbdc4186c639baf5f0fdf339dffd3297fa101943fe8d2fc0585564331",
+      "publishedAt": "2026-09-21T02:27:21+08:00"
+    }
+  ]
+}

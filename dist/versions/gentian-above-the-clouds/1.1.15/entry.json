@@ -1,0 +1,23 @@
+{
+  "id": "gentian-above-the-clouds",
+  "name": "Gentian above the Clouds",
+  "version": "1.1.15",
+  "author": "Theme Collection",
+  "license": "All rights reserved",
+  "description": "Two snowboard friends help with their bindings in expressive sports anime, framed by violet mountains, ice-blue outerwear and lime details.",
+  "tags": [
+    "anime",
+    "sports",
+    "friends",
+    "snow",
+    "violet",
+    "ice-blue"
+  ],
+  "package": "dist/versions/gentian-above-the-clouds/1.1.15/theme.muqun-theme",
+  "bytes": 5778302,
+  "sha256": "79dc60bd887df8b77ace0ffaafbeca26a504a04ab6da8b99cc378c6301b1d8b2",
+  "assets": 22,
+  "preview": "dist/versions/gentian-above-the-clouds/1.1.15/preview.webp",
+  "sourceDigest": "7db5b1471889d067061ddd6de5bb3d6c61218938e9c826615d642eb1b9fc72ec",
+  "publishedAt": "2026-09-14T01:11:07+08:00"
+}

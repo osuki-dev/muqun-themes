@@ -1,0 +1,25 @@
+{
+  "id": "atlantic-in-azulejo",
+  "name": "Atlantic in Azulejo",
+  "version": "1.4.7",
+  "author": "Theme Collection",
+  "license": "All rights reserved",
+  "description": "Three skate friends share a laughing plaza break in bold Western comic ink, cobalt tiles and tomato-red sportswear, with bright daytime and warm night scenes.",
+  "tags": [
+    "comic",
+    "skate",
+    "friends",
+    "cobalt",
+    "tomato",
+    "plaza",
+    "daylight",
+    "night"
+  ],
+  "package": "dist/versions/atlantic-in-azulejo/1.4.7/theme.muqun-theme",
+  "bytes": 6866927,
+  "sha256": "ca31f8a58b7846c112279cef044326ad77aff5e4b292238de77cc521a17740b6",
+  "assets": 23,
+  "preview": "dist/versions/atlantic-in-azulejo/1.4.7/preview.webp",
+  "sourceDigest": "2febc718ff67d954ee6ccceb545e5a67544029d5a6bba86add8d4e409aba8d0d",
+  "publishedAt": "2026-09-14T00:13:06+08:00"
+}

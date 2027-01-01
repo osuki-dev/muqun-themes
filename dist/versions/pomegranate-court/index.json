@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "pomegranate-court",
+      "name": "Pomegranate Court",
+      "version": "1.1.13",
+      "author": "Theme Collection",
+      "license": "All rights reserved",
+      "description": "A bassist and drummer rehearse in a leafy courtyard, drawn in textured indie music illustration with vivid reds, greens and pale yellows.",
+      "tags": [
+        "illustration",
+        "music",
+        "friends",
+        "garden",
+        "red",
+        "green"
+      ],
+      "package": "dist/versions/pomegranate-court/1.1.13/theme.muqun-theme",
+      "bytes": 5980301,
+      "sha256": "bc29c2d8bfef0fdde547097d4b8a4968c793d382f44410727e1543b9cc8c8a71",
+      "assets": 18,
+      "preview": "dist/versions/pomegranate-court/1.1.13/preview.webp",
+      "sourceDigest": "d2c33a0a42ae784113314e5e69369304a98cbc8cc708c77f8ef8d94d9b9b82ac",
+      "publishedAt": "2026-09-14T00:10:20+08:00"
+    }
+  ]
+}

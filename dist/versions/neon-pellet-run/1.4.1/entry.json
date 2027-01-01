@@ -1,0 +1,23 @@
+{
+  "id": "neon-pellet-run",
+  "name": "After Hours",
+  "version": "1.4.1",
+  "author": "Muqun Community",
+  "license": "CC-BY-4.0",
+  "description": "An original anime roller skater turns a rain-slick city corner, cyan light on the wheel axles and warm shop reflections tracing her speed. Quiet day and night street scenes, custom glyphs and four story Home actions.",
+  "tags": [
+    "anime",
+    "skating",
+    "neon",
+    "city",
+    "cyberpunk"
+  ],
+  "package": "dist/versions/neon-pellet-run/1.4.1/theme.muqun-theme",
+  "bytes": 1596456,
+  "sha256": "ac5ad3a1463e990146e9bbb295ec9b7c10e9d8ad9391c816766c1cf49d21736b",
+  "assets": 32,
+  "preview": "dist/versions/neon-pellet-run/1.4.1/preview.webp",
+  "sourceDigest": "9aaba249679e6fabb55f2d75bfc24fc59925617b7c6816eed88f3302386d3f9f",
+  "publishedAt": "2026-09-14T10:47:40+08:00",
+  "updatedAt": "2027-01-01T22:46:35+08:00"
+}

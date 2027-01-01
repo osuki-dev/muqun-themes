@@ -1,0 +1,22 @@
+{
+  "id": "velocity-coast",
+  "name": "Velocity Coast",
+  "version": "1.1.11",
+  "author": "Independent Artists",
+  "license": "All rights reserved; retained asset notices in CREDITS.md",
+  "description": "Three inline-skating friends lean into a coastal turn together. Cobalt, cherry and cream sport-fashion comic art pairs bright ocean daylight with glowing blue twilight.",
+  "tags": [
+    "comic",
+    "sport",
+    "coast",
+    "friends",
+    "cobalt"
+  ],
+  "package": "dist/versions/velocity-coast/1.1.11/theme.muqun-theme",
+  "bytes": 3208377,
+  "sha256": "420c21f890c5e6b34b19386a421ed5f8070953ee6a7f376c57708cbe1982e23a",
+  "assets": 16,
+  "preview": "dist/versions/velocity-coast/1.1.11/preview.webp",
+  "sourceDigest": "bdfdae70a20669228bc3bed8116ab3a17c53e7b0d1394c5d05df0bc1f5092b68",
+  "publishedAt": "2026-09-14T10:47:42+08:00"
+}

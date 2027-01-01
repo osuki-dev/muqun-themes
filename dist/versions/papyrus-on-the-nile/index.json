@@ -1,0 +1,28 @@
+{
+  "format": "muqun-themes-index",
+  "themes": [
+    {
+      "id": "papyrus-on-the-nile",
+      "name": "Papyrus on the Nile",
+      "version": "1.1.12",
+      "author": "Theme Collection",
+      "license": "All rights reserved",
+      "description": "Two Egyptian field researchers compare sketchbooks on a riverboat in bold travel adventure comics, with ochre shores, cobalt water and warm lamplight.",
+      "tags": [
+        "comic",
+        "travel",
+        "friends",
+        "river",
+        "ochre",
+        "cobalt"
+      ],
+      "package": "dist/versions/papyrus-on-the-nile/1.1.12/theme.muqun-theme",
+      "bytes": 4690425,
+      "sha256": "902012db03eefc84ee0d16b809aabec8f9e96be7becb9f06c021c5e52ad226c3",
+      "assets": 17,
+      "preview": "dist/versions/papyrus-on-the-nile/1.1.12/preview.webp",
+      "sourceDigest": "4f97c27e0daf3820c5e3ce4119927d6d95207bb54844a36ca062873bccebd699",
+      "publishedAt": "2026-09-14T01:11:51+08:00"
+    }
+  ]
+}

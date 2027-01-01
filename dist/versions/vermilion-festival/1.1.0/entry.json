@@ -1,0 +1,23 @@
+{
+  "id": "vermilion-festival",
+  "name": "Vermilion Days",
+  "version": "1.1.0",
+  "author": "Muqun Theme Collection",
+  "license": "CC0-1.0",
+  "description": "An original young man in a vermilion varsity jacket walks through a lantern alley, jacket hem and paper tassels catching the wind. Golden dusk and glowing night scenes, custom glyphs and four story Home actions.",
+  "tags": [
+    "anime",
+    "festival",
+    "lantern",
+    "vermilion",
+    "city"
+  ],
+  "package": "dist/versions/vermilion-festival/1.1.0/theme.muqun-theme",
+  "bytes": 1029497,
+  "sha256": "e946ef900806da13334e8d6079c904546b0287715a302cbb2d5b146a851f4449",
+  "assets": 32,
+  "preview": "dist/versions/vermilion-festival/1.1.0/preview.webp",
+  "sourceDigest": "1cff379f03146ff3c68e46b5bf6c2684ee6cef769bfbb77f4625cf58d8ca1c73",
+  "publishedAt": "2026-10-10T21:32:00+08:00",
+  "updatedAt": "2027-01-01T19:28:37+08:00"
+}

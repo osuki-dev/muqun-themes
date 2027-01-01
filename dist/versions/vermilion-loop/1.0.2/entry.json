@@ -1,0 +1,24 @@
+{
+  "id": "vermilion-loop",
+  "name": "Vermilion Loop",
+  "version": "1.0.2",
+  "author": "Muqun",
+  "license": "CC0-1.0",
+  "description": "The original red-haired courier, now complete from goggles to red-trimmed boots. Vermilion racing stripes, cream paper and ink-black nights form a confident borderless editorial composition.",
+  "tags": [
+    "anime",
+    "punk",
+    "courier",
+    "borderless",
+    "light",
+    "dark"
+  ],
+  "package": "dist/versions/vermilion-loop/1.0.2/theme.muqun-theme",
+  "bytes": 680802,
+  "sha256": "8d4352f7992690db5238f181771854dac0c5c84c5d989fe0b29759d9b54b4e12",
+  "assets": 22,
+  "preview": "dist/versions/vermilion-loop/1.0.2/preview.webp",
+  "sourceDigest": "843111083b92a9179cd43831ba420aa4b2c673fb268a1f26da3d2117f04f670a",
+  "publishedAt": "2026-12-29T13:19:50+08:00",
+  "updatedAt": "2026-12-29T18:02:02+08:00"
+}

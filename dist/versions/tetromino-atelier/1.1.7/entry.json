@@ -1,0 +1,23 @@
+{
+  "id": "tetromino-atelier",
+  "name": "Tetromino Atelier",
+  "version": "1.1.7",
+  "author": "Muqun Theme Collection",
+  "license": "Unofficial fan art; underlying rights reserved",
+  "description": "An unofficial Tetris-inspired geometric study: cobalt, tangerine and lemon blocks arranged as matte sculptures on warm white and deep graphite. Crisp stepped forms leave generous room to work.",
+  "tags": [
+    "tetris-inspired",
+    "unofficial-fan-art",
+    "geometry",
+    "blocks",
+    "cobalt",
+    "sculpture"
+  ],
+  "package": "dist/versions/tetromino-atelier/1.1.7/theme.muqun-theme",
+  "bytes": 364622,
+  "sha256": "ae45fbeb20d7e316353330aea8ca481791079878dceb0000fc7971905ef45a4f",
+  "assets": 15,
+  "preview": "dist/versions/tetromino-atelier/1.1.7/preview.webp",
+  "sourceDigest": "3a50764a5333c5dbccf393a945c3fecb125b8d4c19eb1bd119d67a9afd44f4de",
+  "publishedAt": "2026-09-14T10:47:39+08:00"
+}
