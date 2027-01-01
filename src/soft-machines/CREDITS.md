@@ -1,19 +1,9 @@
 # Soft Machines
 
-Original artwork generated with OpenAI image generation for Muqun Theme Collection. All rights reserved. No third-party artwork included.
+Original artwork created for Muqun Theme Collection. All rights reserved.
 
-## Home illustration
-
-assets/home-hero.png is a newly generated original Home composition created with the built-in image-generation tool.
-
-## Native control glyphs
-
-`assets/native-create.png`, `assets/native-scan.png`, `assets/native-settings.png`, `assets/native-arrow.png` are original geometric drawings by osuki-dev, created for this theme refresh. Source: this theme directory. License: All rights reserved. Transparent template marks preserve native light/dark tinting.
-
-## 2026-10 full-page continuity
-
-Additional environmental wallpaper and corrected full-prop artwork generated with OpenAI imagegen from the existing theme art. Exact prompts are recorded in ENVIRONMENT-PROMPTS.md. Existing subject artwork and published icon/composer provenance are retained.
-
-## Composer continuity
-
-Sparse transparent theme-specific input ornaments generated with OpenAI imagegen; exact prompt is recorded in ENVIRONMENT-PROMPTS.md. No character duplication, opaque input plate, or enclosing frame.
+- `scene-light.png` and `scene-dark.png`: original illustrations edited/generated for this revision with OpenAI's built-in image generation tool through Codex, using only the theme's own artwork as inputs. Mechanical downscaling preserves the generated composition; no procedural repaint or external stock/reference art was used.
+- `env-light.png` and `env-dark.png`: new coherent original scenes generated with the same built-in tool in this revision.
+- Gallery cover, empty-state artwork and four independent Home action scenes: retained original OpenAI-generated illustrations from the preceding Codex CLI authoring pass. The action scenes were generated separately, not cropped from the main character.
+- Nineteen distinct template glyphs: original code-authored vector-derived transparent PNG shapes, tinted by the theme. Source: this theme directory.
+- No third-party characters, brands, stock images, private reference image or user conversations are included.

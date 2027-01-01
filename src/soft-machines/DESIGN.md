@@ -1,25 +1,67 @@
 # Soft Machines
 
-Pearl resin, mint silicone and smoky lilac glass shape an original soft 2.5D world. Rounded cams and capsule loops are nonfunctional sculptural objects. Broad shadows and frosted refraction add depth while quiet upper fields leave room for actual interface content.
+## Art direction and composition
 
-Light mode uses pearl planes with dark green text and mint-family actions; dark mode moves into smoky lilac with pale mint actions. All required UI and ANSI roles are authored independently. Default Muqun name, logo and typography remain intact.
+Pearlescent ivory and lavender resin mecha in a luminous atelier. Compact shows a collectible in the center header gap; regular shows the whole colored mecha on a real wall-mounted display shelf.
 
-Four dedicated wallpapers support portrait and wide layouts in both modes. The empty-state sculpture uses genuine transparent alpha. Three rounded template glyphs preserve recognizable back, send and attach functions, using the active theme tint. The1024x640 preview shows light on the left and dark on the right.
+The regular mecha and support are painted into the scene. The old grayscale floating cutout is removed from the package.
 
-## Validation
+This revision replaces the lower-right phone subject that previously intersected the scrolling list. It does not rely on a permanently empty lower-right pocket. Scene details are authored outside the main reading region; the whole image is not blurred or faded to conceal collisions. Phone subjects are deliberately smaller than tablet/gallery artwork.
 
-CLI 1.9.0 validation, contrast, package round trip, packaged validation, and the 60-theme source check passed; all 11 assets are present and the theme packs to 418.3 KiB. Shared opacity floors remain 91% for interface and 90% for terminal; authored opacity is 96%. The CLI warns that its published build does not yet read the app's new `homePresentation` field; the field is intentionally retained for the matching app release.
+## Assets and surfaces
 
-All four wallpapers, both transparent Home compositions, the empty-state sculpture, split cover, and three glyphs were visually inspected. Glyphs were tinted at 17px and 34px on both palettes. The approved browser preview was inspected in both modes: Phone Home, Conversation and Terminal, and Tablet Home and Terminal. No clipping, unreadable text or missing artwork was observed in those gallery renderings. This does not claim a native device import test.
+- `scene-light.png` / `scene-dark.png`: separately generated portrait phone Home scenes, at most 1024 pixels on the long edge.
+- `env-light.png` / `env-dark.png`: landscape regular scenes. The compact and regular Home artwork are complete scenes; `home.artwork` is null and `homeIdentity.artwork.mode` is hidden, so no duplicated cutout is drawn.
+- `preview.png`: retained 1024×640 cover made from this theme's own art, light left/dark right, no App controls or text.
+- `empty.png`: retained contained empty-state artwork.
+- Four independent `action-*.png` illustrations and nineteen distinct template glyphs are retained unchanged.
+- `home.composer.background` and `home.composer.decoration` stay explicitly null in both modes. No outset is declared. The theme adds no ornament inside/over the Home input.
+- Existing name/logo choices and existing unshipped version 1.2.0 are preserved. No new minimum App version or compatibility claim is invented.
 
-## Home illustration
+## 19 icon slots
 
-A dedicated contained Home composition now accompanies the server list. The original empty-state illustration remains separate. The new 768 × 768 PNG retains transparent edges for both palettes.
+| Slot | Asset | Render | Function / direction |
+| --- | --- | --- | --- |
+| `chrome.back` | `icon-back` | `template` | drawn pointing left; iconDirections: left |
+| `chrome.send` | `icon-send` | `template` | drawn pointing up-right; iconDirections: up-right |
+| `chrome.attach` | `icon-attach` | `template` | paperclip shape |
+| `chrome.create` | `icon-create` | `template` | plus shape |
+| `chrome.scan` | `icon-scan` | `template` | scan brackets with centre code cell |
+| `chrome.settings` | `icon-settings` | `template` | gear with inner ring, distinct from sliders |
+| `chrome.parameters` | `icon-parameters` | `template` | three sliders, independent of settings |
+| `chrome.conversation` | `icon-conversation` | `template` | single speech bubble with three dots |
+| `home.arrow` | `icon-arrow` | `template` | drawn pointing up-right; iconDirections: up-right |
+| `chrome.search` | `icon-search` | `template` | magnifier |
+| `chrome.close` | `icon-close` | `template` | cross |
+| `home.bots` | `icon-bots` | `template` | robot head with antenna |
+| `home.bot-manage` | `icon-bot-manage` | `template` | robot head with small gear |
+| `home.sessions` | `icon-sessions` | `template` | stacked two-bubble session list glyph |
+| `home.terminal` | `icon-terminal` | `template` | prompt chevron and cursor in a rounded frame |
+| `home.computer` | `icon-computer` | `template` | monitor on a stand |
+| `home.project` | `icon-project` | `template` | folder with tab |
+| `home.disclosure` | `icon-disclosure` | `template` | downward chevron; iconDirections: down; app rotates per open state |
+| `home.attention` | `icon-attention` | `template` | bell with clapper |
 
-## Editorial Home
+`iconDirections` declares `chrome.back: left`, `chrome.send: up-right`, `home.arrow: up-right` and `home.disclosure: down`, matching the drawn directions. `home.sessions` has its own stacked-bubble glyph and `home.disclosure` has its own chevron; neither reuses `chrome.conversation` or `home.arrow`. Every asset is a real non-empty PNG declared in `assets`; no slot relies on the app's system fallback.
 
-Editorial uses the cover header with a theme-colored utility row. Its 2:1 transparent foreground preserves the approved pearl, mint, and lilac mobile from the square Classic hero, shifted right to leave a quiet title field. Classic's square hero, startup wallpaper, default identity, palette, and compact/regular wallpaper choices remain unchanged.
+## 4 Home action slots and sizes
 
-## Toolbar surfaces
+| Slot | Asset | Pixels | `homeActionSizes` | Independent complete scene |
+| --- | --- | --- | --- | --- |
+| `home.bots.artwork` | `action-bots.png` | 256x256 | 52x52 compact / 60x60 regular | mecha bust waving with one hand and a small floating shell plate |
+| `home.reply.artwork` | `action-reply.png` | 480x192 | 120x48 compact / 160x64 regular | wide banner: mecha bust gesturing toward a floating shell plate with a violet light trail |
+| `home.bot-manage.artwork` | `action-bot-manage.png` | 256x256 | 48x48 compact / 52x52 regular | full-body mecha kneeling to adjust a floating shell plate with a champagne-gold latch tool |
+| `home.session-create.artwork` | `action-session-create.png` | 256x256 | 48x48 compact / 56x56 regular | pearl shell plate unfolding around a glowing smoky-violet core |
 
-Toolbar controls use the normal theme surface. This theme does not force a transparent or specially translucent toolbar; readers can adjust surface opacity in the app.
+All four slots are declared with real illustrated assets; sizes match the actual artwork aspect ratios. The four images were generated separately for each slot as complete scenes and then chroma-keyed to transparent PNGs with padding; they are not crops of the main illustration, and no circular backdrop is used to hide cut edges.
+
+
+## Validation and evidence
+
+Fixed CLI 2.5.0 validate, contrast and pack were run for this revision. The final group report records the all-source check, exact commits and package sizes.
+
+Current website evidence is captured through `https://muqun.dev/themes/preview/` with the local CLI 2.5.0 source: Classic and Editorial, phone and tablet, light and dark. Phone captures include Home, Conversation and Terminal; tablet includes Home and Terminal. Additional browser-only fixtures replace the current-session title with long English/Chinese text and scroll the list to middle/end. Those fixtures are not native text-layout tests. The website's tablet layouts share a mock, so they are not independent native layout coverage.
+
+## Limits
+
+No native Muqun App import/apply, keyboard, voice-to-text, attachment, parameters panel, long draft, reduced-motion, low-opacity or missing-image fallback test was run. The bridge is reachable but no usable Muqun App session was available; historical 403 is not the current explanation. No merchant app or pairing was changed. No push, merge or publication was performed by this authoring pass.
