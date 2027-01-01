@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "ink-over-jiangnan",
   "name": "Ink over Jiangnan",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": "Muqun Theme Collection",
   "license": "All rights reserved",
   "description": "Quiet Jiangnan canal water, pale village walls and willow in morning and ink-green night. Phone layouts leave open reading space; the vermilion-umbrella traveler remains in the wide scene.",
@@ -135,11 +135,11 @@
     },
     "scene-light-compact": {
       "path": "assets/home-scene-light-compact.jpg",
-      "sha256": "29af97ae8a6fe55a43605aeb477ffc464a34d448c30198450ccc854abc88ad70"
+      "sha256": "1319dd9b92e9ef27821eade96721db5ca2e27330a0494a60e1fc8e9c4067716c"
     },
     "scene-dark-compact": {
       "path": "assets/home-scene-dark-compact.jpg",
-      "sha256": "f607d96dbb9124c28aadec8c2b168e3709bc2d10744b0c970c7aab6036eba539"
+      "sha256": "99210dc907f7d77cb0ce5253ad233291fee7ac4eb2745369de8e2780d27ad118"
     },
     "icon-back": {
       "path": "assets/icon-back.png",
@@ -235,7 +235,7 @@
     },
     "preview": {
       "path": "assets/preview.png",
-      "sha256": "cd55254149dc0cc178cb6955e9b2fa95938fdc545f9f2fe9b7b3beeb35e7fa0d"
+      "sha256": "5bffca9f14a69dd10fdce5a6068c03bcfc59fea52c24395f7898eea3d13fb1c0"
     }
   },
   "decoration": {
@@ -367,9 +367,9 @@
         "compact": {
           "asset": "scene-light-compact",
           "fit": "cover",
-          "opacity": 0.95,
+          "opacity": 1,
           "focalPoint": {
-            "x": 0.6,
+            "x": 0.67,
             "y": 0.5
           }
         },
@@ -396,7 +396,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.6,
+            "x": 0.67,
             "y": 0.5
           }
         },
@@ -424,9 +424,9 @@
         "compact": {
           "asset": "scene-dark-compact",
           "fit": "cover",
-          "opacity": 0.96,
+          "opacity": 1,
           "focalPoint": {
-            "x": 0.6,
+            "x": 0.67,
             "y": 0.5
           }
         },
@@ -453,7 +453,7 @@
           "fit": "cover",
           "opacity": 1,
           "focalPoint": {
-            "x": 0.6,
+            "x": 0.67,
             "y": 0.5
           }
         },

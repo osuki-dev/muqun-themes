@@ -55,3 +55,18 @@ All artwork in this revision was authored for the Muqun Theme Collection and is 
 - `assets/preview.png` — deterministic 1024×640 gallery cover composed from the theme's two wide regular scenes and palette with ImageMagick; purely visual, no App screen, controls, labels or text. For tiny-workshop the compact phone scene is a quiet workshop-wall gradient with a soft-feathered crop of the accepted repair group placed in the phone header band (between the brand and header icons, above the bots and list), so every list row stays clear; its gallery preview is composed from the two wide regular scenes and the theme palette with ImageMagick.
 
 Earlier revision notes above describe assets that were retired in this revision; their provenance is retained for the record.
+
+
+## Immersive28 portrait artwork (2027-01-01)
+
+`assets/home-scene-light-compact.jpg` and `assets/home-scene-dark-compact.jpg`: new original images generated directly with OpenAI built-in image generation by a Codex child agent, using only this theme's previously authored regular scene as style/identity reference. Night image is a lighting edit of the new day painting. No third-party/private reference uploaded. ImageMagick only resized/encoded selected originals to <=1024px JPEG95; it did not draw, blur, fade, paint or reconstruct the artwork. `assets/preview.png` is a deterministic browser layout of this theme's own day/night artwork. Original PNGs retained outside source in theme-previews/immersive28/b/originals.
+
+
+## Background readability revision
+
+Latest user decision: characters remain in the background; text crossing a character is expected, and overlap alone is not a rejection. Built-in OpenAI image generation edited local material lighting only: bright diffuse light lifts dark clothing/tires/rocks in light mode; coloured night shadow restrains skin, white fabric, lamps and bright foreground materials in dark mode. Large characters, expressions, interaction and continuous lower scenery are preserved. No App/CLI/site or control-layout changes, no separate hero added. Existing Pad and19+4assets unchanged. Current browser readability review supersedes the earlier overlap-only rejection; native states remain untested.
+
+
+## Fixed toolbar background refinement
+
+Soft honey light on the upper wooden beam and chestnut highlights on the hair crown separate the dark search/settings glyphs. OpenAI built-in image generation edited the existing compact light illustration only. Character scale, expression, interaction and lower scenery remain unchanged; dark and regular art, icons and controls are unchanged. The gallery preview remains the preceding full-scene composition because this is a small material-lighting refinement.
